@@ -2,6 +2,7 @@
 title: Active/Passive failover using Keepalived on a MySQL Galera cluster with HAProxy
 date: 2012-05-13
 slug: active-passive-failover-using-keepalived-on-a-galera-cluster-with-haproxy
+seoTitle: "Galera failover with Keepalived and HAProxy"
 draft: false
 categories: ["galera"]
 tags: ["galera"]

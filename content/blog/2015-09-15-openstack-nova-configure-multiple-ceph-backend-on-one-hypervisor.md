@@ -2,6 +2,7 @@
 title: "OpenStack Nova: configure multiple Ceph backends on one hypervisor"
 date: 2015-09-15 11:11:00
 slug: openstack-nova-configure-multiple-ceph-backend-on-one-hypervisor
+seoTitle: "Multiple Ceph backends on one Nova hypervisor"
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

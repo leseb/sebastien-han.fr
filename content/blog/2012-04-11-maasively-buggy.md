@@ -39,11 +39,11 @@ This traces comes from the tftp client. It happened when the maas-slave node was
 
 * **Issue invalid hostname.** During the installation process, I didn't select any options or interfer during the installation process.
 
-![](/images/maas-invalid-hostname.png)
+![MAAS reports an invalid host name](/images/maas-invalid-hostname.png)
 
 * **Issue preseed file.** Also during the installation process. 
 
-![](/images/maas-failed-preseed.png)
+![MAAS installation stops during preseeding](/images/maas-failed-preseed.png)
 
 I didn't really try to debug those 2 previous issues, because it's supposed to be working *out-of-the-box* and it's also the main goal of MAAS.
 
@@ -62,7 +62,7 @@ $ sudo cobbler system remove --name node-9c881a4a-8347-11e1-991b-000c2996cb20
 
 It still was on the interface. Then I re-tried to delete the node. And *Oh! Mother of delete...*
 
-![](/images/maas-delete-node.png)
+![MAAS node removal screen](/images/maas-delete-node.png)
 
 I thing I'm the only guy who saw this page... I finally understood that I was lucky this particular time, I tried and retried. I also enabled the debug mode in Django in this file `etc/maas/maas_local_settings.py`
 
@@ -72,7 +72,7 @@ DEBUG = True
 
 Then I got this messy message:
 
-![](/images/maas-delete-node-debug.png)
+![Debug output from removing a MAAS node](/images/maas-delete-node-debug.png)
 
 * **Issue: adding a node**
 

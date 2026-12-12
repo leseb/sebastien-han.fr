@@ -2,12 +2,13 @@
 title: Les XaaS et types de Cloud
 date: 2011-03-19 23:13:00
 slug: les-xaas-et-types-de-cloud
+description: "Que signifient XaaS et HaaS ? Retrouvez les différents modèles de services cloud et les termes employés pour les décrire."
 draft: false
 categories: ["cloud"]
 tags: ["cloud"]
 ---
 
-![](/images/xaas.png)
+![Services cloud classés par niveau d’abstraction](/images/xaas.png)
 
 > XaaS, Anything as a Service
 

@@ -13,20 +13,48 @@ Several ways to manage your private cloud with Open Source softwares!
 
 <!--more-->
 
-<h2>Open Source provisionning tools</h2><link rel="stylesheet" href="http://www.compareninja.com/template/skins/Classic/skin.css" type="text/css">
-<div id="tableWrapper" style="width: 100%; "><table id="vsTable"><tbody><tr><td class="cat title" style="width: 20%; "></td><td class="title" style="width: 20%; "><div class="">Started</div></td><td class="title" style="width: 20%; "><div class="">License</div></td><td class="title" style="width: 20%; "><div class="">Provider</div></td><td class="title" style="width: 20%; "><div class="">Production ready?</div></td></tr><tr class="second"><td class="cat" style="width: 20%; "><div class="">Cobbler</div></td><td style="width: 20%; " class="text"><div class="">2007</div></td><td style="width: 20%; " class="text"><div class="">GPL</div></td><td style="width: 20%; " class="text"><div class="">Fedora</div></td><td style="width: 20%; "><div class="yes"></div></td></tr><tr><td class="cat" style="width: 20%; "><div class="">Crowbar</div></td><td style="width: 20%; " class="text"><div class="">2011</div></td><td style="width: 20%; " class="text"><div class="">Apache</div></td><td style="width: 20%; " class="text"><div class="">Dell</div></td><td style="width: 20%; "><div class="partial"></div></td></tr><tr class="second"><td class="cat" style="width: 20%; "><div class="">Spacewalk</div></td><td style="width: 20%; " class="text"><div class="">2008</div></td><td style="width: 20%; " class="text"><div class="">GPL</div></td><td style="width: 20%; " class="text"><div class="">Redhat</div></td><td style="width: 20%; "><div class="yes"></div></td></tr><tr><td class="cat" style="width: 20%; "><div class="">MAAS</div></td><td style="width: 20%; " class="text"><div class="">2011</div></td><td style="width: 20%; " class="text"><div class="">AGPL</div></td><td style="width: 20%; " class="text"><div class="">Ubuntu</div></td><td style="width: 20%; "><div class="partial"></div></td></tr></tbody></table></div>
+<h2>Open Source provisionning tools</h2>
+
+<div class="table-scroll" id="tableWrapper">
+<table id="vsTable">
+<tr><th scope="col"></th><th scope="col">Started</th><th scope="col">License</th><th scope="col">Provider</th><th scope="col">Production ready?</th></tr>
+<tr><th scope="row">Cobbler</th><td>2007</td><td>GPL</td><td>Fedora</td><td>Yes</td></tr>
+<tr><th scope="row">Crowbar</th><td>2011</td><td>Apache</td><td>Dell</td><td>Partial</td></tr>
+<tr><th scope="row">Spacewalk</th><td>2008</td><td>GPL</td><td>Redhat</td><td>Yes</td></tr>
+<tr><th scope="row">MAAS</th><td>2011</td><td>AGPL</td><td>Ubuntu</td><td>Partial</td></tr>
+</table>
+</div>
 
 <br />
 <br />
 
-<h2>Open Source Configuration Management Tools</h2><link rel="stylesheet" href="http://www.compareninja.com/template/skins/Classic/skin.css" type="text/css">
-<div id="tableWrapper" style="width: 100%; "><table id="vsTable"><tbody><tr><td class="cat title" style="width: 16%; "></td><td class="title" style="width: 16%; "><div class="">Started</div></td><td class="title" style="width: 16%; "><div class="">Provider</div></td><td class="title" style="width: 16%; "><div class="">Written in</div></td><td class="title" style="width: 16%; "><div class="">License</div></td><td class="title" style="width: 16%; "><div class="">Production ready</div></td></tr><tr class="second"><td class="cat" style="width: 16%; "><div class="">Puppet</div></td><td style="width: 16%; " class="text"><div class="">2004</div></td><td style="width: 16%; " class="text"><div class="">Puppet lab</div></td><td style="width: 16%; " class="text"><div class="">Ruby</div></td><td style="width: 16%; " class="text"><div class="">GPL</div></td><td style="width: 16%; "><div class="yes"></div></td></tr><tr><td class="cat" style="width: 16%; "><div class="">Chef</div></td><td style="width: 16%; " class="text"><div class="">2009</div></td><td style="width: 16%; " class="text"><div class="">Opscode</div></td><td style="width: 16%; " class="text"><div class="">Text</div></td><td style="width: 16%; " class="text"><div class="">Apache</div></td><td style="width: 16%; "><div class="yes"></div></td></tr><tr class="second"><td class="cat" style="width: 16%; "><div class="">Juju</div></td><td style="width: 16%; " class="text"><div class="">2008</div></td><td style="width: 16%; " class="text"><div class="">Ubuntu</div></td><td style="width: 16%; " class="text"><div class="">Python</div></td><td style="width: 16%; "><div class="yes"></div></td><td style="width: 16%; "><div class="partial"></div></td></tr><tr><td class="cat" style="width: 16%; "><div class="">CFengine</div></td><td style="width: 16%; " class="text"><div class="">1993</div></td><td style="width: 16%; " class="text"><div class="">CFengine</div></td><td style="width: 16%; " class="text"><div class="">C</div></td><td style="width: 16%; " class="text"><div class="">AGPL</div></td><td style="width: 16%; "><div class="yes"></div></td></tr></tbody></table></div>
+<h2>Open Source Configuration Management Tools</h2>
+
+<div class="table-scroll">
+<table>
+<tr><th scope="col"></th><th scope="col">Started</th><th scope="col">Provider</th><th scope="col">Written in</th><th scope="col">License</th><th scope="col">Production ready</th></tr>
+<tr><th scope="row">Puppet</th><td>2004</td><td>Puppet lab</td><td>Ruby</td><td>GPL</td><td>Yes</td></tr>
+<tr><th scope="row">Chef</th><td>2009</td><td>Opscode</td><td>Text</td><td>Apache</td><td>Yes</td></tr>
+<tr><th scope="row">Juju</th><td>2008</td><td>Ubuntu</td><td>Python</td><td>Yes</td><td>Partial</td></tr>
+<tr><th scope="row">CFengine</th><td>1993</td><td>CFengine</td><td>C</td><td>AGPL</td><td>Yes</td></tr>
+</table>
+</div>
 
 <br />
 <br />
 
-<h2>Open Source Automation/Orchestration Tools</h2><link rel="stylesheet" href="http://www.compareninja.com/template/skins/Classic/skin.css" type="text/css">
-<div id="tableWrapper" style="width: 100%; "><table id="vsTable"><tbody><tr><td class="cat title" style="width: 20%; "></td><td class="title" style="width: 20%; "><div class="">Started</div></td><td class="title" style="width: 20%; "><div class="">Written in</div></td><td class="title" style="width: 20%; "><div class="">Provider</div></td><td class="title" style="width: 20%; "><div class="">License</div></td></tr><tr class="second"><td class="cat" style="width: 20%; "><div class="">MCollective</div></td><td style="width: 20%; " class="text"><div class="">2009</div></td><td style="width: 20%; " class="text"><div class="">Ruby</div></td><td style="width: 20%; " class="text"><div class="">Puppet lab</div></td><td style="width: 20%; " class="text"><div class="">Apache</div></td></tr><tr><td class="cat" style="width: 20%; "><div class="">Func</div></td><td style="width: 20%; " class="text"><div class="">2007</div></td><td style="width: 20%; " class="text"><div class="">Python</div></td><td style="width: 20%; " class="text"><div class="">Fedora</div></td><td style="width: 20%; " class="text"><div class="">GPL</div></td></tr><tr class="second"><td class="cat" style="width: 20%; "><div class="">Capistrano</div></td><td style="width: 20%; " class="text"><div class="">2006</div></td><td style="width: 20%; " class="text"><div class="">Ruby</div></td><td style="width: 20%; " class="text"><div class="">Capistrano</div></td><td style="width: 20%; " class="text"><div class="">MIT</div></td></tr><tr><td class="cat" style="width: 20%; "><div class="">Ansible</div></td><td style="width: 20%; "><div class="yes"></div></td><td style="width: 20%; "><div class="yes"></div></td><td style="width: 20%; " class="text"><div class="">Ansible</div></td><td style="width: 20%; " class="text"><div class="">GPL</div></td></tr><tr class="second"><td class="cat" style="width: 20%; "><div class="">RunDeck</div></td><td style="width: 20%; " class="text"><div class="">2010</div></td><td style="width: 20%; " class="text"><div class="">Java</div></td><td style="width: 20%; " class="text"><div class="">DTO Solution</div></td><td style="width: 20%; " class="text"><div class="">Apache</div></td></tr></tbody></table></div>
+<h2>Open Source Automation/Orchestration Tools</h2>
+
+<div class="table-scroll">
+<table>
+<tr><th scope="col"></th><th scope="col">Started</th><th scope="col">Written in</th><th scope="col">Provider</th><th scope="col">License</th></tr>
+<tr><th scope="row">MCollective</th><td>2009</td><td>Ruby</td><td>Puppet lab</td><td>Apache</td></tr>
+<tr><th scope="row">Func</th><td>2007</td><td>Python</td><td>Fedora</td><td>GPL</td></tr>
+<tr><th scope="row">Capistrano</th><td>2006</td><td>Ruby</td><td>Capistrano</td><td>MIT</td></tr>
+<tr><th scope="row">Ansible</th><td>Yes</td><td>Yes</td><td>Ansible</td><td>GPL</td></tr>
+<tr><th scope="row">RunDeck</th><td>2010</td><td>Java</td><td>DTO Solution</td><td>Apache</td></tr>
+</table>
+</div>
 
 <br />
 <br />

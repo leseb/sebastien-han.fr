@@ -1,0 +1,36 @@
+{{- $title := or .Params.seoTitle .Title -}}
+{{- $url := .Permalink -}}
+{{- $description := .Description -}}
+{{- if .IsSection -}}
+  {{- $url = .Paginator.URL | absURL -}}
+  {{- $title = "Engineering blog" -}}
+  {{- $description = "Explore engineering notes, tutorials and conference talks on Ceph, Rook, Kubernetes, OpenStack and Rust AI gateways." -}}
+  {{- if .Paginator.HasPrev -}}
+    {{- $title = printf "%s, page %d" $title .Paginator.PageNumber -}}
+    {{- $description = printf "Page %d of %d. %s" .Paginator.PageNumber .Paginator.TotalPages $description -}}
+  {{- end -}}
+{{- else if eq .Kind "taxonomy" -}}
+  {{- $description = printf "Browse the engineering blog by %s and find related tutorials, deployment notes and conference talks." (lower .Title) -}}
+{{- else if eq .Kind "term" -}}
+  {{- $title = printf "%s | %s" .Title .Parent.Title -}}
+  {{- $description = printf "Browse %d posts about %s in the %s archive, including %s." (len .Pages) .Title (lower .Parent.Title) (index .Pages 0).Title -}}
+{{- else if .IsPage -}}
+  {{- $description = or $description .Summary .Title -}}
+{{- else if eq .Kind "404" -}}
+  <meta name="robots" content="noindex">
+  {{- $description = "Page not found. Browse Sébastien Han’s engineering blog." -}}
+{{- end -}}
+{{- $description = trim (replaceRE `\s+` " " ($description | plainify | htmlUnescape)) " " -}}
+{{- $description = or $description .Title | truncate 158 | plainify -}}
+{{- if and (not .IsHome) (le (len $title) 44) -}}
+  {{- $title = printf "%s | %s" $title site.Title -}}
+{{- end -}}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $description }}">
+<link rel="canonical" href="{{ $url }}">
+{{- $person := dict "@type" "Person" "name" site.Params.author "url" site.Home.Permalink "image" (site.Params.avatar | absURL) "sameAs" (slice site.Params.github site.Params.linkedin) -}}
+{{- if .IsHome }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "ProfilePage" "url" $url "mainEntity" $person }}</script>
+{{- else if .IsPage }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" .Title "description" $description "url" $url "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00") "author" $person }}</script>
+{{- end }}

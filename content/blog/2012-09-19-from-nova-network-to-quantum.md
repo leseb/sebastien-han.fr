@@ -19,54 +19,14 @@ We are **always** in a bad timeline... To be honest I am. It's time for building
 <br />
 
 <h2>OVERVIEW </h2>
-<link rel="stylesheet" href="http://www.compareninja.com/template/skins/Classic/skin.css" type="text/css">
-<div id="tableWrapper" style="width: 100%;">
-    <table id="vsTable">
-        <tbody>
-            <tr>
-                <td class="title" style="width: 11%; "><div class=""></div></td>
-                <td class="title" style="width: 11%; "><div class="">Dashboard support</div></td>
-                <td class="title" style="width: 11%; "><div class="">Dashboard Floating IP</div></td>
-                <td class="title" style="width: 11%; "><div class="">Multi host</div></td>
-                <td class="title" style="width: 11%; "><div class="">VLAN</div></td>
-                <td class="title" style="width: 11%; "><div class="">Support</div></td>
-                <td class="title" style="width: 11%; "><div class="">Basic networking (Flat and Flat DHCP)</div></td>
-                <td class="title" style="width: 11%; "><div class="">Use case</div></td>
-                <td class="title" style="width: 11%; "><div class="">Tunneling</div></td>
-                <td class="title" style="width: 11%; "><div class="">Scalability</div></td>
-                <td class="title" style="width: 11%; "><div class="">SDN</div></td>
-                <td class="title" style="width: 11%; "><div class="">Sec groups</div></td>
-            </tr>
-            <tr class="second">
-                <td class="cat" style="width: 11%; ">Quantum</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="no"></div>will be backported to stable/folsom</td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; ">Essex : Quantum V1 / Folsom : Quantum V2</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; ">Advanced L2 Isolation, Automated routing, Highest security, SDN ready</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; ">Yes but for 1 NIC, and without namespaces</td>
-            </tr>
-            <tr>
-                <td class="cat" style="width: 11%; ">Nova Network</td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; ">In Essex : Quantum V1 / In Folsom : use nova-network OR quantum V2</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; ">Basic VLAN Isolation, Basic IPAM with Melange</td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-            </tr>
-        </tbody>
-    </table>
+
+
+<div class="table-scroll" id="tableWrapper">
+<table id="vsTable">
+<tr><th scope="col"></th><th scope="col">Dashboard support</th><th scope="col">Dashboard Floating IP</th><th scope="col">Multi host</th><th scope="col">VLAN</th><th scope="col">Support</th><th scope="col">Basic networking (Flat and Flat DHCP)</th><th scope="col">Use case</th><th scope="col">Tunneling</th><th scope="col">Scalability</th><th scope="col">SDN</th><th scope="col">Sec groups</th></tr>
+<tr><th scope="row">Quantum</th><td>Yes</td><td>No will be backported to stable/folsom</td><td>No</td><td>Yes</td><td>Essex : Quantum V1 / Folsom : Quantum V2</td><td>Yes</td><td>Advanced L2 Isolation, Automated routing, Highest security, SDN ready</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes but for 1 NIC, and without namespaces</td></tr>
+<tr><th scope="row">Nova Network</th><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>In Essex : Quantum V1 / In Folsom : use nova-network OR quantum V2</td><td>Yes</td><td>Basic VLAN Isolation, Basic IPAM with Melange</td><td>No</td><td>No</td><td>No</td><td>Yes</td></tr>
+</table>
 </div>
 <br />
 <br />

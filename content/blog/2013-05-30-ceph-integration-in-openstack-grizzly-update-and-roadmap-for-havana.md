@@ -2,6 +2,7 @@
 title: "Ceph integration in OpenStack: Grizzly update and roadmap for Havana"
 date: 2013-06-03 15:11:00
 slug: ceph-integration-in-openstack-grizzly-update-and-roadmap-for-havana
+seoTitle: "Ceph and OpenStack from Grizzly to Havana"
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]
@@ -35,7 +36,7 @@ Unfortunately there are not that much addition on the Ceph corner... :/ Neverthe
 ## II.1. Glance oriented
 
 * [Ability to put snapshots and images into different pools](https://blueprints.launchpad.net/glance/+spec/ability-to-separate-snapshots-and-images), the goal is to offer different availability level for both images and snapshots. Ideally one pool for the images and one pool for the snapshots.
-* Populate a Glance with an existing Ceph cluster. Refer to my previous [article](http://www.sebastien-han.fr/blog/2013/05/07/use-existing-rbd-images-and-put-it-into-glance/). Targeted for Havana.
+* Populate a Glance with an existing Ceph cluster. Refer to my previous [article](/blog/2013/05/07/use-existing-rbd-image-and-put-it-into-glance/). Targeted for Havana.
 
 <br />
 

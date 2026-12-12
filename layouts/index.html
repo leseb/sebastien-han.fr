@@ -32,7 +32,7 @@
     </div>
     <div class="hero-avatar-wrap">
       <div class="hero-avatar-ring" aria-hidden="true"></div>
-      <img src="{{ .Site.Params.avatar }}" alt="{{ .Site.Params.author }}" class="hero-avatar">
+      <img src="{{ partial "avatar.html" . }}" width="200" height="200" fetchpriority="high" alt="{{ .Site.Params.author }}" class="hero-avatar">
     </div>
   </div>
 
@@ -70,6 +70,9 @@
           </div>
           <h3>{{ with .link }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}{{ .name }}{{ with .link }}</a>{{ end }}</h3>
           <p>{{ .description }}</p>
+          {{ with .article }}
+            {{ with site.GetPage . }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+          {{ end }}
         </article>
         {{ end }}
       </div>

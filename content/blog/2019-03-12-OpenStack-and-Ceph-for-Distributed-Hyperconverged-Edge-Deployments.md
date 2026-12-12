@@ -2,6 +2,7 @@
 title: OpenStack and Ceph for Distributed Hyperconverged Edge Deployments
 date: 2019-03-12 16:42:48
 slug: OpenStack-and-Ceph-for-Distributed-Hyperconverged-Edge-Deployments
+seoTitle: "Hyperconverged edge deployments with OpenStack and Ceph"
 draft: false
 categories: ["presentation"]
 tags: ["presentation", "openstack", "ceph", "containers"]

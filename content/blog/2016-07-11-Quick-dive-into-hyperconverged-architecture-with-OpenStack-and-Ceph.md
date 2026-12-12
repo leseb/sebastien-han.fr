@@ -2,6 +2,7 @@
 title: Quick dive into hyperconverged architecture with OpenStack and Ceph
 date: 2016-07-11 14:16:40
 slug: Quick-dive-into-hyperconverged-architecture-with-OpenStack-and-Ceph
+seoTitle: "Hyperconverged architecture with OpenStack and Ceph"
 draft: false
 categories: ["ceph"]
 tags: ["ceph", "openstack"]

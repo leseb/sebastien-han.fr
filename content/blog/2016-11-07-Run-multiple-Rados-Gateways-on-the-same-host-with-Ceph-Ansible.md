@@ -2,6 +2,7 @@
 title: Run multiple Rados Gateways on the same host with Ceph Ansible
 date: 2016-11-07 18:29:47
 slug: Run-multiple-Rados-Gateways-on-the-same-host-with-Ceph-Ansible
+seoTitle: "Multiple RADOS gateways per host with Ceph Ansible"
 draft: false
 categories: ["ansible"]
 tags: ["ansible", "ceph"]

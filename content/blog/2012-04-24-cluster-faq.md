@@ -7,7 +7,7 @@ categories: ["pacemaker"]
 tags: []
 ---
 
-![](/images/pacemaker-faq.png)
+![Pacemaker frequently asked questions](/images/pacemaker-faq.png)
 
 Some useful tips and tricks for managing your pacemaker cluster.
 

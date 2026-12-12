@@ -7,7 +7,7 @@ categories: ["syslife"]
 tags: ["syslife"]
 ---
 
-![](/images/stockage.png)
+![Organisation des ressources de stockage](/images/stockage.png)
 
 Utiliser de bonnes solutions de stockage en entreprise est primordial car les données du SI sont plus importantes que tout. Les données étant critiques, il est important de comprendre les solutions de stockage disponibles afin ‘évaluer notre besoin. Ici nous allons décrire les 3 formes de stockage à savoir le DAS, NAS et le SAN et les technologies qui les composent.
 
@@ -46,7 +46,7 @@ Mais qu’est-ce qui fait réellement la performance d’un disque dur ?
 II. DAS : Direct Attached Storage
 =================================
 
-![](/images/DAS.png) 
+![Stockage directement attaché au serveur](/images/DAS.png)
 
 Le DAS est une extension de stockage reliée à une machine par un câble. On accède généralement à la ressource par un point unique (la machine auquelle le périphérique est connecté). On peut donc l’imaginer comme un disque dur externe que l’on brancherait sur un ordinateur.
 

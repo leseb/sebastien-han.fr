@@ -2,6 +2,7 @@
 title: Bring persistent storage for your containers with KRBD on Kubernetes
 date: 2015-06-29 00:24:00
 slug: bring-persistent-storage-for-your-containers-with-krbd-on-kubernetes
+seoTitle: "Persistent Kubernetes storage with kernel RBD"
 draft: false
 categories: ["containers"]
 tags: ["containers"]

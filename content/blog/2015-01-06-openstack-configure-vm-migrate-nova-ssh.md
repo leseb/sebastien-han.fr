@@ -2,6 +2,7 @@
 title: OpenStack configure VM migrate nova SSH
 date: 2015-01-06 13:46:00
 slug: openstack-configure-vm-migrate-nova-ssh
+description: "Review the SSH configuration used for Nova instance migration between OpenStack compute nodes in this historical deployment."
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

@@ -16,120 +16,39 @@ Folsom has been released, it's probably time for some of you to deploy OpenStack
 First, the big picture of the plugins available.
 
 <h2> Overview</h2>
-<link rel="stylesheet" href="http://www.compareninja.com/template/skins/Classic/skin.css" type="text/css">
-<div id="tableWrapper" style="width: 100%;">
-    <table id="vsTable">
-        <tbody>
-            <tr>
-                <td class="title" style="width: 11%; "><div class="">Networking Solution</div></td>
-                <td class="title" style="width: 11%; "><div class="">Quantum Plugin</div></td>
-                <td class="title" style="width: 11%; "><div class="">Company / Organization</div></td>
-                <td class="title" style="width: 11%; "><div class="">License</div></td>
-                <td class="title" style="width: 11%; "><div class="">Essex ready</div></td>
-                <td class="title" style="width: 11%; "><div class="">Folsom ready</div></td>
-                <td class="title" style="width: 11%; "><div class="">Plugin available via</div></td>
-            </tr>
-            <tr class="second">
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://floodlight.openflowhub.org">Floodlight OpenFlow Controller</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/floodlight/quantum-restproxy">restproxy</a></td>
-                <td style="width: 11%; ">BigSwitch + Community</td>
-                <td style="width: 11%; ">Apache 2.0</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; ">git</td>
-            </tr>
-            <tr>
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://www.bigswitch.com/">BigSwitch Controller</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/floodlight/quantum-restproxy">restproxy</a></td>
-                <td style="width: 11%; ">BigSwitch</td>
-                <td style="width: 11%; ">Commercial</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="partial"></div>?</td>
-                <td style="width: 11%; ">git</td>
-            </tr>
-            <tr class="second">
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://www.midokura.com/midonet/">Midonet</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/midokura/midonet-openstack">midonet openstack</a></td>
-                <td style="width: 11%; ">Midokura</td>
-                <td style="width: 11%; ">Commercial</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="no"></div>Soon</td>
-                <td style="width: 11%; ">git</td>
-            </tr>
-            <tr>
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://nicira.com/en/network-virtualization-platform">Network Virtualization Plateform</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/nicira">Nicira</a></td>
-                <td style="width: 11%; ">Nicira / VMware</td>
-                <td style="width: 11%; ">Commercial</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; ">git / ubuntu-repo</td>
-            </tr>
-            <tr class="second">
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://openvswitch.org">Open-vSwitch</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/openvswitch">OVS Plugin</a></td>
-                <td style="width: 11%; ">Community</td>
-                <td style="width: 11%; ">Apache 2.0</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; ">git / ubuntu-repo</td>
-            </tr>
-            <tr>
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://www.cisco.com/en/US/products/ps9402/index.html">Cisco Nexus, Cisco UCS blade Server</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/cisco">Cisco Plugin</a></td>
-                <td style="width: 11%; ">Cisco</td>
-                <td style="width: 11%; ">Commercial</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; ">git / ubuntu-repo</td>
-            </tr>
-                <tr><td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://www.linuxfoundation.org/collaborate/workgroups/networking/bridge">Linux Bridge</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/linuxbridge">LinuxBridge</a></td>
-                <td style="width: 11%; ">Community</td>
-                <td style="width: 11%; ">GPL</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; ">git / ubuntu-repo</td>
-            </tr>
-            <tr>
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="https://github.com/trema/trema">Trema with Sliceable Switch or any OpenFlow Controller</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/nec">NEC</a></td>
-                <td style="width: 11%; ">NEC</td>
-                <td style="width: 11%; ">Apache 2.0</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; ">git / ubuntu-repo</td>
-            </tr>
-            <tr>
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://osrg.github.com/ryu/">Ryu Operating System</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/ryu">RYU Plugin</a></td>
-                <td style="width: 11%; ">OSRG</td>
-                <td style="width: 11%; ">Apache 2.0</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; ">git / ubuntu-repo</td>
 
-            </tr>
-        </tbody>
-    </table>
+
+<div class="table-scroll" id="tableWrapper">
+<table id="vsTable">
+<tr><th scope="col">Networking Solution</th><th scope="col">Quantum Plugin</th><th scope="col">Company / Organization</th><th scope="col">License</th><th scope="col">Essex ready</th><th scope="col">Folsom ready</th><th scope="col">Plugin available via</th></tr>
+<tr><th scope="row">
+<a href="http://floodlight.openflowhub.org" target="_blank">Floodlight OpenFlow Controller</a>
+</th><td><a href="https://github.com/floodlight/quantum-restproxy" target="_blank">restproxy</a></td><td>BigSwitch + Community</td><td>Apache 2.0</td><td>Yes</td><td>No</td><td>git</td></tr>
+<tr><th scope="row">
+<a href="http://www.bigswitch.com/" target="_blank">BigSwitch Controller</a>
+</th><td><a href="https://github.com/floodlight/quantum-restproxy" target="_blank">restproxy</a></td><td>BigSwitch</td><td>Commercial</td><td>Yes</td><td>Partial ?</td><td>git</td></tr>
+<tr><th scope="row">
+<a href="http://www.midokura.com/midonet/" target="_blank">Midonet</a>
+</th><td><a href="https://github.com/midokura/midonet-openstack" target="_blank">midonet openstack</a></td><td>Midokura</td><td>Commercial</td><td>Yes</td><td>No Soon</td><td>git</td></tr>
+<tr><th scope="row">
+<a href="http://nicira.com/en/network-virtualization-platform" target="_blank">Network Virtualization Plateform</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/nicira" target="_blank">Nicira</a></td><td>Nicira / VMware</td><td>Commercial</td><td>Yes</td><td>Yes</td><td>git / ubuntu-repo</td></tr>
+<tr><th scope="row">
+<a href="http://openvswitch.org" target="_blank">Open-vSwitch</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/openvswitch" target="_blank">OVS Plugin</a></td><td>Community</td><td>Apache 2.0</td><td>Yes</td><td>Yes</td><td>git / ubuntu-repo</td></tr>
+<tr><th scope="row">
+<a href="http://www.cisco.com/en/US/products/ps9402/index.html" target="_blank">Cisco Nexus, Cisco UCS blade Server</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/cisco" target="_blank">Cisco Plugin</a></td><td>Cisco</td><td>Commercial</td><td>Yes</td><td>Yes</td><td>git / ubuntu-repo</td></tr>
+<tr><th scope="row">
+<a href="http://www.linuxfoundation.org/collaborate/workgroups/networking/bridge" target="_blank">Linux Bridge</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/linuxbridge" target="_blank">LinuxBridge</a></td><td>Community</td><td>GPL</td><td>Yes</td><td>Yes</td><td>git / ubuntu-repo</td></tr>
+<tr><th scope="row">
+<a href="https://github.com/trema/trema" target="_blank">Trema with Sliceable Switch or any OpenFlow Controller</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/nec" target="_blank">NEC</a></td><td>NEC</td><td>Apache 2.0</td><td>Yes</td><td>Yes</td><td>git / ubuntu-repo</td></tr>
+<tr><th scope="row">
+<a href="http://osrg.github.com/ryu/" target="_blank">Ryu Operating System</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/ryu" target="_blank">RYU Plugin</a></td><td>OSRG</td><td>Apache 2.0</td><td>Yes</td><td>Yes</td><td>git / ubuntu-repo</td></tr>
+</table>
 </div>
 
 <br />
@@ -138,189 +57,39 @@ First, the big picture of the plugins available.
 Then a comparison between all features:
 
 <h2>FEATURES</h2>
-<link rel="stylesheet" href="http://www.compareninja.com/template/skins/Classic/skin.css" type="text/css">
-<div id="tableWrapper" style="width: 100%;">
-    <table id="vsTable">
-        <tbody>
-            <tr>
-                <td class="title" style="width: 11%; "><div class="">Networking Solution</div></td>
-                <td class="title" style="width: 11%; "><div class="">Quantum Plugin</div></td>
-                <td class="title" style="width: 11%; "><div class="">Use OpenFlow</div></td>
-                <td class="title" style="width: 11%; "><div class="">Overlay tunneling</div></td>
-                <td class="title" style="width: 11%; "><div class="">L2 Isolation</div></td>
-                <td class="title" style="width: 11%; "><div class="">L3 routing</div></td>
-                <td class="title" style="width: 11%; "><div class="">Load Balancing</div></td>
-                <td class="title" style="width: 11%; "><div class="">High Availability</div></td>
-                <td class="title" style="width: 11%; "><div class="">Firewalling</div></td>
-                <td class="title" style="width: 11%; "><div class="">QoS</div></td>
-                <td class="title" style="width: 11%; "><div class="">Rate limiting</div></td>
-                <td class="title" style="width: 11%; "><div class="">Metering</div></td>
-                <td class="title" style="width: 11%; "><div class="">Monitoring</div></td>
-                <td class="title" style="width: 11%; "><div class="">IDS / IPS</div></td>
-            </tr>
-            <tr class="second">
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://floodlight.openflowhub.org">Floodlight OpenFlow Controller</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/floodlight/quantum-restproxy">restproxy</a></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div>with OpenFlow</td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-            </tr>
-            <tr>
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://www.bigswitch.com/">BigSwitch Controller</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/floodlight/quantum-restproxy">restproxy</a></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div>with OpenFlow</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="partial"></div></td>
-                <td style="width: 11%; "><div class="partial"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>  
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-            </tr>
-            <tr class="second">
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://www.midokura.com/midonet/">Midonet</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/midokura/midonet-openstack">midonet openstack</a></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div>Speaks to the OVS kernel module directly</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-            </tr>
-            <tr>
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://nicira.com/en/network-virtualization-platform">Network Virtualization Plateform</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/nicira">Nicira</a></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div>with OpenFlow</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-            </tr>
-            <tr class="second">
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://openvswitch.org">Open-vSwitch</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/openvswitch">OVS Plugin</a></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div>with OpenFlow or VLAN</td>
-                <td style="width: 11%; "><div class="partial"></div>static</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="partial"></div>limited to one VIF per VM</td>
-                <td style="width: 11%; "><div class="partial"></div>Manually</td>
-                <td style="width: 11%; "><div class="partial"></div>Manually</td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-            </tr>
-            <tr>
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://www.cisco.com/en/US/products/ps9402/index.html">Cisco Nexus, Cisco UCS blade Server</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/cisco">Cisco Plugin</a></td>
-                <td style="width: 11%; "><div class="no"></div>(not yet)</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div>with VLAN</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="partial"></div>?</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="partial"></div>?</td>
-            </tr>
-                <tr><td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://www.linuxfoundation.org/collaborate/workgroups/networking/bridge">Linux Bridge</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/linuxbridge">LinuxBridge</a></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="yes"></div>with VLAN</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-            </tr>
-            <tr>
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="https://github.com/trema/trema">Trema with Sliceable Switch or any OpenFlow Controller</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/nec">NEC</a></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div>with OpenFlow</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="partial"></div>only NEC product OpenFlow controller</td>
-                <td style="width: 11%; "><div class="partial"></div>only NEC product OpenFlow controller</td>
-                <td style="width: 11%; "><div class="yes"></div>packetfilter extension API</td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="partial"></div>manually</td>
-                <td style="width: 11%; "><div class="partial"></div>manually</td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-            </tr>
-            <tr>
-                <td class="cat" style="width: 11%; ">
-                    <a target="_blank" href="http://osrg.github.com/ryu/">Ryu Operating System</a>
-                </td>
-                <td style="width: 11%; "><a target="_blank" href="https://github.com/openstack/quantum/tree/master/quantum/plugins/ryu">RYU Plugin</a></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="yes"></div>with OpenFlow</td>
-                <td style="width: 11%; "><div class="yes"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-                <td style="width: 11%; "><div class="no"></div></td>
-            </tr>
-        </tbody>
-    </table>
+
+
+<div class="table-scroll">
+<table>
+<tr><th scope="col">Networking Solution</th><th scope="col">Quantum Plugin</th><th scope="col">Use OpenFlow</th><th scope="col">Overlay tunneling</th><th scope="col">L2 Isolation</th><th scope="col">L3 routing</th><th scope="col">Load Balancing</th><th scope="col">High Availability</th><th scope="col">Firewalling</th><th scope="col">QoS</th><th scope="col">Rate limiting</th><th scope="col">Metering</th><th scope="col">Monitoring</th><th scope="col">IDS / IPS</th></tr>
+<tr><th scope="row">
+<a href="http://floodlight.openflowhub.org" target="_blank">Floodlight OpenFlow Controller</a>
+</th><td><a href="https://github.com/floodlight/quantum-restproxy" target="_blank">restproxy</a></td><td>Yes</td><td>Yes</td><td>Yes with OpenFlow</td><td>No</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">
+<a href="http://www.bigswitch.com/" target="_blank">BigSwitch Controller</a>
+</th><td><a href="https://github.com/floodlight/quantum-restproxy" target="_blank">restproxy</a></td><td>Yes</td><td>Yes</td><td>Yes with OpenFlow</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Partial</td><td>Partial</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">
+<a href="http://www.midokura.com/midonet/" target="_blank">Midonet</a>
+</th><td><a href="https://github.com/midokura/midonet-openstack" target="_blank">midonet openstack</a></td><td>Yes</td><td>Yes</td><td>Yes Speaks to the OVS kernel module directly</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">
+<a href="http://nicira.com/en/network-virtualization-platform" target="_blank">Network Virtualization Plateform</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/nicira" target="_blank">Nicira</a></td><td>Yes</td><td>Yes</td><td>Yes with OpenFlow</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">
+<a href="http://openvswitch.org" target="_blank">Open-vSwitch</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/openvswitch" target="_blank">OVS Plugin</a></td><td>Yes</td><td>Yes</td><td>Yes with OpenFlow or VLAN</td><td>Partial static</td><td>Yes</td><td>No</td><td>Partial limited to one VIF per VM</td><td>Partial Manually</td><td>Partial Manually</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">
+<a href="http://www.cisco.com/en/US/products/ps9402/index.html" target="_blank">Cisco Nexus, Cisco UCS blade Server</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/cisco" target="_blank">Cisco Plugin</a></td><td>No (not yet)</td><td>Yes</td><td>Yes with VLAN</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Partial ?</td><td>Yes</td><td>Partial ?</td></tr>
+<tr><th scope="row">
+<a href="http://www.linuxfoundation.org/collaborate/workgroups/networking/bridge" target="_blank">Linux Bridge</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/linuxbridge" target="_blank">LinuxBridge</a></td><td>No</td><td>No</td><td>Yes with VLAN</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">
+<a href="https://github.com/trema/trema" target="_blank">Trema with Sliceable Switch or any OpenFlow Controller</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/nec" target="_blank">NEC</a></td><td>Yes</td><td>Yes</td><td>Yes with OpenFlow</td><td>Yes</td><td>Partial only NEC product OpenFlow controller</td><td>Partial only NEC product OpenFlow controller</td><td>Yes packetfilter extension API</td><td>No</td><td>Partial manually</td><td>Partial manually</td><td>No</td><td>No</td></tr>
+<tr><th scope="row">
+<a href="http://osrg.github.com/ryu/" target="_blank">Ryu Operating System</a>
+</th><td><a href="https://github.com/openstack/quantum/tree/master/quantum/plugins/ryu" target="_blank">RYU Plugin</a></td><td>Yes</td><td>Yes</td><td>Yes with OpenFlow</td><td>Yes</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+</table>
 </div>
 
 <br >

@@ -2,6 +2,8 @@
 title: "OpenStack in action 4: Ceph The De Facto Storage Backend for OpenStack"
 date: 2013-12-05 23:19:00
 slug: openstack-in-action-4-ceph-the-de-facto-storage-backend-for-openstack
+description: "Explore Ceph storage for OpenStack in this presentation from OpenStack in Action 4, with a look at the integration available at the time."
+seoTitle: "Ceph storage at OpenStack in Action 4"
 draft: false
 categories: ["presentation"]
 tags: ["presentation"]

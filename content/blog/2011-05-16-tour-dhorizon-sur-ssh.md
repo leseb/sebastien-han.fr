@@ -42,7 +42,7 @@ Cette version est supportée par toutes les distributions Debian ayant suivies W
 I.2. Fonctionnement
 -------------------
 
-![](/images/principe-ssh.png)
+![Établissement de la connexion entre client et serveur SSH](/images/principe-ssh.png)
 
 I.3. Installation
 -----------------
@@ -274,7 +274,7 @@ root# /etc/init.d/ssh restart
 
 On est souvent tenté de faire de la multi-connexion sur un serveur SSH, simplement parce que nous avons besoin d’un second shell pour effectuer une action en parallèle d’une autre. Il existe un moyen d’unifier les connexions dans un seul tunnel afin de ne pas avoir à se ré-authentifier (saisie de mot de passe ou échange de clef). L’ouverture de la connexion avec la création du tunnel désigne la connexion mère, ensuite suivent des connexions filles. Elles restent actives tant que la connexion mère fonctionne. Nous allons utiliser le paramètre Control master.
 
-![](/images/multiplexage-canal.png)
+![Plusieurs canaux logiques partagent une connexion SSH](/images/multiplexage-canal.png)
 
 Retour sur le fichier `ssh_config` et pas `sshd_config` !
 
@@ -344,7 +344,7 @@ Sous Windows, le logiciel le plus employé pour se connecter en SSH est PuTTY. C
 
 Une fois installé, lancez-le :
 
-![](/images/putty-gen.png)
+![Interface de génération de clés de PuTTYgen](/images/putty-gen.png)
 
 La configuration de PuTTY est très simple, voyez plutôt :
 
@@ -359,12 +359,12 @@ Lors de votre première connexion, PuTTY vous demande une confirmation de connex
 
 Cliquez sur Oui.
 
-![](/images/putty-log.png)
+![Journal de session PuTTY](/images/putty-log.png)
 
 Renseignez votre login et votre mot de passe.
 Appuyez sur Entrée !
 
-![](/images/putty-co.png)
+![Paramètres de connexion dans PuTTY](/images/putty-co.png)
 
 ###II.1.2. Authentification par clef publique / clef privé
 
@@ -438,31 +438,31 @@ Protéger vos clefs privés, au risque de perdre l’avantage de l’authentific
 
 Sous Windows nous allons utiliser PuTTY pour initialiser nos connexions SSH. L’établissement d’authentification n’est pas plus compliquée sous Windows (tout est graphique après tout !). Dans le répertoire d’installation de PuTTY se trouve PuTTYgen, un générateur de clef.
 
-![](/images/putty-key-gen.png)
+![Lancement de la génération de clés dans PuTTYgen](/images/putty-key-gen.png)
 
 Cliquez sur Generate et remuez votre souris dans la zone vide afin de générer des nombres aléatoires.
 
-![](/images/putty-key-gen-en-cours.png) 
+![Progression de la génération de clés dans PuTTYgen](/images/putty-key-gen-en-cours.png)
 
 Une fois terminé, enregistrez vos clef privé (.ppk) et publique (.pub) sur votre poste client. Maintenant il faut copier la clef publique dans le fichier `authorized_keys` de votre serveur, un simple `ctrl + c` et `ctrl + v` !
 
-![](/images/putty-key-gen-ok.png) 
+![Clé publique affichée après génération dans PuTTYgen](/images/putty-key-gen-ok.png)
 
 Maintenant il faut quelque peu modifier vos préférences dans PuTTY, tout d’abord sélectionnez le chemin votre clef privé :
 
-![](/images/key-path.png) 
+![Sélection du chemin de la clé dans PuTTY](/images/key-path.png)
 
 Ensuite renseignez votre login :
 
-![](/images/ssh-login-user.png) 
+![Nom d’utilisateur pour la connexion SSH](/images/ssh-login-user.png)
 
 Et enfin l’encode de caractère en UTF-8 :
 
-![](/images/ut8.png) 
+![Sélection de l’encodage UTF-8](/images/ut8.png)
 
 Enregistrez votre configuration et faîte un essai.
 
-![](/images/putty-auth-key.png) 
+![Paramètres d’authentification par clé dans PuTTY](/images/putty-auth-key.png)
 
 II.2. Redirection de port
 -------------------------
@@ -485,7 +485,7 @@ Ici je demande de rediriger mon port local 8080 vers le port 80 de ma machine di
 
 Toujours avec PuTTY
 
-![](/images/redirection-local-distant.png) 
+![Redirection du port local vers le serveur distant](/images/redirection-local-distant.png)
 
 Même principe que sous Linux, on ne modifie pas les paramètres proxy du navigateur et on fait un test sur le port 8080 de votre localhost.
 
@@ -505,7 +505,7 @@ ssh user@hostname -p 443 -R 8080:localhost:80
 
 Toujours à l’aide de PuTTY :
 
-![](/images/redirection-distant-local.png) 
+![Redirection du port distant vers la machine locale](/images/redirection-distant-local.png)
 
 Il ne vous reste plus qu’à faire un test depuis votre serveur.
 
@@ -533,7 +533,7 @@ X11Forwarding yes
 
 Nous allons commencer par paramétrer PuTTY en activant le X11 Forwarding :
 
-![](/images/x11-putty.png) 
+![Options de transfert X11 dans PuTTY](/images/x11-putty.png)
 
 Ensuite, [téléchargez l’émulateur X11](http://www.straightrunning.com/XmingNotes/), installez-le et lancez-le.
 
@@ -543,7 +543,7 @@ Maintenant saisissez une commande dans le terminal de PuTTY par exemple :
 root# iceweasel
 ```
 
-![](/images/x11-test.png)   
+![Test d’affichage d’une application X11 distante](/images/x11-test.png)
 
 ####II.2.4.3. Configuration client Linux
 
@@ -555,7 +555,7 @@ root# ssh -X -p 443 user@hostname
 
 Une fois connecté à la machine distante :
 
-![](/images/X11-linux.png) 
+![Transfert de l’affichage X11 sous Linux](/images/X11-linux.png)
 
 II.3. Proxy avec SSH ou HTTP Over SSH
 -------------------------------------
@@ -566,19 +566,19 @@ Concernant cette partie, je ne me tiens en aucun cas responsables des actions qu
 
 Capture avec Wireshark d’une requête sur `www.google.com` :
 
-![](/images/Sans-ProxySSH.png) 
+![Trajet de la connexion sans proxy SSH](/images/Sans-ProxySSH.png)
 
 Ici en posant un filtre sur http, toutes les requêtes sont visibles en clair.
 
 Capture d’une requête vers la version SSL de google :
 
-![](/images/google_SSL.png)
+![Connexion HTTPS à Google](/images/google_SSL.png)
 
 En posant un filtre sur SSL, on observe bien un échange au travers de SSL mais les données étant encryptés rien n’est interprétable.
 
 L’utilisation de SSL n’empĉhe pas les proxy réseaux de voir vers où sont initiées les connexions réseaux, par exemple ici on sait que l’adresse IP publique 209.85.227.139 correspond au serveur de Google. L’avantage du proxy SSH est la création du tunnel SSH, emprisonnant toutes vos requêtes de façon chiffrée. Ainsi une analyse réseau permet seulement de voir l’adresse de votre serveur SSH et rien d’autre :
 
-![](/images/proxy-ssh-windows.png)
+![Configuration du proxy SSH sous Windows](/images/proxy-ssh-windows.png)
 
 ###II.3.2. Proxy SOCKS
 
@@ -679,23 +679,23 @@ debug1: channel 13: free: direct-tcpip: listening port 3128 for api.ipinfodb.com
 
 Paramétrage dans Chromium :
 
-![](/images/pref-chromium-proxy.png)
+![Préférences réseau de Chromium](/images/pref-chromium-proxy.png)
 
 ####II.3.2.3. Mise en oeuvre avec SSH sous Windows
 
 On utilise toujours puTTY, on sélectionne D dans le forwarding :
 
-![](/images/param-putty-socks.png)
+![Configuration du tunnel SOCKS dans PuTTY](/images/param-putty-socks.png)
 
 Choisissez un port `> 1024` par exemple 1111.
 
 Renseignez les paramètres proxy dans votre navigateur, exemple avec Chrome/Chromium qui utilisent les paramètres système Windows :
 
-![](/images/socks-windows-param-proxy.png)
+![Paramètres du serveur proxy sous Windows](/images/socks-windows-param-proxy.png)
 
 Capture en local avec Wireshark, encore une fois on observe un trafic crypté (SSL) entre 2 noeuds du réseau :
 
-![](/images/sock-windows.png)
+![Adresse et port du proxy SOCKS sous Windows](/images/sock-windows.png)
 
 ###II.3.3. Proxy HTTP SQUID
 
@@ -724,19 +724,19 @@ root# /etc/init.d/squid restart
 
 Nous utilisons toujours PuTTY, pour cela il faut créer une règle de forward local sur le port d’écoute natif de SQUID (3128) :
 
-![](/images/putty-proxy-squid.png)
+![Paramètres du proxy Squid dans PuTTY](/images/putty-proxy-squid.png)
 
 Enregistrer cette règle dans votre profil de connexion PuTTY.
 
 Ensuite il faut paramétrer votre navigateur, exemple sous Chrome qui utilise les paramètres système d’Internet Explorer :
 
-![](/images/param-chrome-proxy-ssh.png)
+![Configuration de Chrome pour utiliser le proxy SSH](/images/param-chrome-proxy-ssh.png)
 
 ###II.3.4. Partager son proxy SSH
 
 Une option de PuTTY permet aux machines du réseau d’utiliser votre tunnel :
 
-![](/images/partage-proxy-ssh.png)
+![Partage du proxy SSH entre plusieurs clients](/images/partage-proxy-ssh.png)
 
 Il suffit de cocher Local ports accepts connections from other hosts. Les utilisateurs du réseau devront renseigner dans leurs paramètres proxy votre adresse IP privé et le port d’écoute 3128.
 
@@ -761,19 +761,19 @@ Sous Windows on utilise WinSCP, une interface graphique reposant sur SSH et le p
 
 Une fois installé, lancez-le, cliquez sur Editer pour créer un profil :
 
-![](/images/winscp-conf.png)
+![Paramètres de session WinSCP](/images/winscp-conf.png)
 
 Une fois votre profil crée cliquez sur Sauver… :
 
-![](/images/winscp-co.png)
+![Connexion au serveur distant dans WinSCP](/images/winscp-co.png)
 
 Cliquez sur Connecter :
 
-![](/images/winscp-mdp-co.png)
+![Invite de mot de passe WinSCP](/images/winscp-mdp-co.png)
 
 Entrez votre mot de passe et cliquez sur OK :
 
-![](/images/winscpp-global.png)
+![Affichage des fichiers locaux et distants dans WinSCP](/images/winscpp-global.png)
 
 À l’image d’un outil de connexion FTP vous retrouvez du côté droit le contenu de votre serveur et du côté gauche le contenu de votre machine cliente. WinSCP permet l’utilisation du drag n drop entre les deux environnements. Il propose des options supplémentaires comme l’ouverture de terminal distant mais à vous de fouiller un petit peu car ce n’est pas l’objet de l’article.
 

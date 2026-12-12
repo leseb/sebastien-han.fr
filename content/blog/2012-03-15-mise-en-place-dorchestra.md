@@ -28,7 +28,7 @@ Il regroupe plusieurs familles telles que:
 
 Orchestra offre la possibilité de manager son infrastructure depuis un seul point de contrôle et les déploiements de services. Comme un bon schéma vaut mieux que de longue discussion, je vous laisse observer:
 
-![](/images/orchestra-deploying.png)
+![Server deployment with Ubuntu Orchestra](/images/orchestra-deploying.png)
 
 Vous comprendrez donc qu’un serveur central (orchestra server) gère les déploiements sur toutes les machines de votre parc.
 Séquentiellement on obtient:
@@ -130,11 +130,11 @@ Rendez-vous  `http://ip_address_orchestra_server/cobbler_web/system/list`
 
 Si tout c’est bien passé vous devriez charger cette page:
 
-![](/images/orchestra-1.png)
+![Ubuntu Orchestra deployment screen](/images/orchestra-1.png)
 
 Rentrer les identifiants que vous avez saisis durant l’installation d’orchestra-server.
 
-![](/images/orchestra-2.png)
+![Ubuntu Orchestra deployment status](/images/orchestra-2.png)
 
 Aller dans `Systems > Create New System` et remplissez les champs comme suit:
 

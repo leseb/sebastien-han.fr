@@ -34,14 +34,14 @@ You can use some load-balancers for this purpose:
 
 Here a use case:
 
-![](/images/galera_use_cases_2.png)
+![Galera replication topology for multiple database nodes](/images/galera_use_cases_2.png)
 
 II. Setup
 =========
 
 I will re-use my last Galera configuration, here the architecture I set up:
 
-![](/images/haproxy_galera.png)
+![HAProxy distributing MySQL connections across Galera nodes](/images/haproxy_galera.png)
 
 <br />
 

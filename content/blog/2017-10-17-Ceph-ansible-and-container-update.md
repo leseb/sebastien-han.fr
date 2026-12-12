@@ -7,7 +7,7 @@ categories: []
 tags: []
 ---
 
-![Title](/images/image.png)
+<!-- Missing draft illustration: /images/image.png -->
 
 Hey you!
 I know, it has been a really long time and I believe I've never been that busy.

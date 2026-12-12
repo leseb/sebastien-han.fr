@@ -2,6 +2,7 @@
 title: CoreOS, a good operating system for your OpenStack controllers
 date: 2013-10-10 11:33:00
 slug: coreos-a-good-operating-system-for-your-openstack-controllers
+seoTitle: "Running OpenStack controllers on CoreOS"
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

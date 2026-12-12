@@ -2,6 +2,7 @@
 title: Introducing Ceph to OpenStack
 date: 2012-06-10 00:04:00
 slug: introducing-ceph-to-openstack
+description: "Follow a historical Ceph installation, from RADOS and OSDs to integrating distributed storage with OpenStack."
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]
@@ -2069,10 +2070,25 @@ int main(int argc, char **argv)
 ---
 <br />
 
-<h1>Final results</h1><link rel="stylesheet" href="http://www.compareninja.com/template/skins/Classic/skin.css" type="text/css">
-<div id="tableWrapper" style="width: 100%; "><table id="vsTable"><tbody><tr><td class="cat title" style="width: 50%; "></td><td class="title" style="width: 50%; "><div class="">Openstack + Ceph</div></td></tr><tr class="second"><td class="cat" style="width: 50%; "><div class="">Create RBD volume</div></td><td style="width: 50%; "><div class="yes"></div></td></tr><tr><td class="cat" style="width: 50%; "><div class="">Delete RBD volume</div></td><td style="width: 50%; "><div class="yes"></div></td></tr><tr class="second"><td class="cat" style="width: 50%; "><div class="">Snapshot RBD volume</div></td><td style="width: 50%; "><div class="yes"></div></td></tr><tr><td class="cat" style="width: 50%; "><div class="">Attaching RBD volume</div></td><td style="width: 50%; "><div class="yes"></div></td></tr><tr class="second"><td class="cat" style="width: 50%; "><div class="">Glance images storage backend (import)</div></td><td style="width: 50%; "><div class="yes"></div></td></tr><tr><td class="cat" style="width: 50%; "><div class="">Snapshot running instance to RBD</div></td><td style="width: 50%; "><div class="partial"></div></td></tr><tr class="second"><td class="cat" style="width: 50%; "><div class="">Booting from RBD</div></td><td style="width: 50%; "><div class="partial"></div></td></tr><tr><td class="cat" style="width: 50%; "><div class="">Booting from a snapshoted image</div></td><td style="width: 50%; "><div class="no"></div></td></tr><tr class="second"><td class="cat" style="width: 50%; "><div class="">Boot VMs from shared /var/lib/nova/instances</div></td><td style="width: 50%; "><div class="partial"></div></td></tr><tr class="second"><td class="cat" style="width: 50%; "><div class="">Live migration with CephFS</div></td><td style="width: 50%; "><div class="yes"></div></td></tr></tbody></table></div>
+<h2>Final results</h2>
+
+<div class="table-scroll" id="tableWrapper">
+<table id="vsTable">
+<tr><th scope="col"></th><th scope="col">Openstack + Ceph</th></tr>
+<tr><th scope="row">Create RBD volume</th><td>Yes</td></tr>
+<tr><th scope="row">Delete RBD volume</th><td>Yes</td></tr>
+<tr><th scope="row">Snapshot RBD volume</th><td>Yes</td></tr>
+<tr><th scope="row">Attaching RBD volume</th><td>Yes</td></tr>
+<tr><th scope="row">Glance images storage backend (import)</th><td>Yes</td></tr>
+<tr><th scope="row">Snapshot running instance to RBD</th><td>Partial</td></tr>
+<tr><th scope="row">Booting from RBD</th><td>Partial</td></tr>
+<tr><th scope="row">Booting from a snapshoted image</th><td>No</td></tr>
+<tr><th scope="row">Boot VMs from shared /var/lib/nova/instances</th><td>Partial</td></tr>
+<tr><th scope="row">Live migration with CephFS</th><td>Yes</td></tr>
+</table>
+</div>
 <br />
-<p>This table was created with <a href='http://www.compareninja.com' target='_blank'>Compare Ninja</a>.</p>
+<p>This table was created with Compare Ninja.</p>
 <br />
 
 ## Observations

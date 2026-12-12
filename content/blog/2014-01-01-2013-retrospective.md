@@ -94,7 +94,7 @@ Eventually, 2013 top 10 most viewed pages:
 6. [Introduction Au Cluster Sous Linux](http://www.sebastien-han.fr/blog/2011/07/04/introduction-au-cluster-sous-linux/)
 7. [Failover Active/passive on NFS Using Pacemaker and DRBD](http://www.sebastien-han.fr/blog/2012/04/30/failover-active-passive-on-nfs-using-pacemaker-and-drbd/)
 8. [Make Your RBD Fly With Flashcache](http://www.sebastien-han.fr/blog/2012/11/15/make-your-rbd-fly-with-flashcache/)
-9. [Ceph reminder](http://www.sebastien-han.fr/blog/ceph-reminder/)
+9. Ceph reminder (no longer available)
 10. [OpenStack Heat and Ceilometer Got Their Dashboard Panel](http://www.sebastien-han.fr/blog/2013/09/06/openstack-heat-and-ceilometer-got-their-dashboard-panel/)
 
 

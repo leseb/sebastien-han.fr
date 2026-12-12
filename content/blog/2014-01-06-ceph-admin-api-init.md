@@ -2,6 +2,7 @@
 title: Ceph admin API init script
 date: 2014-01-08 09:50:00
 slug: ceph-admin-api-init
+description: "Read a historical init script for managing the Ceph REST API service on systems that use traditional init scripts."
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]

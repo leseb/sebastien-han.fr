@@ -2,6 +2,7 @@
 title: "OpenStack Glance: disable cache management while using Ceph RBD"
 date: 2014-11-03 11:00:00
 slug: openstack-glance-disable-cache-management-while-using-ceph-rbd
+seoTitle: "Disable Glance cache management with Ceph RBD"
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

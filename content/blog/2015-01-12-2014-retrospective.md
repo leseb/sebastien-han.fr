@@ -39,7 +39,7 @@ The only remaining big patch is Nova and RBD snapshot which will likely land in 
 Don't get me wrong OpenStack is always moving and evolving rapidly and I keep working on the Ceph integration in OpenStack.
 We always have a session at the OpenStack summit dedicated for that.
 
-Last year expectations were mainly about Docker however I only wrote [3 articles](http://www.sebastien-han.fr/blog/categories/docker/).
+Last year expectations were mainly about Docker however I only wrote [3 articles](/categories/containers/).
 I still believe it is a big subject, I just don't have enough time to seriously dive into it.
 Although my general knowledge is pretty decent and I have been closely following the OpenStack integration.
 (I still have a blog post draft...)
@@ -50,7 +50,7 @@ I also wanted to build and easily deploy Ceph, this is how I started with Ansibl
 This is why in March 2014 I was announcing the ceph-ansible repository on the [Ceph GitHub](https://github.com/ceph/ceph-ansible).
 I am the [main contributor of this project](https://github.com/ceph/ceph-ansible/graphs/contributors), but also got many interest and nice commits.
 Things that I'm really happy about and for this I would like to thanks all the people that contributed to Ceph Ansible :).
-I don't write much [articles](http://www.sebastien-han.fr/blog/categories/ansible/) about Ansible but I write point release articles to give you some update.
+I don't write much [articles](/categories/ansible/) about Ansible but I write point release articles to give you some update.
 Otherwise you can always look at the repository and the [commits](https://github.com/ceph/ceph-ansible/commits/master), things are moving fast even though things tend to stabilised.
 
 <br />

@@ -2,6 +2,7 @@
 title: "CephDays London: Performance and benchmarking"
 date: 2013-10-11 23:15:00
 slug: cephdays-london-performance-and-benchmarking
+description: "How do you measure Ceph performance? Explore the benchmarks presented at Ceph Days London and compare the results with your own setup."
 draft: false
 categories: ["presentation"]
 tags: ["presentation"]

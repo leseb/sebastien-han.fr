@@ -13,34 +13,110 @@ Little study about the recent release of CloudStack as Apache Licence. Little ba
 
 <!--more-->
 
-<h2>Overview</h2><link rel="stylesheet" href="http://www.compareninja.com/template/skins/Classic/skin.css" type="text/css">
-<div id="tableWrapper" style="width: 100%; "><table id="vsTable"><tbody><tr><td class="cat title" style="width: 33%; "></td><td class="title" style="width: 33%; "><div class="">OpenStack</div></td><td class="title" style="width: 33%; "><div class="">CloudStack</div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Started</div></td><td style="width: 33%; " class="text"><div class="">2010</div></td><td style="width: 33%; " class="text"><div class="">2008</div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">Langage</div></td><td style="width: 33%; " class="text"><div class="">Python</div></td><td style="width: 33%; " class="text"><div class="">Java</div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Release cycle</div></td><td style="width: 33%; " class="text"><div class="">6 months</div></td><td style="width: 33%; " class="text"><div class="">6 months</div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">Current version</div></td><td style="width: 33%; " class="text"><div class="">5</div></td><td style="width: 33%; " class="text"><div class="">3</div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Licensing</div></td><td style="width: 33%; " class="text"><div class="">Apache</div></td><td style="width: 33%; " class="text"><div class="">Apache</div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">Category</div></td><td style="width: 33%; " class="text"><div class="">Framework</div></td><td style="width: 33%; " class="text"><div class="">Cloud operating system</div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Lead by</div></td><td style="width: 33%; " class="text"><div class="">Community</div></td><td style="width: 33%; " class="text"><div class="">Citrix</div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">Driven by</div></td><td style="width: 33%; " class="text"><div class="">Rackspace</div></td><td style="width: 33%; " class="text"><div class="">Citrix</div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Contributors</div></td><td style="width: 33%; " class="text"><div class="">160</div></td><td style="width: 33%; " class="text"><div class="">16</div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">Site</div></td><td style="width: 33%; " class="text"><div class="">http://www.openstack.org</div></td><td style="width: 33%; " class="text"><div class="">http://www.cloudstack.org</div></td></tr></tbody></table></div>
+<h2>Overview</h2>
+
+<div class="table-scroll" id="tableWrapper">
+<table id="vsTable">
+<tr><th scope="col"></th><th scope="col">OpenStack</th><th scope="col">CloudStack</th></tr>
+<tr><th scope="row">Started</th><td>2010</td><td>2008</td></tr>
+<tr><th scope="row">Langage</th><td>Python</td><td>Java</td></tr>
+<tr><th scope="row">Release cycle</th><td>6 months</td><td>6 months</td></tr>
+<tr><th scope="row">Current version</th><td>5</td><td>3</td></tr>
+<tr><th scope="row">Licensing</th><td>Apache</td><td>Apache</td></tr>
+<tr><th scope="row">Category</th><td>Framework</td><td>Cloud operating system</td></tr>
+<tr><th scope="row">Lead by</th><td>Community</td><td>Citrix</td></tr>
+<tr><th scope="row">Driven by</th><td>Rackspace</td><td>Citrix</td></tr>
+<tr><th scope="row">Contributors</th><td>160</td><td>16</td></tr>
+<tr><th scope="row">Site</th><td>http://www.openstack.org</td><td>http://www.cloudstack.org</td></tr>
+</table>
+</div>
 
 <br />
 
-<h2>Distro ready</h2><link rel="stylesheet" href="http://www.compareninja.com/template/skins/Classic/skin.css" type="text/css">
-<div id="tableWrapper" style="width: 100%; "><table id="vsTable"><tbody><tr><td class="cat title" style="width: 33%; "></td><td class="title" style="width: 33%; "><div class="">OpenStack</div></td><td class="title" style="width: 33%; "><div class="">CloudStack</div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Ubuntu</div></td><td style="width: 33%; "><div class="yes"></div></td><td style="width: 33%; "><div class="yes"></div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">Debian</div></td><td style="width: 33%; "><div class="yes"></div></td><td style="width: 33%; "><div class="no"></div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">OpenSUSE</div></td><td style="width: 33%; "><div class="yes"></div></td><td style="width: 33%; "><div class="no"></div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">REHL</div></td><td style="width: 33%; "><div class="yes"></div></td><td style="width: 33%; "><div class="yes"></div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">CentOS</div></td><td style="width: 33%; "><div class="yes"></div></td><td style="width: 33%; "><div class="yes"></div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">Fedora</div></td><td style="width: 33%; "><div class="yes"></div></td><td style="width: 33%; "><div class="no"></div></td></tr></tbody></table></div>
+<h2>Distro ready</h2>
+
+<div class="table-scroll">
+<table>
+<tr><th scope="col"></th><th scope="col">OpenStack</th><th scope="col">CloudStack</th></tr>
+<tr><th scope="row">Ubuntu</th><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Debian</th><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">OpenSUSE</th><td>Yes</td><td>No</td></tr>
+<tr><th scope="row">REHL</th><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">CentOS</th><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Fedora</th><td>Yes</td><td>No</td></tr>
+</table>
+</div>
 
 <br />
 
-<h2>Core components</h2> <div id="tableWrapper" style="width: 100%; "><table id="vsTable"><tbody><tr><td class="title" style="width: 33%; "><div class="">OpenStack</div></td><td class="title" style="width: 33%; "><div class="">CloudStack</div></td></tr><tr class="second"><td style="width: 33%; " class="text"><div class="">Nova</div></td><td style="width: 33%; " class="text"><div class=""> All-in-one </div></td></tr><tr><td style="width: 33%; " class="text"><div class="">Swift</div></td><td style="width: 33%; " class="text"><div class="">One cloud management machine</div></td></tr><tr class="second"><td style="width: 33%; " class="text"><div class="">Glance</div></td><td style="width: 33%; " class="text"><div class="">X hypervisors nodes</div></td></tr><tr><td style="width: 33%; " class="text"><div class="">Keystone</div></td><td style="width: 33%; "><div class="text"></div></td></tr><tr class="second"><td style="width: 33%; " class="text"><div class="">Horizon</div></td><td style="width: 33%; "><div class="text"></div></td></tr></tbody></table></div>
+<h2>Core components</h2>
+<div class="table-scroll">
+<table>
+<tr><th scope="col">OpenStack</th><th scope="col">CloudStack</th></tr>
+<tr><td>Nova</td><td> All-in-one</td></tr>
+<tr><td>Swift</td><td>One cloud management machine</td></tr>
+<tr><td>Glance</td><td>X hypervisors nodes</td></tr>
+<tr><td>Keystone</td><td></td></tr>
+<tr><td>Horizon</td><td></td></tr>
+</table>
+</div>
 
 <br />
 
-<h2>Hypervisor support</h2><link rel="stylesheet" href="http://www.compareninja.com/template/skins/Classic/skin.css" type="text/css">
-<div id="tableWrapper" style="width: 100%; "><table id="vsTable"><tbody><tr><td class="cat title" style="width: 33%; "></td><td class="title" style="width: 33%; "><div class="">OpenStack</div></td><td class="title" style="width: 33%; "><div class="">CloudStack</div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">KVM</div></td><td style="width: 33%; "><div class="yes"></div></td><td style="width: 33%; "><div class="yes"></div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">VmWare</div></td><td style="width: 33%; "><div class="yes"></div></td><td style="width: 33%; "><div class="yes"></div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Xen</div></td><td style="width: 33%; "><div class="partial"></div></td><td style="width: 33%; "><div class="yes"></div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">Oracle VM</div></td><td style="width: 33%; "><div class="no"></div></td><td style="width: 33%; "><div class="yes"></div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Hyper-V</div></td><td style="width: 33%; "><div class="no"></div></td><td style="width: 33%; "><div class="yes"></div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">XenServer</div></td><td style="width: 33%; "><div class="no"></div></td><td style="width: 33%; "><div class="yes"></div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Xen Cloud Platform</div></td><td style="width: 33%; "><div class="no"></div></td><td style="width: 33%; "><div class="yes"></div></td></tr></tbody></table></div>
+<h2>Hypervisor support</h2>
+
+<div class="table-scroll">
+<table>
+<tr><th scope="col"></th><th scope="col">OpenStack</th><th scope="col">CloudStack</th></tr>
+<tr><th scope="row">KVM</th><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">VmWare</th><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Xen</th><td>Partial</td><td>Yes</td></tr>
+<tr><th scope="row">Oracle VM</th><td>No</td><td>Yes</td></tr>
+<tr><th scope="row">Hyper-V</th><td>No</td><td>Yes</td></tr>
+<tr><th scope="row">XenServer</th><td>No</td><td>Yes</td></tr>
+<tr><th scope="row">Xen Cloud Platform</th><td>No</td><td>Yes</td></tr>
+</table>
+</div>
 
 <br />
 
-<h2>Relevant Features</h2> <div id="tableWrapper" style="width: 100%; "><table id="vsTable"><tbody><tr><td class="title" style="width: 33%; "><div class="">OpenStack</div></td><td class="title" style="width: 33%; "><div class="">CloudStack</div></td></tr><tr class="second"><td style="width: 33%; " class="text"><div class="">Mature object storage (swift)</div></td><td style="width: 33%; " class="text"><div class="">Out-of-the-box</div></td></tr><tr><td style="width: 33%; " class="text"><div class="">Nova core fairly stable</div></td><td style="width: 33%; " class="text"><div class="">Robust compute core</div></td></tr><tr class="second"><td style="width: 33%; " class="text"><div class="">Hype</div></td><td style="width: 33%; " class="text"><div class="">Well documented</div></td></tr><tr><td style="width: 33%; " class="text"><div class="">Trendy marketing impact</div></td><td style="width: 33%; " class="text"><div class="">Rich Management User Interface (company/customer side)  </div></td></tr><tr class="second"><td style="width: 33%; " class="text"><div class="">   </div></td><td style="width: 33%; " class="text"><div class="">Native AWS API set </div></td></tr></tbody></table></div>
+<h2>Relevant Features</h2>
+<div class="table-scroll">
+<table>
+<tr><th scope="col">OpenStack</th><th scope="col">CloudStack</th></tr>
+<tr><td>Mature object storage (swift)</td><td>Out-of-the-box</td></tr>
+<tr><td>Nova core fairly stable</td><td>Robust compute core</td></tr>
+<tr><td>Hype</td><td>Well documented</td></tr>
+<tr><td>Trendy marketing impact</td><td>Rich Management User Interface (company/customer side) </td></tr>
+<tr><td></td><td>Native AWS API set</td></tr>
+</table>
+</div>
 
 <br />
 
-<h2>Biggest Lacks</h2> <div id="tableWrapper" style="width: 100%; "><table id="vsTable"><tbody><tr><td class="title" style="width: 33%; "><div class="">OpenStack</div></td><td class="title" style="width: 33%; "><div class="">CloudStack</div></td></tr><tr class="second"><td style="width: 33%; " class="text"><div class="">Networking management, will be solved with Quantum in Folsom release </div></td><td style="width: 33%; " class="text"><div class="">No object storage</div></td></tr><tr><td style="width: 33%; " class="text"><div class="">   </div></td><td style="width: 33%; " class="text"><div class="">Less attention and participation than OpenStack</div></td></tr><tr class="second"><td style="width: 33%; " class="text"><div class="">    </div></td><td style="width: 33%; " class="text"><div class="">Community</div></td></tr></tbody></table></div>
+<h2>Biggest Lacks</h2>
+<div class="table-scroll">
+<table>
+<tr><th scope="col">OpenStack</th><th scope="col">CloudStack</th></tr>
+<tr><td>Networking management, will be solved with Quantum in Folsom release</td><td>No object storage</td></tr>
+<tr><td></td><td>Less attention and participation than OpenStack</td></tr>
+<tr><td></td><td>Community</td></tr>
+</table>
+</div>
 
 <br />
 
-<h2>Community statistics</h2> <div id="tableWrapper" style="width: 100%; "><table id="vsTable"><tbody><tr><td class="cat title" style="width: 33%; "></td><td class="title" style="width: 33%; "><div class="">OpenStack</div></td><td class="title" style="width: 33%; "><div class="">CloudStack</div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Forum total posts</div></td><td style="width: 33%; " class="text"><div class="">1853</div></td><td style="width: 33%; " class="text"><div class="">4241</div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">Forum total topics</div></td><td style="width: 33%; " class="text"><div class="">458</div></td><td style="width: 33%; " class="text"><div class="">1247</div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Forum total users</div></td><td style="width: 33%; " class="text"><div class="">633</div></td><td style="width: 33%; " class="text"><div class="">8269</div></td></tr><tr><td class="cat" style="width: 33%; "><div class="">Mailing list messages</div></td><td style="width: 33%; " class="text"><div class="">9604</div></td><td style="width: 33%; " class="text"><div class="">539</div></td></tr><tr class="second"><td class="cat" style="width: 33%; "><div class="">Mailing list active members</div></td><td style="width: 33%; " class="text"><div class="">2907</div></td><td style="width: 33%; " class="text"><div class="">???</div></td></tr></tbody></table></div>
+<h2>Community statistics</h2>
+<div class="table-scroll">
+<table>
+<tr><th scope="col"></th><th scope="col">OpenStack</th><th scope="col">CloudStack</th></tr>
+<tr><th scope="row">Forum total posts</th><td>1853</td><td>4241</td></tr>
+<tr><th scope="row">Forum total topics</th><td>458</td><td>1247</td></tr>
+<tr><th scope="row">Forum total users</th><td>633</td><td>8269</td></tr>
+<tr><th scope="row">Mailing list messages</th><td>9604</td><td>539</td></tr>
+<tr><th scope="row">Mailing list active members</th><td>2907</td><td>???</td></tr>
+</table>
+</div>
 
 ##What’s next?##
 
@@ -89,4 +165,4 @@ Bad future scenario
 > At the end you will be able to run your critical applications in your private cloud using CloudStack under an OpenStack swift layer (funny), from time to time you will need extra instances or simply need to run a public cloud. De facto you will use both AWS API and Eucalyptus tools to manage it. Eucalyptus tools will help you to migrate your workloads between your CloudStack private cloud and Amazon Web Services. This will bring you facilities to create, manage and maintain your hybrid cloud.
 
 
-Note: The tables were created with [http://www.compareninja.com](Compare Ninja)
+Note: The tables were created with Compare Ninja

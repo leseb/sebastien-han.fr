@@ -2,6 +2,7 @@
 title: Ceph RADOS benchmarks replica impacts
 date: 2013-12-09 15:37:00
 slug: ceph-rados-benchmarks-replica-impacts
+description: "Compare RADOS bandwidth at different replica counts and block sizes with a single operation in flight in this 2013 Ceph benchmark."
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]

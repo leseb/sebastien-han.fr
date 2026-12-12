@@ -28,7 +28,7 @@ TCM has several "default" backstore available (file, block, pscsi), tcmu is just
 
 Bla
 
-![Title](/images/tcmu-qemu.jpg)
+<!-- Missing draft illustration: /images/tcmu-qemu.jpg -->
 
 ## III. Container integration
 

@@ -2,6 +2,7 @@
 title: "Ceph is complaining: too many PGs"
 date: 2015-06-16 11:29:00
 slug: ceph-is-complaining-too-many-pgs
+description: "See an example of the Ceph health warning for too many placement groups per OSD and the threshold settings used at the time."
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]

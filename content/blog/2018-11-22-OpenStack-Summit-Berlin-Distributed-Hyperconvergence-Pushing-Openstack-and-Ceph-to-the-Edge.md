@@ -2,6 +2,8 @@
 title: "OpenStack Summit Berlin: Distributed Hyperconvergence Pushing Openstack and Ceph to the Edge"
 date: 2018-11-13 13:14:02
 slug: OpenStack-Summit-Berlin-Distributed-Hyperconvergence-Pushing-Openstack-and-Ceph-to-the-Edge
+description: "Explore how distributed hyperconvergence brings OpenStack compute and Ceph storage to edge sites in this Berlin summit talk."
+seoTitle: "OpenStack and Ceph at the edge, Berlin summit"
 draft: false
 categories: ["presentation"]
 tags: ["presentation"]

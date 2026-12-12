@@ -7,7 +7,7 @@ categories: []
 tags: []
 ---
 
-![Title](/blog/images/image.png)
+<!-- Missing draft illustration: /blog/images/image.png -->
 
 Hum, you don't?! :)
 

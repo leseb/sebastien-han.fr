@@ -18,7 +18,7 @@ I. Galera introduction
 
 MySQL/Galera is synchronous multi-master cluster for MySQL/InnoDB database. The application which commonly had access to your cluster can commit on each server, then Galera will replicate all the data accross the whole cluste. A commit is called an RBS event. For the high-availability purpose Galera needs a minimum of 3 machines even if it is able to work with 2 nodes. There are several replication methods like mysqldump (default) and Rsync. In order to manage the queue and the replication system, Galera uses a *Certification-based replication* feature. This functionnality provides an alternative againts the classic replication methods.
 
-![](/images/galera-cluster.png)
+![Replication between MySQL nodes in a Galera cluster](/images/galera-cluster.png)
 
 How does it work?
 
@@ -391,7 +391,7 @@ If the node 01 goes down, the second node will continue to perform commits, when
 
 ###II.2.3. Add a new node
 
-![](/images/add-node.png)
+![Adding a new node to the Galera cluster](/images/add-node.png)
 
 When you add a new node, the new one is called  `joiner` and the node which replicate is called  `donnor`. To add a new node you have to:
 

@@ -27,7 +27,7 @@ Two years ago, I was attending my very first KubeCon, at this time, we (Ceph tea
 
 Back then, even though Rook wasn't perfect, we decided to go with it and improve it over time.
 
-For the record, Rook is a storage orchestrator for Kubernetes, you can read more about orchestrator [on this blogpost announcement](link).
+[Rook](https://rook.io/) is a storage orchestrator for Kubernetes.
 Rook allows us to deploy, manage and upgrade Ceph in Kubernetes. It is capable of deploying more storage technologies than Ceph such as EdgeFS and CockroachDB to name a few, but my focus is on Ceph obviously.
 
 For almost a year now, I've started looking at Rook and contributing to it.
@@ -37,7 +37,7 @@ Stay tune for more blogging on Rook.
 
 ## Give Rook a try
 
-With a few commands, you can start playing and getting familiar with it, first download [minikube](link), once minikube is installed run the following commands:
+With a few commands, you can start playing and getting familiar with it, first download [minikube](https://minikube.sigs.k8s.io/docs/start/), once minikube is installed run the following commands:
 
 ```bash
 minikube start

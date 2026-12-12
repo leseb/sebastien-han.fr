@@ -2,6 +2,7 @@
 title: "OpenStack Glance: import images and convert them directly in Ceph"
 date: 2014-11-11 23:45:00
 slug: openstack-glance-import-images-and-convert-them-directly-in-ceph
+seoTitle: "Import and convert Glance images directly in Ceph"
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

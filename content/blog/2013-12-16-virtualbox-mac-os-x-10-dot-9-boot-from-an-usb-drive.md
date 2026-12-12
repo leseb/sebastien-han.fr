@@ -2,6 +2,7 @@
 title: "VirtualBox Mac OS X 10.9: boot from an USB drive"
 date: 2013-12-16 15:31:00
 slug: virtualbox-mac-os-x-10-dot-9-boot-from-an-usb-drive
+description: "Boot a VirtualBox virtual machine from a USB drive on OS X Mavericks using the steps from this historical walkthrough."
 draft: false
 categories: ["syslife"]
 tags: ["syslife"]

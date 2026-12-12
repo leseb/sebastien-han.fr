@@ -2,6 +2,7 @@
 title: Simple SSH Whitelist
 date: 2012-03-22 19:06:00
 slug: simple-ssh-whitelist
+description: "A short Linux administration note on restricting SSH access to an explicit list of allowed addresses."
 draft: false
 categories: ["syslife"]
 tags: ["syslife"]

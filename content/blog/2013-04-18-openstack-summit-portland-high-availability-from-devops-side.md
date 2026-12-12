@@ -2,6 +2,8 @@
 title: "OpenStack Summit Portland: High Availability from DevOps Side"
 date: 2013-04-18 23:07:00
 slug: openstack-summit-portland-high-availability-from-devops-side
+description: "What does high availability look like for an OpenStack operator? Revisit the DevOps perspective from the 2013 Portland summit."
+seoTitle: "OpenStack high availability from a DevOps perspective"
 draft: false
 categories: ["presentation"]
 tags: ["presentation"]

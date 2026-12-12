@@ -2,6 +2,8 @@
 title: "OpenStack Summit Vancouver: How to Survive an OpenStack Cloud Meltdown with Ceph"
 date: 2018-05-22 16:38:45
 slug: OpenStack-Summit-Vancouver-How-to-Survive-an-OpenStack-Cloud-Meltdown-with-Ceph
+description: "What happens when storage fails in an OpenStack cloud? Explore recovery with Ceph in this Vancouver summit presentation."
+seoTitle: "Surviving an OpenStack cloud meltdown with Ceph"
 draft: false
 categories: ["presentation"]
 tags: ["presentation"]

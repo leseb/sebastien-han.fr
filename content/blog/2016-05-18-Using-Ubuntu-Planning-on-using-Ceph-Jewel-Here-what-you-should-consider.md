@@ -2,6 +2,7 @@
 title: Using Ubuntu? Planning on using Ceph Jewel? Here what you should consider
 date: 2016-05-18 23:49:14
 slug: Using-Ubuntu-Planning-on-using-Ceph-Jewel-Here-what-you-should-consider
+seoTitle: "Planning a Ceph Jewel deployment on Ubuntu"
 draft: false
 categories: ["ceph"]
 tags: ["ceph", "ansible"]

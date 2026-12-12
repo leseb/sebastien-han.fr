@@ -2,6 +2,7 @@
 title: "CephDays Frankfurt: Ceph performance"
 date: 2014-02-27 23:28:00
 slug: cephdays-frankfurt-ceph-performance
+description: "Explore Ceph performance and benchmarking in this Ceph Days Frankfurt presentation, then compare the results with the earlier London session."
 draft: false
 categories: ["presentation"]
 tags: ["presentation"]

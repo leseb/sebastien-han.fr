@@ -26,7 +26,7 @@ I.2. Présentation de l’ outil utilisé
 
 Le RAID Over IP introduit un nouveau projet dans notre architecture : DRBD pour Distributed Replicated Block Device en anglais, ou périphérique en mode bloc répliqué et distribué en français. Celui-ci gère la synchronisation des données par blocks entre chaque périphérique block de chaque noeud d’un cluster. Les données sont répliquées à la volée à chaque fois que celles-ci sont écrites. Point qui a tout de même son importance DRBD n’est pas capable de gérer plus de 2 nodes mais si l’on en croit la roadmap du projet la version 9 devrait pouvoir en gérer plus. Voici un schéma du fonctionnement :
 
-![](/images/drbd-how.png)
+![Réplication de blocs entre deux nœuds DRBD](/images/drbd-how.png)
 
 Liste des principales fonctionnalités :
 
@@ -59,7 +59,7 @@ II. Mise en place
 
 La topologie proposée est la suivante :
 
-![](/images/archi-finale-raid-pacemaker-drbd.png)
+![Architecture associant RAID, réplication DRBD et basculement Pacemaker](/images/archi-finale-raid-pacemaker-drbd.png)
 
 Nos précédentes implémentations de cluster ne géraient que le failover (le basculement) ce qui en soit ne sert à rien si le cluster ne fournit aucun service. À des fins de tests c’est intéressant afin de comprendre la configuration des primitives mais concrètement personne n’utilise uniquement le failover entre deux serveurs. Dans cette topologie nous allons rajouter du service, ici un service de backup de données mais on peut également gérer cela comme du partage réseau en montant des lecteurs pour les utilisateurs. Les utilisateurs possèdent des lecteurs réseaux paramétrés avec l’IP virtuelle du cluster et le répertoire de partage. C’est complètement transparent.
 

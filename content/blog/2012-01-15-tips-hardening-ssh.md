@@ -2,6 +2,7 @@
 title: "Tips: Hardening SSH"
 date: 2012-01-15 01:26:00
 slug: tips-hardening-ssh
+description: "Retrouvez les conseils de configuration SSH de cet article historique sur l’administration de serveurs Linux."
 draft: false
 categories: ["syslife"]
 tags: ["syslife"]

@@ -2,6 +2,7 @@
 title: "Ceph: how to test if your SSD is suitable as a journal device?"
 date: 2014-10-10 12:12:00
 slug: ceph-how-to-test-if-your-ssd-is-suitable-as-a-journal-device
+seoTitle: "Testing SSDs for use as Ceph journals"
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]

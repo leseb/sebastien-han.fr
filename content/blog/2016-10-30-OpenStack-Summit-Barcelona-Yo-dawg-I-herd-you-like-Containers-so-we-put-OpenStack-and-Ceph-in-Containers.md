@@ -2,6 +2,8 @@
 title: "OpenStack Summit Barcelona: Yo dawg I herd you like Containers, so we put OpenStack and Ceph in Containers"
 date: 2016-10-30 14:16:18
 slug: OpenStack-Summit-Barcelona-Yo-dawg-I-herd-you-like-Containers-so-we-put-OpenStack-and-Ceph-in-Containers
+description: "Follow the Barcelona summit presentation on running OpenStack and Ceph in containers and explore the deployment architecture."
+seoTitle: "OpenStack and Ceph in containers at the Barcelona summit"
 draft: false
 categories: ["presentation"]
 tags: ["presentation"]

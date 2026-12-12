@@ -2,6 +2,7 @@
 title: Active/Passive failover cluster on a MySQL Galera Cluster with HAProxy (custom ocf agent)
 date: 2012-04-19 22:36:00
 slug: active-passive-failover-cluster-on-a-mysql-galera-cluster-with-haproxy-custom-ocf-agent
+seoTitle: "Galera failover with HAProxy and a custom OCF agent"
 draft: false
 categories: ["pacemaker"]
 tags: ["pacemaker"]
@@ -9,7 +10,7 @@ tags: ["pacemaker"]
 
 As promised, I will use a custom ocf agent for managing my HAProxy cluster
 
-![](/images/pacemaker-haproxy.png)
+![HAProxy failover managed by Pacemaker](/images/pacemaker-haproxy.png)
 
 <!--more-->
 

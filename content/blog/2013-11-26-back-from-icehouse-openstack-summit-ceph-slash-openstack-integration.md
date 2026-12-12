@@ -2,6 +2,7 @@
 title: "Back from Icehouse OpenStack summit: Ceph/OpenStack integration"
 date: 2013-11-26 16:55:00
 slug: back-from-icehouse-openstack-summit-ceph-slash-openstack-integration
+seoTitle: "Ceph integration at the OpenStack Icehouse summit"
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

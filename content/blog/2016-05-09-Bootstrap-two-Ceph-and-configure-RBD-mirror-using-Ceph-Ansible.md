@@ -2,6 +2,7 @@
 title: Bootstrap two Ceph and configure RBD mirror using Ceph Ansible
 date: 2016-05-09 17:04:34
 slug: Bootstrap-two-Ceph-and-configure-RBD-mirror-using-Ceph-Ansible
+seoTitle: "RBD mirroring across two clusters with Ceph Ansible"
 draft: false
 categories: ["ansible"]
 tags: ["ansible", "ceph"]

@@ -2,6 +2,7 @@
 title: "Inktank's guys are awesome"
 date: 2012-09-13 23:05:00
 slug: intanks-guys-are-awesome
+description: "A look back at how the Inktank team helped investigate a Ceph cluster problem after a CRUSH map change, starting with a question on IRC."
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]

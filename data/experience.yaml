@@ -6,6 +6,7 @@ skills:
     color: "oklch(0.72 0.17 250)"
     icon: praxis.svg
     link: https://praxis.fast/
+    article: /blog/2026-12-12-building-an-ai-gateway-in-rust
     description: |
       Maintainer of Praxis Core and Praxis AI. Building a programmable proxy framework
       in Rust and an AI gateway for model and agent traffic, with provider-aware routing,

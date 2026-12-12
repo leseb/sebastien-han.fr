@@ -1,9 +1,18 @@
 {{ define "main" }}
 <div class="blog-list-page">
+  {{ $paginator := .Paginator }}
+  <header class="archive-intro">
+    <h1>Engineering blog{{ if $paginator.HasPrev }}, page {{ $paginator.PageNumber }}{{ end }}</h1>
+    <p>Browse by <a href="/tags/">tag</a> or <a href="/categories/">category</a>.</p>
+    {{ if not $paginator.HasPrev }}
+    <p>New to Ceph on Kubernetes? Start with <a href="{{ relref . "2019-04-30-OpenStack-Summit-Denver-Rook-101.md" }}">Rook 101</a>,
+      then explore <a href="{{ relref . "2021-10-30-KubeCon-North-America-Virtual-Storage-and-Networking-Rook-on-Multus.md" }}">storage networking with Multus</a>.
+      For older systems, see the <a href="/tags/ceph/">Ceph archive</a>. Check the publication date before using historical commands.</p>
+    {{ end }}
+  </header>
   <div class="blog-post-container">
-    {{ $paginator := .Paginate (where .Pages "Params.draft" false) }}
-    {{ range $paginator.Pages }}
-    <article class="blog-list-article">
+    {{ range $i, $_ := $paginator.Pages }}
+    <article class="blog-list-article{{ if and (eq $i 0) (not $paginator.HasPrev) }} is-latest{{ end }}">
       <header>
         <h2 class="blog-list-article-title">
           <a href="{{ .Permalink }}">{{ .Title }}</a>
@@ -16,7 +25,7 @@
         <div class="blog-list-authors">
           <div class="blog-list-author">
             <a href="{{ .Site.Params.github }}">
-              <img class="blog-list-avatar" src="{{ .Site.Params.avatar }}" alt="{{ .Site.Params.author }}">
+              <img class="blog-list-avatar" src="{{ partial "avatar.html" . }}" alt="{{ .Site.Params.author }}">
             </a>
             <div class="blog-list-author-intro">
               <div class="blog-list-author-name">
@@ -27,8 +36,8 @@
         </div>
       </header>
 
-      {{ if .Summary }}
-      <p class="blog-list-excerpt">{{ .Summary | plainify | truncate 200 }}</p>
+      {{ with or .Description .Summary }}
+      <p class="blog-list-excerpt">{{ . | plainify | truncate 200 }}</p>
       {{ end }}
 
       {{ with .Params.tags }}
@@ -42,7 +51,7 @@
       </div>
       {{ end }}
 
-      <a href="{{ .Permalink }}" class="blog-list-read-more">Read more →</a>
+      <a href="{{ .Permalink }}" class="blog-list-read-more" aria-label="Read more about {{ .Title }}">Read more →</a>
     </article>
     {{ end }}
 

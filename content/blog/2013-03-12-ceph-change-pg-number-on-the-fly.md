@@ -2,6 +2,7 @@
 title: "Ceph: change PG number on the fly"
 date: 2013-03-12 21:11:00
 slug: ceph-change-pg-number-on-the-fly
+description: "Understand how Ceph placement groups map objects to OSDs and revisit the manual process used to adjust pool settings in 2013."
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]

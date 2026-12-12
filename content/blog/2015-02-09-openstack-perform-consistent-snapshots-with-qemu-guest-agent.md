@@ -2,6 +2,7 @@
 title: "OpenStack: perform consistent snapshots with Qemu Guest Agent"
 date: 2015-02-09 16:17:00
 slug: openstack-perform-consistent-snapshots-with-qemu-guest-agent
+seoTitle: "Consistent OpenStack snapshots with QEMU Guest Agent"
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

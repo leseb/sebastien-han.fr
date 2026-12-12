@@ -2,6 +2,7 @@
 title: Highly Available LVS
 date: 2012-10-19 01:17:00
 slug: highly-available-lvs
+description: "Learn how Linux Virtual Server distributes traffic across a cluster and explore an example of a highly available LVS deployment."
 draft: false
 categories: ["pacemaker"]
 tags: ["pacemaker"]

@@ -2,6 +2,7 @@
 title: Start considering Ceph as a backend for OpenStack Cinder (to replace LVM)
 date: 2014-06-02 19:23:00
 slug: start-considering-ceph-as-a-backend-for-openstack-cinder-replace-lvm
+seoTitle: "Replacing LVM with Ceph for OpenStack Cinder"
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

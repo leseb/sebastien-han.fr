@@ -7,7 +7,7 @@ categories: ["syslife"]
 tags: ["syslife"]
 ---
 
-![](/images/performance.png)
+![Comparaison des performances](/images/performance.png)
 
 Avant la mise en production il est indispensable de faire des benchmarks des différents services fonctionnants sur la machine. Voici ici quelques outils pour faire des tests de charge/performance rapides de votre infrastructure. Nous nous focaliserons sur les serveurs web. Les outils présentés ici ne sont en aucun cas suffisant pour de bon test pré-prod mais utiles pour un premier jet !
 

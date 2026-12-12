@@ -2,6 +2,7 @@
 title: Logging in Ceph
 date: 2013-01-07 13:06:00
 slug: logging-in-ceph
+description: "Explore how logging was configured in early Ceph deployments and check the settings against the version you run today."
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]

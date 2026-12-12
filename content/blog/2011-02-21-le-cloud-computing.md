@@ -31,7 +31,7 @@ Nous reviendrons en détail sur les modèles du Cloud dans les futurs articles.
 
 II. La gestion dans le modèle SPI
 =================================
-![](/images/SPI.png)
+![Les trois couches de services cloud, du matériel virtuel aux applications](/images/SPI.png)
 
 III. Modèles économique
 =======================
@@ -44,14 +44,14 @@ La location de services peut prendre différentes formes selon les opérateurs d
 III.1. Sans le Cloud Computing
 -----------------------------
 
-![](/images/sans-cloud.png)
+![Capacité fixe des serveurs face à une charge variable](/images/sans-cloud.png)
 
 On observe que selon les différentes étapes de la croissance nous sommes soit en surplus soit en manque de ressources.
 
 III.2. Avec le Cloud Computing
 ------------------------------
 
-![](/images/avec-cloud.png)
+![Ajustement de la capacité cloud à la demande](/images/avec-cloud.png)
 
 On observe que grâce au Cloud Computing nous sommes toujours au plus proche de nos besoins en consommation. Ce qui permet un lissage des coûts, de fortes économies et une très bonne réponse à la demande.
 
@@ -61,7 +61,7 @@ IV. Cas d'utilisations
 IV.1. Puissance ponctuelles
 ---------------------------
 
-![](/images/puissances-ponctuelle.png)
+![Capacité supplémentaire mobilisée pour une tâche ponctuelle](/images/puissances-ponctuelle.png)
 
 * Besoin inopiné et imprévisibles de ressource pour une période très courte
 * Ex : test de charge d’une nouvelle application avant mise en production
@@ -69,7 +69,7 @@ IV.1. Puissance ponctuelles
 IV.2. Croissance rapide
 -----------------------
 
-![](/images/croissance-rapide.png)
+![Augmentation rapide de la capacité nécessaire](/images/croissance-rapide.png)
 
 * Plus la demande augmente plus le Cloud fournit de ressources
 * La réponse à la demande est effective, bonne qualité de service
@@ -77,7 +77,7 @@ IV.2. Croissance rapide
 IV.3. Pics imprévisibles
 ------------------------
 
-![](/images/pics-imprevisibles.png)
+![Demande irrégulière avec des pics imprévisibles](/images/pics-imprevisibles.png)
 
 * Pics difficiles à prévoir
 * Lors de pics on fait une demande de ressources supplémentaires
@@ -85,7 +85,7 @@ IV.3. Pics imprévisibles
 IV.4. Pics prévisibles
 ----------------------
 
-![](/images/pics-previsibles.png)
+![Pics de charge à intervalles réguliers](/images/pics-previsibles.png)
 
 * Pics ponctuels comme par exemple la mise en ligne des résultats du baccalauréat
 * Ici les montées en charge sont prévisibles, tout comme la facture sur l’année

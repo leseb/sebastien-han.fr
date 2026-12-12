@@ -692,7 +692,7 @@ Here I'm about to introduce the integration of Flashcache on the HA stack with P
 
 <br />
 
-All the prerequisites about RBD and Paceamker can be found on my [previous article](http://www.sebastien-han.fr/blog/2012/07/06/nfs-over-rbd/). For the flashcache RA, it has been installed during the git clone. I would like to thank you Florian Haas from [Hastexo](hastexo.com) for this resource agent.
+All the prerequisites about RBD and Paceamker can be found on my [previous article](http://www.sebastien-han.fr/blog/2012/07/06/nfs-over-rbd/). For the flashcache RA, it has been installed during the git clone. I would like to thank you Florian Haas from Hastexo for this resource agent.
 
 First configure the rbd primitive:
 

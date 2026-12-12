@@ -2,6 +2,7 @@
 title: Ceph benchmarks
 date: 2012-08-26 14:23:00
 slug: ceph-benchmarks
+description: "Compare Ceph benchmarks on commodity hardware, including shared and dedicated replication networks, RADOS throughput and RBD performance."
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]
@@ -75,11 +76,11 @@ I used one or two private gigabit switches.
 
 Default topology, client writes and OSDs's replication use the same network link:
 
-![](/images/ceph_network_basic_setup.jpg)
+![Client writes and OSD replication share a network link](/images/ceph_network_basic_setup.jpg)
 
 Optimized topology, here the OSD internal replication is handle via the private switch:
 
-![](/images/ceph_network_improved_setup.jpg)
+![A separate private switch carries replication between OSDs](/images/ceph_network_improved_setup.jpg)
 
 
 <br />

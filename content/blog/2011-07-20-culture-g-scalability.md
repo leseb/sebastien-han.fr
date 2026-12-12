@@ -7,7 +7,7 @@ categories: ["syslife"]
 tags: ["syslife"]
 ---
 
-![](/images/scalability.png)
+![Comparaison des stratégies de montée en charge](/images/scalability.png)
 
 Introduction d’une nouvelle section sur le site: Culture G. Ici j’expose et définie brièvement certaines notions/termes technique. On débute donc avec « scalability », le terme revient très souvent lorsque l’on parle de cloud et de datacenter.
 

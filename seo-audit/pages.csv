@@ -1,0 +1,1430 @@
+url,kind,title,title_chars,description,desc_chars,h1,body_words,empty_or_missing_alt,canonical,missing_local_targets,http_resources,h2,h3,linked_from_home_transitively
+https://sebastien-han.fr/,list/home,Sébastien Han,13,Senior Principal Software Engineer,34,1,0,8,https://sebastien-han.fr/,,,4,12,True
+https://sebastien-han.fr/blog/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/2011/02/21/le-cloud-computing/,post,Le Cloud Computing | Sébastien Han,34,"
+
+Les grands acteurs du secteur informatique utilisent des datacenters pour promouvoir leurs services. Seulement ceux-ci ne les exploitent pas dans leur intégralité. Un datacenter ou centre de données est un bâtiment contenant des milliers de serveurs. Ces bâtiments sont soumis à des normes très rigoureuses en termes de sécurité et sont conçus par les architectures les plus brillants. Pour continuer à rentabiliser leurs infrastructures Google, Amazon, Microsoft et bien d’autres décidèrent de louer une partie de leurs ressources inutilisées. C’est là qu’est né le Cloud Computing !
+",587,7,1001,8,https://sebastien-han.fr/blog/2011/02/21/le-cloud-computing/,,,6,0,True
+https://sebastien-han.fr/blog/2011/03/16/les-paas/,post,Les PaaS | Sébastien Han,24,"
+Dans ce billet, nous revenons plus précisément sur les PaaS. Une analyse un peu plus précise du concept, qui vient en complément de l’article sur les généralités du Cloud Computing.",182,4,169,1,https://sebastien-han.fr/blog/2011/03/16/les-paas/,,,0,0,True
+https://sebastien-han.fr/blog/2011/03/16/les-saas/,post,Les SaaS | Sébastien Han,24,"
+Dans ce billet, nous revenons plus précisément sur les SaaS. Une analyse un peu plus précise du concept, qui vient en complément de l’article sur les généralités du Cloud Computing.",182,4,240,1,https://sebastien-han.fr/blog/2011/03/16/les-saas/,,,0,0,True
+https://sebastien-han.fr/blog/2011/03/19/google-apps-for-business/,post,Google Apps for Business | Sébastien Han,40,"
+Présentation de l’offre de Google sur le Cloud de service à travers un cas d’étude pour la migration d’un serveur de messagerie dans le Cloud ! Cette étude fût menée pour une entreprise, donnant lieu à une présentation afin d’évaluer les apports du Cloud sur leur infrastructure.",280,4,426,1,https://sebastien-han.fr/blog/2011/03/19/google-apps-for-business/,,,6,0,True
+https://sebastien-han.fr/blog/2011/03/19/les-iaas/,post,Les IaaS | Sébastien Han,24,"
+Dans ce billet, nous revenons plus précisément sur les IaaS. Une analyse un peu plus précise du concept, qui vient en complément de l’article sur les généralités du Cloud Computing.",182,4,94,1,https://sebastien-han.fr/blog/2011/03/19/les-iaas/,,,0,0,True
+https://sebastien-han.fr/blog/2011/03/19/les-xaas-et-types-de-cloud/,post,Les XaaS et types de Cloud | Sébastien Han,42,"
+
+XaaS, Anything as a Service
+",30,3,271,1,https://sebastien-han.fr/blog/2011/03/19/les-xaas-et-types-de-cloud/,,,0,0,True
+https://sebastien-han.fr/blog/2011/04/12/introduction-a-la-virtualisation/,post,Introduction à la virtualisation | Sébastien Han,48,"
+Pour l’optimisation des coûts la virtualisation est devenue une réelle nécessité pour les entreprises. Introduction à un concept vieux de plus de 30 ans mais qui correspond à l’avenir des architectures informatiques.",217,4,939,4,https://sebastien-han.fr/blog/2011/04/12/introduction-a-la-virtualisation/,,,7,1,True
+https://sebastien-han.fr/blog/2011/05/16/tour-dhorizon-sur-ssh/,post,Tour d'horizon sur SSH | Sébastien Han,38,"
+SSH ou Secure Shell est l’outil de prédilection de tout administrateur système. Ces utilisations peuvent être très variées. L’objectif de cet article est comprendre le fonctionnement de SSH et de faire un tour d’horizon sur ce protocole.",238,3,4245,32,https://sebastien-han.fr/blog/2011/05/16/tour-dhorizon-sur-ssh/,,,10,0,True
+https://sebastien-han.fr/blog/2011/06/26/pourquoi-avoir-un-nas-chez-soi/,post,Pourquoi avoir un NAS chez soi ? | Sébastien Han,48,"
+À l’heure où la dématérialisation écrase tous les supports physiques sur son passage, que va-t-il advenir de nos vieux lecteurs salon ? De plus le volume de données chez les particuliers augmentent considérablement (photos, vidéos de vacance). Seulement une crainte surgit, celle de perdre toutes nos précieuses données ! Pourquoi ne pas apporter un peu de redondance dans le stockage de nos données en utilisant un NAS ! Ayant récemment fait l’acquisition d’un NAS, c’est l’occasion d’en parler un peu ici !",509,3,1066,5,https://sebastien-han.fr/blog/2011/06/26/pourquoi-avoir-un-nas-chez-soi/,,,7,0,True
+https://sebastien-han.fr/blog/2011/06/27/introduction-au-raid-sous-linux/,post,Introduction au RAID sous Linux | Sébastien Han,47,"
+Le RAID, Redundant Arrays of Inexpensive Disks est une technologie permettant l’usage de plusieurs disques simultanément. Il peut optimiser les performances, gérer la tolérance de panne ou les deux à la fois. Ce tutoriel introduit une chaine de tutoriaux sur la HA (Hight Availability), Haute disponibilité. Nous débutons par la mise en place de RAID, pour ensuite voir les clusters et enfin le RAID over IP avec DRBD.",419,4,2294,1,https://sebastien-han.fr/blog/2011/06/27/introduction-au-raid-sous-linux/,,,5,0,True
+https://sebastien-han.fr/blog/2011/07/04/introduction-au-cluster-sous-linux/,post,Introduction au cluster sous Linux | Sébastien Han,50,"
+Ce tutoriel fait suite à celui sur la mise en place de RAID. Après avoir apporté de la redondance et de la tolérance de panne aux disques contenant les données il est également important voir crucial de faire la même chose pour les serveurs.",242,4,2194,4,https://sebastien-han.fr/blog/2011/07/04/introduction-au-cluster-sous-linux/,,,13,0,True
+https://sebastien-han.fr/blog/2011/07/18/raid-over-ip-en-mode-actif-slash-passif-sur-un-failover-cluster/,post,RAID Over IP en mode Actif/Passif sur un failover cluster | Sébastien Han,73,"
+Suite des tutos sur le haute disponibilité. Après avoir configuré des disques en RAID, mis 2 serveurs en cluster avec gestion du failover nous allons maintenant mettre en place du RAID 1 Over IP afin de disposer des mêmes données sur les disques de chaque serveurs membres du cluster. La topologie proposée est basée sur du RAID 0 sur les serveurs. Ici on passe aux choses sérieuses mais ne vous en faites pas vous êtes déjà des As du cluster !",445,4,2264,3,https://sebastien-han.fr/blog/2011/07/18/raid-over-ip-en-mode-actif-slash-passif-sur-un-failover-cluster/,,,4,0,True
+https://sebastien-han.fr/blog/2011/07/20/culture-g-scalability/,post,Culture G: Scalability | Sébastien Han,38,"
+Introduction d’une nouvelle section sur le site: Culture G. Ici j’expose et définie brièvement certaines notions/termes technique. On débute donc avec « scalability », le terme revient très souvent lorsque l’on parle de cloud et de datacenter.",244,3,630,1,https://sebastien-han.fr/blog/2011/07/20/culture-g-scalability/,,,5,0,True
+https://sebastien-han.fr/blog/2011/08/02/tips-reset-mot-de-passe-root-mysql/,post,Tips: reset mot de passe root MySQL | Sébastien Han,51,"Il y a peu j’ai du intervenir sur un serveur possedant une base de données MySQL. Problème, plus personne ne se rappelait le mot de passe de l’utilisateur root. Un site étant encore en ligne il me fallait trouver une solution rapide avec un downtime de MySQL inférieur à 2 secondes. Le script a été trouvé au hasard sur la toile, j’y ai apporté quelques modifications concernant la compatibilité des distributions. Sur Debian re-lancer le daemon MySQL par le script INIT fût necessaire alors que sur Ubuntu Server non. Bref un petit script bien pratique.",554,1,156,0,https://sebastien-han.fr/blog/2011/08/02/tips-reset-mot-de-passe-root-mysql/,,,0,0,True
+https://sebastien-han.fr/blog/2011/08/10/introduction-au-stockage-en-entreprise/,post,Introduction au stockage en entreprise | Sébastien Han,54,"
+Utiliser de bonnes solutions de stockage en entreprise est primordial car les données du SI sont plus importantes que tout. Les données étant critiques, il est important de comprendre les solutions de stockage disponibles afin ‘évaluer notre besoin. Ici nous allons décrire les 3 formes de stockage à savoir le DAS, NAS et le SAN et les technologies qui les composent.",369,5,1068,2,https://sebastien-han.fr/blog/2011/08/10/introduction-au-stockage-en-entreprise/,,,7,0,True
+https://sebastien-han.fr/blog/2011/08/15/tips-5-astuces-bash-1/,post,Tips: 5 astuces Bash – 1 | Sébastien Han,40,"
+M’étant imposé un rythme de deux semaines entre chaque tips, j’inaugure une petite section sur le langage Bash. Dans cette rubrique on retrouve généralement les commandes les plus utiles ainsi que les jolies découvertes.",221,1,92,1,https://sebastien-han.fr/blog/2011/08/15/tips-5-astuces-bash-1/,,,0,0,True
+https://sebastien-han.fr/blog/2011/09/15/tips-5-astuces-bash-2/,post,Tips: 5 astuces Bash – 2 | Sébastien Han,40,"
+Pour les amoureux du Bash on continue :)",41,1,165,1,https://sebastien-han.fr/blog/2011/09/15/tips-5-astuces-bash-2/,,,0,0,True
+https://sebastien-han.fr/blog/2011/10/02/optimisation-diverses-pour-magento/,post,Optimisation diverses pour Magento | Sébastien Han,50,"
+Pour faire suite au billet sur Nginx voici une liste non-exhaustives des différentes optimisations que l’on peut apporter à une plateforme propulsée par Magento. Concernant l’implémentation des solutions proposées cela fera l’objet d’autres billets.",250,9,657,1,https://sebastien-han.fr/blog/2011/10/02/optimisation-diverses-pour-magento/,,,0,0,True
+https://sebastien-han.fr/blog/2011/10/15/tips-5-astuces-bash-3/,post,Tips: 5 astuces Bash – 3 | Sébastien Han,40,"
+Pour les amoureux du Bash on continue  Celui-ci est orienté contrôle du terminal.",82,1,215,1,https://sebastien-han.fr/blog/2011/10/15/tips-5-astuces-bash-3/,,,0,0,True
+https://sebastien-han.fr/blog/2011/10/22/authentification-ssh-forte-par-deux-facteurs-avec-google-authenticator/,post,Authentification SSH forte par deux facteurs avec Google Authenticator | Sébastien Han,86,"
+Un long article a déjà été consacré à SSH. Google depuis tout juste 1 an a lancé son service de double authentification par token. Personnellement je l’utilise pour sécuriser mon compte Google et mon compte LastPass. Le projet Google Authenticator est un projet Open Source développé sous licence Apache 2.0. Une librairie PAM est également disponible. Un moyen supplémentaire d’ajouter de la sécurité lors de la connexion à votre serveur via SSH.",448,3,677,1,https://sebastien-han.fr/blog/2011/10/22/authentification-ssh-forte-par-deux-facteurs-avec-google-authenticator/,,,2,0,True
+https://sebastien-han.fr/blog/2011/11/15/tips-5-astuces-bash-4/,post,Tips: 5 astuces Bash – 4 | Sébastien Han,40,"
+Pour les amoureux du bash on continue :)",41,1,238,1,https://sebastien-han.fr/blog/2011/11/15/tips-5-astuces-bash-4/,,,0,0,True
+https://sebastien-han.fr/blog/2011/12/01/serveur-memcached-pour-magento/,post,Serveur Memcached pour Magento | Sébastien Han,46,"
+Suite de mes articles sur l’optimisation d’une infrastructure Magento. Ici nous détaillons la mise en place d’un serveur Memcached.",132,4,462,1,https://sebastien-han.fr/blog/2011/12/01/serveur-memcached-pour-magento/,,,0,0,True
+https://sebastien-han.fr/blog/2011/12/15/tips-5-astuces-bash-5/,post,Tips: 5 astuces Bash – 5 | Sébastien Han,40,"
+Pour les amoureux du Bash on continue  Celui-ci est orienté réseau.",68,1,232,1,https://sebastien-han.fr/blog/2011/12/15/tips-5-astuces-bash-5/,,,0,0,True
+https://sebastien-han.fr/blog/2012/01/03/opcode-cache-xcache-pour-magento/,post,OpCode cache: XCache pour Magento | Sébastien Han,49,Suite de mes articles sur l’optimisation d’une infrastructure Magento. Ici nous détaillons la mise en place de XCache et introduisons le concept des OpCode cacher.,163,2,520,1,https://sebastien-han.fr/blog/2012/01/03/opcode-cache-xcache-pour-magento/,,,0,0,True
+https://sebastien-han.fr/blog/2012/01/15/tips-hardening-ssh/,post,Tips: Hardening SSH | Sébastien Han,35,"
+Sécurisons SSH (oui oui !)",27,1,198,1,https://sebastien-han.fr/blog/2012/01/15/tips-hardening-ssh/,,,0,0,True
+https://sebastien-han.fr/blog/2012/02/01/benchmark-rapides-sur-un-serveur/,post,Benchmark rapides sur un serveur | Sébastien Han,48,"
+Avant la mise en production il est indispensable de faire des benchmarks des différents services fonctionnants sur la machine. Voici ici quelques outils pour faire des tests de charge/performance rapides de votre infrastructure. Nous nous focaliserons sur les serveurs web. Les outils présentés ici ne sont en aucun cas suffisant pour de bon test pré-prod mais utiles pour un premier jet !",390,3,789,1,https://sebastien-han.fr/blog/2012/02/01/benchmark-rapides-sur-un-serveur/,,,6,0,True
+https://sebastien-han.fr/blog/2012/02/07/introduction-a-juju-avec-lxc/,post,Introduction à Juju avec LXC | Sébastien Han,44,"
+Juju fait parti des nouveaux outils développés par Ubuntu dans sa gamme Ubuntu Cloud pour déployer votre infrastructure Cloud privé. Il fait parti intégrante du projet Orchestra. Actuellement Juju est en cours de développement. Il est toutefois possible de réaliser des tests soit avec des instances Amazon EC2 soit en local avec des LXC. Pour ma part j’ai testé cela à partir de conteneur LXC.",395,2,441,1,https://sebastien-han.fr/blog/2012/02/07/introduction-a-juju-avec-lxc/,,,0,0,True
+https://sebastien-han.fr/blog/2012/02/15/tips-installation-silencieuse-dubuntu-server/,post,Tips: Installation silencieuse d’Ubuntu Server | Sébastien Han,62,"
+Installer un OS à répétition pour faire des tests peut rapidement devenir une perte de temps quand bien même l’installation serait rapide. Le plus long se sont les interactions avec l’utilisateurs. Entendez par là les questions posées tout au long de l’installation: llocales, formatage etc… C’est Dustin Kirkland qui nous offre ce fichier de configuration. Je relais simplement l’information. Merci à lui",406,1,699,1,https://sebastien-han.fr/blog/2012/02/15/tips-installation-silencieuse-dubuntu-server/,,,0,0,True
+https://sebastien-han.fr/blog/2012/03/01/redis-cache-backend-pour-magento/,post,Redis: cache backend pour Magento | Sébastien Han,49,"
+Dans un précédent article, j’avais parlé de cacher vos sessions avec Memcached. Ici le principe reste identique, seulement nous utilisons une base de données NoSQL: Redis. Le but de cet article n’est pas de faire une introduction aux bases NoSQL, mais simplement de présenter l’utilisation de Redis dans un contexte avec Magento.",330,4,1474,1,https://sebastien-han.fr/blog/2012/03/01/redis-cache-backend-pour-magento/,,,3,0,True
+https://sebastien-han.fr/blog/2012/03/07/configurer-un-honeypot-ssh/,post,Configurer un Honeypot SSH | Sébastien Han,42,"
+Dans cet article nous allons traiter de la mise en place d’un Honeypot.",72,3,781,1,https://sebastien-han.fr/blog/2012/03/07/configurer-un-honeypot-ssh/,,,0,0,True
+https://sebastien-han.fr/blog/2012/03/15/mise-en-place-dorchestra/,post,Mise en place d’Orchestra | Sébastien Han,41,"
+Orchestra est l’outil développé par Ubuntu pour déployer votre propre Cloud privé. Celui-ci est notamment utilisé par Canonical pour gérer son infrastructure Ubuntu Cloud. Pour cela il se base sur plusieurs projets qui ont fait leur preuves par leur robustesse au file des années.",281,3,939,4,https://sebastien-han.fr/blog/2012/03/15/mise-en-place-dorchestra/,,,4,0,True
+https://sebastien-han.fr/blog/2012/03/19/fresh-start/,post,Fresh start | Sébastien Han,27,sebastien-han.fr version 2 explained.,37,5,258,0,https://sebastien-han.fr/blog/2012/03/19/fresh-start/,,,0,0,True
+https://sebastien-han.fr/blog/2012/03/19/managing-ntp/,post,Working with time | Sébastien Han,33,"
+I’m late, I’m late, For a very important date. No time to say “Hello, Goodbye”. I’m late, I’m late, I’m late, I’m late!
+When you setup a new environment, it’s critical to setup the right and the same time on each servers.",222,5,619,2,https://sebastien-han.fr/blog/2012/03/19/managing-ntp/,,,3,0,True
+https://sebastien-han.fr/blog/2012/03/22/simple-ssh-whitelist/,post,Simple SSH Whitelist | Sébastien Han,36,SImple SSH whitelist,20,1,149,0,https://sebastien-han.fr/blog/2012/03/22/simple-ssh-whitelist/,,,0,0,True
+https://sebastien-han.fr/blog/2012/04/01/mysql-multi-master-replication-with-galera/,post,MySQL multi-master replication with Galera | Sébastien Han,58,"
+Setup MySQL master-master replication with Galera",50,4,3771,3,https://sebastien-han.fr/blog/2012/04/01/mysql-multi-master-replication-with-galera/,,,6,0,True
+https://sebastien-han.fr/blog/2012/04/08/mysql-galera-cluster-with-haproxy/,post,MySQL-Galera cluster with HAproxy | Sébastien Han,49,"
+When I started working on Open Stack, I had to investigate about the HA of the nova component. Unfortunatly the nova configuration needed a single entry point to connect to the MySQL database. The solution that came to me was to use HAProxy on top of my existing Galera cluster.",279,4,1411,3,https://sebastien-han.fr/blog/2012/04/08/mysql-galera-cluster-with-haproxy/,,,5,0,True
+https://sebastien-han.fr/blog/2012/04/11/maasively-buggy/,post,MAASively buggy? | Sébastien Han,32,"
+Couple of days ago Canonical annonced his new tool called MAAS, Metal as a Service. It makes it easy to set up the hardware on which to deploy any service that needs to scale up and down dynamically. With a simple web interface, you can add, commission, update and recycle your servers at will. As your needs change, you can respond rapidly, by adding new nodes and dynamically re-deploying them between services. When the time comes, nodes can be retired for use outside the MAAS. First test, impressions and some feedback.",525,3,952,5,https://sebastien-han.fr/blog/2012/04/11/maasively-buggy/,,,0,1,True
+https://sebastien-han.fr/blog/2012/04/15/active-passive-failover-cluster-on-a-mysql-galera-cluster-with-haproxy-lsb-agent/,post,Active/Passive failover cluster with Pacemaker on a MySQL-Galera cluster with HAProxy (LSB agent) | Sébastien Han,113,"
+Here I’m going to setup high-availability features in our current infrastructure. I will add a new HAProxy node and will use pacemaker.",136,4,2559,3,https://sebastien-han.fr/blog/2012/04/15/active-passive-failover-cluster-on-a-mysql-galera-cluster-with-haproxy-lsb-agent/,,,7,0,True
+https://sebastien-han.fr/blog/2012/04/19/active-passive-failover-cluster-on-a-mysql-galera-cluster-with-haproxy-custom-ocf-agent/,post,Active/Passive failover cluster on a MySQL Galera Cluster with HAProxy (custom ocf agent) | Sébastien Han,105,"As promised, I will use a custom ocf agent for managing my HAProxy cluster
+",75,2,223,1,https://sebastien-han.fr/blog/2012/04/19/active-passive-failover-cluster-on-a-mysql-galera-cluster-with-haproxy-custom-ocf-agent/,,,0,0,True
+https://sebastien-han.fr/blog/2012/04/22/lsb-compatibility-checks-script/,post,LSB Compatibility Checks script | Sébastien Han,47,"Sometimes you want to provide high availability on a service. Unfortunately there is no resource agent available by the provider. Thus you have to use the LSB script, which is also fine. Before that you just have to be sure that your LSB script is compatible. I wrote a simple bash script to figure this out :).",311,1,442,0,https://sebastien-han.fr/blog/2012/04/22/lsb-compatibility-checks-script/,,,0,0,True
+https://sebastien-han.fr/blog/2012/04/24/cluster-faq/,post,Cluster FAQ | Sébastien Han,27,"
+Some useful tips and tricks for managing your pacemaker cluster.",65,1,644,1,https://sebastien-han.fr/blog/2012/04/24/cluster-faq/,,,10,0,True
+https://sebastien-han.fr/blog/2012/04/25/DRBD-split-brain/,post,DRBD split-brain in Pacemaker | Sébastien Han,45,"Working with DRBD it’s not always easy, espacially when you add extra layer like pacemaker to bring high-availability to your platform. I’ve recently been through a weird issue with my high fault tolerance pacemaker cluster which is composed of 3 resources:
+
+IPaddr2
+LSB nfs-kernel
+DRBD
+",287,1,890,0,https://sebastien-han.fr/blog/2012/04/25/DRBD-split-brain/,,,0,0,True
+https://sebastien-han.fr/blog/2012/04/26/respawn-a-pacemaker-cluster/,post,Respawn a pacemaker cluster | Sébastien Han,43,"Issue type: pacemaker nfs/drbd cluster
+
+6 posts all around the web
+
+2 deviant from my configuration
+the rest.. no answer.
+
+
+
+Seems legit.",137,1,434,0,https://sebastien-han.fr/blog/2012/04/26/respawn-a-pacemaker-cluster/,,,2,0,True
+https://sebastien-han.fr/blog/2012/04/27/simply-audit-a-pacemaker-based-cluster/,post,Simply audit a pacemaker based cluster | Sébastien Han,54,"
+Simply audit a cluster platform based on pacemaker.",52,1,188,0,https://sebastien-han.fr/blog/2012/04/27/simply-audit-a-pacemaker-based-cluster/,,,5,0,True
+https://sebastien-han.fr/blog/2012/04/30/failover-active-passive-on-nfs-using-pacemaker-and-drbd/,post,Failover active/passive on NFS using Pacemaker and DRBD | Sébastien Han,71,Bring High-availability to your NFS server!,43,5,1315,0,https://sebastien-han.fr/blog/2012/04/30/failover-active-passive-on-nfs-using-pacemaker-and-drbd/,,,1,0,True
+https://sebastien-han.fr/blog/2012/05/01/open-source-history/,post,Open Source History | Sébastien Han,35,"Always good to remenber!
+",25,1,4,1,https://sebastien-han.fr/blog/2012/05/01/open-source-history/,,,0,0,True
+https://sebastien-han.fr/blog/2012/05/04/maasive-round-2/,post,MAASive round 2 | Sébastien Han,31,"
+Finally, Ubuntu 12.04 came out! And I was pretty excited to re-try MAAS.
+Good news! This time, I was able to go further!",121,3,3109,9,https://sebastien-han.fr/blog/2012/05/04/maasive-round-2/,,,2,0,True
+https://sebastien-han.fr/blog/2012/05/08/the-war-for-open-source-clouds/,post,The War for Open Source Clouds | Sébastien Han,46,"
+Little study about the recent release of CloudStack as Apache Licence. Little battle between OpenStack and CloudStack, FIGHT!",126,1,457,0,https://sebastien-han.fr/blog/2012/05/08/the-war-for-open-source-clouds/,,http://www.compareninja.com/template/skins/Classic/skin.css http://www.compareninja.com/template/skins/Classic/skin.css http://www.compareninja.com/template/skins/Classic/skin.css,8,0,True
+https://sebastien-han.fr/blog/2012/05/13/active-passive-failover-using-keepalived-on-a-galera-cluster-with-haproxy/,post,Active/Passive failover using Keepalived on a MySQL Galera cluster with HAProxy | Sébastien Han,95,"
+The simplest and the quickest implementation of heartbeat check.",65,2,349,1,https://sebastien-han.fr/blog/2012/05/13/active-passive-failover-using-keepalived-on-a-galera-cluster-with-haproxy/,,,2,0,True
+https://sebastien-han.fr/blog/2012/05/17/openstack-high-avavailability-1/,post,OpenStack High Availability 1/?? | Sébastien Han,48,"
+First article of a long serie to build an highly available OpenStack platform. This one is more a state of art about the OpenStack HA.",135,1,407,0,https://sebastien-han.fr/blog/2012/05/17/openstack-high-avavailability-1/,,http://www.compareninja.com/template/skins/Classic/skin.css,1,0,True
+https://sebastien-han.fr/blog/2012/05/21/openstack-high-availability-rabbitmq/,post,OpenStack High Availability: RabbitMQ | Sébastien Han,53,"
+Rabbitmq has his own buildin cluster management system. Here, we don’t need Pacemaker, everything is managed by RabbitMQ itself.",129,3,696,0,https://sebastien-han.fr/blog/2012/05/21/openstack-high-availability-rabbitmq/,,,1,2,True
+https://sebastien-han.fr/blog/2012/05/22/connection-state-of-a-nic-interface/,post,Connection state of a NIC | Sébastien Han,41,Sometimes you want to know if the network cable is plug but you don’t want to go to the server room.,100,1,197,0,https://sebastien-han.fr/blog/2012/05/22/connection-state-of-a-nic-interface/,,,0,0,True
+https://sebastien-han.fr/blog/2012/05/26/differences-between-active-active-and-active-passive-cluster/,post,Differences between active-active and active-passive cluster | Sébastien Han,76,Common thoughts and working of clustering forms. Pick up from the Sybase HA documentation. Good reminder :-),108,3,272,0,https://sebastien-han.fr/blog/2012/05/26/differences-between-active-active-and-active-passive-cluster/,,,0,0,True
+https://sebastien-han.fr/blog/2012/06/05/managing-open-source-cloud-platforms/,post,Managing Open Source Cloud Platforms | Sébastien Han,52,"
+Several ways to manage your private cloud with Open Source softwares!",70,1,122,1,https://sebastien-han.fr/blog/2012/06/05/managing-open-source-cloud-platforms/,,http://www.compareninja.com/template/skins/Classic/skin.css http://www.compareninja.com/template/skins/Classic/skin.css http://www.compareninja.com/template/skins/Classic/skin.css,3,0,True
+https://sebastien-han.fr/blog/2012/06/10/introducing-ceph-to-openstack/,post,Introducing Ceph to OpenStack | Sébastien Han,45,,0,6,11867,0,https://sebastien-han.fr/blog/2012/06/10/introducing-ceph-to-openstack/,,http://www.compareninja.com/template/skins/Classic/skin.css,19,6,True
+https://sebastien-han.fr/blog/2012/06/14/delete-a-tenant-in-openstack/,post,Delete a tenant in OpenStack | Sébastien Han,44,"If you are running on OpenStack Essex, you should have some problem to delete a tenant.",87,1,393,0,https://sebastien-han.fr/blog/2012/06/14/delete-a-tenant-in-openstack/,,,0,0,True
+https://sebastien-han.fr/blog/2012/06/17/introducing-flashcache/,post,Introducing FlashCache | Sébastien Han,38,"
+FlashCache is a generic write back block level storage caching solution developed by Facebook. It’s actively used in production within Facebook and released as GPL v2 license.",176,2,320,0,https://sebastien-han.fr/blog/2012/06/17/introducing-flashcache/,,,0,0,True
+https://sebastien-han.fr/blog/2012/06/20/setup-cloud-pipe-vpn-in-openstack/,post,Setup Cloud Pipe VPN in OpenStack | Sébastien Han,49,"
+This article mainly re-uses the OpenStack official documentation. Since the latter has errors in it, I fixed them. It’s fully functionnal under Ubuntu 12.04 distro.",165,3,1771,0,https://sebastien-han.fr/blog/2012/06/20/setup-cloud-pipe-vpn-in-openstack/,,,6,2,True
+https://sebastien-han.fr/blog/2012/06/24/use-rbd-on-a-client/,post,Use RBD on a client | Sébastien Han,35,Quick tip on Ceph. The linux kernel RBD (rados block device) driver allows striping a linux block device over multiple distributed object store data objects. The libceph module takes care of that.,196,1,272,0,https://sebastien-han.fr/blog/2012/06/24/use-rbd-on-a-client/,,,0,0,True
+https://sebastien-han.fr/blog/2012/06/28/openstack-glance-keystone-ha/,post,OpenStack: Glance and Keystone HA | Sébastien Han,49,"
+The purpose of this article is to achieve high-availability for some OpenStack components.",91,4,1200,0,https://sebastien-han.fr/blog/2012/06/28/openstack-glance-keystone-ha/,,,0,0,True
+https://sebastien-han.fr/blog/2012/07/02/openstack-nova-components-ha/,post,OpenStack: Nova components HA | Sébastien Han,45,"
+I wrote all the missing resource agents related to the nova ecosystem. All the RAs are available on my Github. All the ’nova’ RAs mainly re-use the structure of the resource agent written by Martin Gerhard Loschwitz from Hastexo. See here.",240,3,764,0,https://sebastien-han.fr/blog/2012/07/02/openstack-nova-components-ha/,,,3,0,True
+https://sebastien-han.fr/blog/2012/07/03/download-a-glance-image-from-rbd/,post,Download a Glance image from RBD | Sébastien Han,48,"Quick tip.
+If you want to download a glance image stored in a RBD backend.",74,1,163,0,https://sebastien-han.fr/blog/2012/07/03/download-a-glance-image-from-rbd/,,,0,0,True
+https://sebastien-han.fr/blog/2012/07/04/remove-a-mds-server-from-a-ceph-cluster/,post,Remove a MDS server from a Ceph cluster | Sébastien Han,55,"Quick tip.
+If you don’t use CephFS, you don’t need a MDS server. However if you installed it simply to try CephFS and if you’r done playing with it here is how to delete the MDS server.",185,1,210,0,https://sebastien-han.fr/blog/2012/07/04/remove-a-mds-server-from-a-ceph-cluster/,,,0,0,True
+https://sebastien-han.fr/blog/2012/07/06/nfs-over-rbd/,post,NFS over RBD | Sébastien Han,28,"
+Since CephFS is not most mature component in Ceph, you won’t consider to use it on a production platform. In this article, I offer a possible solution to expose RBD to a shared filesystem.",189,1,1107,0,https://sebastien-han.fr/blog/2012/07/06/nfs-over-rbd/,,,0,0,True
+https://sebastien-han.fr/blog/2012/07/09/management-server/,post,Management server | Sébastien Han,33,"
+Management server setup! Short introduction of Puppet and MCollective :)",73,3,702,0,https://sebastien-han.fr/blog/2012/07/09/management-server/,,,6,0,True
+https://sebastien-han.fr/blog/2012/07/10/delete-a-vm-in-an-error-state/,post,Delete a VM in an error state | Sébastien Han,45,Quick script to delete all the intances in error state.,55,1,162,0,https://sebastien-han.fr/blog/2012/07/10/delete-a-vm-in-an-error-state/,,,0,0,True
+https://sebastien-han.fr/blog/2012/07/11/play-with-openstack-instance-metadata/,post,Play with OpenStack instance metadata | Sébastien Han,53,"
+Nova API metadata.",19,3,299,0,https://sebastien-han.fr/blog/2012/07/11/play-with-openstack-instance-metadata/,,,0,0,True
+https://sebastien-han.fr/blog/2012/07/12/openstack-block-migration/,post,OpenStack block migration | Sébastien Han,41,"
+Block migration, the best compromise possible?",47,4,1237,0,https://sebastien-han.fr/blog/2012/07/12/openstack-block-migration/,,,4,0,True
+https://sebastien-han.fr/blog/2012/07/16/rbd-objects/,post,RBD objects analysis | Sébastien Han,36,"
+A little bit more about RBD objects…",37,2,614,0,https://sebastien-han.fr/blog/2012/07/16/rbd-objects/,,,2,0,True
+https://sebastien-han.fr/blog/2012/07/19/make-the-network-of-your-vms-fly-with-virtio-driver/,post,Make the network of your VMs fly with the virtio driver | Sébastien Han,71,"
+Bring gigabit to your VM’s NIC!",32,4,534,0,https://sebastien-han.fr/blog/2012/07/19/make-the-network-of-your-vms-fly-with-virtio-driver/,,,0,0,True
+https://sebastien-han.fr/blog/2012/07/23/tips-watch-your-nova-log-at-the-same-time/,post,Tip: watch your nova log at the same time | Sébastien Han,57,"I never thought about blogging this, but I think it can be useful for those of you who don’t know this little tool called: Multitail.",133,1,135,0,https://sebastien-han.fr/blog/2012/07/23/tips-watch-your-nova-log-at-the-same-time/,,,0,0,True
+https://sebastien-han.fr/blog/2012/07/26/broken-rake-after-update-to-mountain-lion/,post,Broken rake after update to Mountain Lion | Sébastien Han,57,"As you may have noticed, I blog using Octopress.
+I just updated to Mac OS X Mountain Lion and the first s*** happened.
+I use an amazing project called pow to preview all my article before deploying them to S3.
+Usually I run a terminal tab with the rake watch command and see this output:",287,1,318,0,https://sebastien-han.fr/blog/2012/07/26/broken-rake-after-update-to-mountain-lion/,,,0,0,True
+https://sebastien-han.fr/blog/2012/07/29/tip-ceph-public-slash-private-network-configuration/,post,Tip Ceph: public/private network configuration | Sébastien Han,62,"
+While strolling within the ceph mailing list, I came accross something really useful, something that I was looking for :)",122,1,248,0,https://sebastien-han.fr/blog/2012/07/29/tip-ceph-public-slash-private-network-configuration/,,,0,0,True
+https://sebastien-han.fr/blog/2012/08/01/corosync-rrp-configuration/,post,Corosync: Redundant Ring Protocol | Sébastien Han,49,"
+Putting a Lord of the Rings picture could have been too cliché, so I opted for this… RRP abbreviation stands for Redundant Ring Protocol. A way to achieve HA on top of bonded interface.",186,4,887,0,https://sebastien-han.fr/blog/2012/08/01/corosync-rrp-configuration/,,,2,0,True
+https://sebastien-han.fr/blog/2012/08/03/openstack-auto-assign-floating-ip/,post,OpenStack: Auto assign floating IP | Sébastien Han,50,"
+It can be really handy to auto assign floating IP addresses to every new instance.",83,1,181,0,https://sebastien-han.fr/blog/2012/08/03/openstack-auto-assign-floating-ip/,,,0,0,True
+https://sebastien-han.fr/blog/2012/08/06/multi-mysql-instances-with-galera/,post,Multi MySQL instances with Galera | Sébastien Han,49,"
+No! This article is not about Ben-Hur or some other ancient Rome’s history facts. It’s yet another article about Galera, I don’t introduce Galera anymore. This how-to will help you to run multiple MySQL instance replicated thanks to Galera.",241,4,1666,0,https://sebastien-han.fr/blog/2012/08/06/multi-mysql-instances-with-galera/,,,6,2,True
+https://sebastien-han.fr/blog/2012/08/09/ceph-build-your-monitor-map/,post,Ceph tip: build your monitor map | Sébastien Han,48,"
+If you want to change or rebuild a new set of monitor servers, you will need to manipulate the monmap. This monmap is exchange between every monitors.",151,1,175,0,https://sebastien-han.fr/blog/2012/08/09/ceph-build-your-monitor-map/,,,0,0,True
+https://sebastien-han.fr/blog/2012/08/14/ceph-admin-socket/,post,Ceph admin socket | Sébastien Han,33,"
+The release of the first stable version of Ceph brought a lot of improvment at admin socket level. This is a really useful command that you should use.",152,1,635,0,https://sebastien-han.fr/blog/2012/08/14/ceph-admin-socket/,,,0,0,True
+https://sebastien-han.fr/blog/2012/08/17/ceph-storage-node-maintenance/,post,"Ceph: maintenance mode, use case and common operations | Sébastien Han",70,"
+Quick tips about how to manage a production environement. A simple use case here put your ceph journal on a SSD on a production cluster while clients are writting.",164,1,541,0,https://sebastien-han.fr/blog/2012/08/17/ceph-storage-node-maintenance/,,,0,0,True
+https://sebastien-han.fr/blog/2012/08/26/ceph-benchmarks/,post,Ceph benchmarks | Sébastien Han,31,"
+The time has come to perform some benchmark with Ceph. You expect (or not), they are there, my Ceph’s benchmarks!",114,15,4200,2,https://sebastien-han.fr/blog/2012/08/26/ceph-benchmarks/,,,20,18,True
+https://sebastien-han.fr/blog/2012/08/29/setup-galera-with-sst-xtrabackup-method/,post,Setup Galera with SST XtraBackup method | Sébastien Han,55,,0,3,945,0,https://sebastien-han.fr/blog/2012/08/29/setup-galera-with-sst-xtrabackup-method/,,,3,0,True
+https://sebastien-han.fr/blog/2012/08/31/ceph-cli-output-analysis/,post,Ceph cli output analysis | Sébastien Han,40,"
+Brief analysis of the ceph -s command :)",41,2,464,0,https://sebastien-han.fr/blog/2012/08/31/ceph-cli-output-analysis/,,,5,0,True
+https://sebastien-han.fr/blog/2012/09/03/why-you-should-use-galera/,post,Why should you use Galera? | Sébastien Han,42,"
+Why should you use Galera instead of the classical MySQL replication!",70,1,142,0,https://sebastien-han.fr/blog/2012/09/03/why-you-should-use-galera/,,,0,0,True
+https://sebastien-han.fr/blog/2012/09/07/make-a-rbd-attached-persistent-on-reboot/,post,Make a volume persistent on reboot | Sébastien Han,50,"
+Quick and short introduction to a well known bug in nova-volume. I simply want to point it out because I think it could be useful.",131,1,134,0,https://sebastien-han.fr/blog/2012/09/07/make-a-rbd-attached-persistent-on-reboot/,,,0,0,True
+https://sebastien-han.fr/blog/2012/09/11/fencing-lxc-containers-with-stonith/,post,Fencing LXC containers with STONITH | Sébastien Han,51,"
+Introducing fencing on LXC container.",38,5,1622,0,https://sebastien-han.fr/blog/2012/09/11/fencing-lxc-containers-with-stonith/,,,5,0,True
+https://sebastien-han.fr/blog/2012/09/13/intanks-guys-are-awesome/,post,Inktank's guys are awesome | Sébastien Han,42,"
+Inktank’s guys are awesome!",28,1,193,0,https://sebastien-han.fr/blog/2012/09/13/intanks-guys-are-awesome/,,,0,0,True
+https://sebastien-han.fr/blog/2012/09/16/pacemaker-load-balancing-with-clone/,post,Pacemaker load-balancing with Clone | Sébastien Han,51,"
+Introducing the load-balancing feature with Pacemaker.",55,1,377,0,https://sebastien-han.fr/blog/2012/09/16/pacemaker-load-balancing-with-clone/,,,0,0,True
+https://sebastien-han.fr/blog/2012/09/19/openstack-play-with-quota/,post,Openstack: play with quota | Sébastien Han,42,"
+Short introduction to quota in OpenStack.",42,1,256,1,https://sebastien-han.fr/blog/2012/09/19/openstack-play-with-quota/,,,0,0,True
+https://sebastien-han.fr/blog/2012/09/22/openstack-memory-overcommit/,post,Openstack: memory overcommit | Sébastien Han,44,"
+I couple of days ago I noticed that I never tested the overcommit capability in OpenStack",90,1,449,0,https://sebastien-han.fr/blog/2012/09/22/openstack-memory-overcommit/,,,0,0,True
+https://sebastien-han.fr/blog/2012/09/25/from-nova-network-to-quantum/,post,From nova-network to quantum | Sébastien Han,44,"
+Before starting anything I’d like highlight the fact that this article was co-written with Emilien Macchi, who has a better expertise on Quantum that I do. In this article, we focused on both aspects of nova-network and quantum. We did not want to compare the two or similarly make them take each other head-on. This article is just a step back about the state of the networking in OpenStack. Basically what did we lose and what did we gain?",442,1,386,0,https://sebastien-han.fr/blog/2012/09/25/from-nova-network-to-quantum/,,http://www.compareninja.com/template/skins/Classic/skin.css,1,0,True
+https://sebastien-han.fr/blog/2012/09/28/quantum-plugin-comparison/,post,Quantum plugin comparison | Sébastien Han,41,"
+Folsom has been released, it’s probably time for some of you to deploy OpenStack. This is a follow up to the article titled From nova-network to Quantum. One of the main question with Folsom is: which Quantum plugin should I use? The answer could be in this article! Another article co-written with Emilien Macchi. Deep dive into the available plugins in Quantum for OpenStack Folsom.",385,1,452,0,https://sebastien-han.fr/blog/2012/09/28/quantum-plugin-comparison/,,http://www.compareninja.com/template/skins/Classic/skin.css http://www.compareninja.com/template/skins/Classic/skin.css,2,0,True
+https://sebastien-han.fr/blog/2012/10/02/introducing-ceph-deploy/,post,Introducing ceph-deploy | Sébastien Han,39,"
+It’s been a while that I heard that mkcephfs was deprecated, but for the benefit of which tool? I have named ceph-deploy. The project is young and it’s work in progress but at a reasonnable advancement. Let’s get a first impression!",233,3,493,0,https://sebastien-han.fr/blog/2012/10/02/introducing-ceph-deploy/,,,1,0,True
+https://sebastien-han.fr/blog/2012/10/05/xtradb-slash-galera-and-bonded-interface/,post,Xtradb/Galera and bonded interface | Sébastien Han,50,"
+Very short post about an issue I’ve been through while deploying a new XtraDB cluster.",87,1,328,0,https://sebastien-han.fr/blog/2012/10/05/xtradb-slash-galera-and-bonded-interface/,,,0,0,True
+https://sebastien-han.fr/blog/2012/10/08/delete-a-vm-in-error-state-folsom/,post,Delete a VM in error state (Folsom) | Sébastien Han,51,Little update of my previous script for Folsom.,47,1,197,0,https://sebastien-han.fr/blog/2012/10/08/delete-a-vm-in-error-state-folsom/,,,0,0,True
+https://sebastien-han.fr/blog/2012/10/10/galera-arbitrator-resource-agent/,post,Galera arbitrator resource agent | Sébastien Han,48,"
+If you run XtraDB/Galera in a 2 nodes cluster, it implies that on a split-brain event both nodes will goes down. That’s the default behavior of the cluster management system of Galera. This could be changed but we don’t really want that. This is why we use garbd in order to prevent split-brain situation. Basically it connects to your cluster and acts as a member. Let’s say someone, inadvertently bring down the dedicated link interface of your cluster, you’re in big trouble. In this particular situation garbd will act as a replication replay. That will let you some time to investigate about the outage without any downtime.",630,1,646,0,https://sebastien-han.fr/blog/2012/10/10/galera-arbitrator-resource-agent/,,,0,0,True
+https://sebastien-han.fr/blog/2012/10/15/ceph-data-placement/,post,Ceph: placement groups | Sébastien Han,38,"
+Quick overview about placement groups within Ceph.",51,1,1049,0,https://sebastien-han.fr/blog/2012/10/15/ceph-data-placement/,,,0,0,True
+https://sebastien-han.fr/blog/2012/10/17/sorry-im-french/,post,Sorry I'm French... | Sébastien Han,35,"
+Unusual post for unusual situation. Try to put an end to the massacre.",71,1,191,0,https://sebastien-han.fr/blog/2012/10/17/sorry-im-french/,,,0,0,True
+https://sebastien-han.fr/blog/2012/10/19/highly-available-lvs/,post,Highly Available LVS | Sébastien Han,36,"
+Highly Available LVS.",22,3,2157,0,https://sebastien-han.fr/blog/2012/10/19/highly-available-lvs/,,,8,3,True
+https://sebastien-han.fr/blog/2012/10/22/ceph-inject-configuration-without-restart/,post,Ceph: inject configuration without restart | Sébastien Han,58,"
+Usually, you don’t always want to restart your daemon everytime you change your configuration. Fortunatly, Ceph supports parameter injection!",142,1,167,0,https://sebastien-han.fr/blog/2012/10/22/ceph-inject-configuration-without-restart/,,,0,0,True
+https://sebastien-han.fr/blog/2012/10/29/optimized-your-ssd/,post,Optimized your SSD | Sébastien Han,34,"
+I would like to share with you readers some of the optimizations I made on the SSDs storing my Ceph Journals. This article has been placed into the ceph categorie, but it’s more general best practices SSDs.",207,1,797,0,https://sebastien-han.fr/blog/2012/10/29/optimized-your-ssd/,,,6,0,True
+https://sebastien-han.fr/blog/2012/11/01/manage-your-symlin-with-pacemaker/,post,Manage your symlinks with Pacemaker | Sébastien Han,51,"
+Manages symlinks into a shared partition, which is shared among several machines.",82,1,331,0,https://sebastien-han.fr/blog/2012/11/01/manage-your-symlin-with-pacemaker/,,,0,0,True
+https://sebastien-han.fr/blog/2012/11/05/tip-add-a-specific-keypair-to-a-flavor/,post,Tip: Add a specific keypair to a flavor | Sébastien Han,55,"
+Folsom brought a lot of new features, however while playing with nova-manage, I came across a new option, option that I found very useful and that I’m about to share with you.",176,1,296,0,https://sebastien-han.fr/blog/2012/11/05/tip-add-a-specific-keypair-to-a-flavor/,,,0,0,True
+https://sebastien-han.fr/blog/2012/11/07/tip-lock-an-instance-against-admin-permission/,post,Tip: lock an instance against admin permissions | Sébastien Han,63,"
+Couple of days ago I was looking for a way to lock an instance but something more powerful than a simple lock via the nova API.",128,1,222,0,https://sebastien-han.fr/blog/2012/11/07/tip-lock-an-instance-against-admin-permission/,,,0,0,True
+https://sebastien-han.fr/blog/2012/11/09/tip-openstack-retrieve-usage-statictic/,post,Tip: OpenStack Retrieve usage statictics | Sébastien Han,56,"
+While waiting for the Ceilometer project to be ready, nova provides some facilities to retrieve simple statistics. A little overview about the available commands.",163,3,440,0,https://sebastien-han.fr/blog/2012/11/09/tip-openstack-retrieve-usage-statictic/,,,2,0,True
+https://sebastien-han.fr/blog/2012/11/15/make-your-rbd-fly-with-flashcache/,post,Make your RBD fly with flashcache | Sébastien Han,49,"
+In this article, I will introduce the Block device cacher concept and the different solutions available. I will also (because it’s the title of the article) explain how to increase the performance of an RBD device with the help of flashcache in a Ceph cluster.",261,5,6322,0,https://sebastien-han.fr/blog/2012/11/15/make-your-rbd-fly-with-flashcache/,https://sebastien-han.fr/blog/2012/11/15/make-your-rbd-fly-with-flashcache/hastexo.com,,10,9,True
+https://sebastien-han.fr/blog/2012/11/26/last-friday-failover-and-stonith-were-evil-dot-dot-dot/,post,Last friday failover and Stonith were evil... | Sébastien Han,61,"
+Friday, end of the week, almost week-end, almost time to enjoy the warm weather of my hometown and yet…",104,4,1087,0,https://sebastien-han.fr/blog/2012/11/26/last-friday-failover-and-stonith-were-evil-dot-dot-dot/,,,0,0,True
+https://sebastien-han.fr/blog/2012/12/03/ceph-and-mds/,post,Ceph and MDS | Sébastien Han,28,"
+I’ve been often asked a couple of time, why CephFS is not ready? Does this statment is still true?",99,2,298,0,https://sebastien-han.fr/blog/2012/12/03/ceph-and-mds/,,,3,0,True
+https://sebastien-han.fr/blog/2012/12/05/openstack-and-rsyslog/,post,Openstack and rsyslog | Sébastien Han,37,"
+I don’t want to see my logs poluted by INFO messages saying “hey, I’m running!”. No thanks, it burns my I/O cycles for nothing. If it doesn’t work I have a monitoring system for that and if it’s broken I simply change the log level to DEBUG. Of course it’s personal thoughts, however for those you who are interested just click ;-).",333,4,539,0,https://sebastien-han.fr/blog/2012/12/05/openstack-and-rsyslog/,,,6,0,True
+https://sebastien-han.fr/blog/2012/12/07/ceph-2-speed-storage-with-crush/,post,Ceph: manage storage zones with CRUSH | Sébastien Han,53,"
+This article introduces a simple use case for storage providers. For some reasons some customers would like to pay more for a fast storage solution and other would prefer to pay less for a reasonnable storage solution.",219,4,958,0,https://sebastien-han.fr/blog/2012/12/07/ceph-2-speed-storage-with-crush/,,,5,2,True
+https://sebastien-han.fr/blog/2012/12/10/openstack-perform-consistent-snapshots/,post,OpenStack: perform consistent snapshots | Sébastien Han,55,"
+Make consistent instance or volume snapshots.",46,1,547,0,https://sebastien-han.fr/blog/2012/12/10/openstack-perform-consistent-snapshots/,,,0,0,True
+https://sebastien-han.fr/blog/2012/12/12/cleanup-keystone-tokens/,post,Cleanup keystone tokens | Sébastien Han,39,"
+Every once in a while you really want to cleanup the token table of the Keystone database. A couple of weeks ago while backuping my cloud controller I noticed that the backup of the Keystone database was longer than the other databases. After that, I checked the size of the dump (compressed) 60MB. Hummm but there is almost nothing in the Keystone database: users, tenants… wait.. could it be TOKENS?!",403,2,914,0,https://sebastien-han.fr/blog/2012/12/12/cleanup-keystone-tokens/,,,3,0,True
+https://sebastien-han.fr/blog/2012/12/18/noac-performance-impact-on-web-applications/,post,NFS attribute caching performance impact on web applications | Sébastien Han,76,"
+A couple of days ago, I had some issues with NFS consistency, not every servers were up to date. Some servers had the good version of the file some hadn’t. However performing a ls -l seemed to fixed tempory the problem after each update (where a simple ls didn’t). Indeed issuing ls with the -l option triggers stat() where ls doesn’t, just because file attributes are called from the stats() function. I needed to investigate…",428,3,977,0,https://sebastien-han.fr/blog/2012/12/18/noac-performance-impact-on-web-applications/,,,4,0,True
+https://sebastien-han.fr/blog/2012/12/20/where-does-my-instance-run/,post,Where does my instance run? | Sébastien Han,43,"
+Several way to know where your instances run.",46,3,813,0,https://sebastien-han.fr/blog/2012/12/20/where-does-my-instance-run/,,,2,0,True
+https://sebastien-han.fr/blog/2012/12/21/christmas-break/,post,Christmas break | Sébastien Han,31,"Quick post to say that next week, I’m off. So don’t expect any blog posts, and you should not! You should enjoy Christmas magic and brace yourself for new year eve ;-).
+I’ll see you next year, until then enjoy the end of year and Merry Christmas / Joyeux Noël.",260,1,51,0,https://sebastien-han.fr/blog/2012/12/21/christmas-break/,,,0,0,True
+https://sebastien-han.fr/blog/2013/01/06/happy-new-year-2013/,post,Happy New Year 2013 | Sébastien Han,35,"
+2012 was a really exciting year full of good stuff. But 2013 is already well on its way, so let’s not waste time and jump right in to whatever 2013 may bring!
+First of all, I wish to everyone that reads this article a Happy New Year. I’ve been blogging for almost 2 years now, but I’ve been really active and focused since March 2012. My contract at Stone-IT / Smile will end in March. As of April I will be joining eNovance as a Cloud Engineer.
+
+Best wishes for 2013!
+",470,1,91,0,https://sebastien-han.fr/blog/2013/01/06/happy-new-year-2013/,,,0,0,True
+https://sebastien-han.fr/blog/2013/01/07/logging-in-ceph/,post,Logging in Ceph | Sébastien Han,31,"
+Configure logging in Ceph.",27,1,183,0,https://sebastien-han.fr/blog/2013/01/07/logging-in-ceph/,,,0,0,True
+https://sebastien-han.fr/blog/2013/01/09/openstack-maintenance-mode/,post,OpenStack maintenance mode | Sébastien Han,42,"
+Some tips for performing smooth maintenance in OpenStack.",58,3,254,0,https://sebastien-han.fr/blog/2013/01/09/openstack-maintenance-mode/,,,2,0,True
+https://sebastien-han.fr/blog/2013/01/11/disable-cephx-for-v0-dot-55-and-higher/,post,Disable CephX for v0.55 and higher | Sébastien Han,50,"
+A lot of new features came with the version 0.55 of Ceph, one of them is that CephX authentication is enable by default. If you run v0.48 Argonaut without CephX and want to update to the latest Bobtail, you might run through some problems if you don’t edit your configuration file.",282,1,202,0,https://sebastien-han.fr/blog/2013/01/11/disable-cephx-for-v0-dot-55-and-higher/,,,0,0,True
+https://sebastien-han.fr/blog/2013/01/15/sound-problem-with-chrome-24-on-mac-os-x-10-dot-8-2/,post,Sound problems with Chrome 24 on Mac OS X 10.8.2 | Sébastien Han,64,"Shortest article ever written on my blog…
+From time to time I notice that switching from my audio local source to my Airplay station (and the other way around) somehow muted the sound on Chrome. After some googling I noticed that the problem came from a flash player plugin. You just need to disable it.
+For this go to chrome://plugins, Show details an then disable the PPAPI plugin located in:
+/Applications/Google Chrome.app/Contents/Versions/24.0.1312.52/Google Chrome Framework.framework/Internet Plug-Ins/PepperFlash/PepperFlashPlayer.plugin
+
+
+Hope it helps!
+`
+",566,1,80,0,https://sebastien-han.fr/blog/2013/01/15/sound-problem-with-chrome-24-on-mac-os-x-10-dot-8-2/,,,0,0,True
+https://sebastien-han.fr/blog/2013/01/17/ceph-and-memory-profiling/,post,Ceph and memory profiling | Sébastien Han,41,"
+How to use a memory profiler to track memory usage of Ceph daemons!",68,1,380,0,https://sebastien-han.fr/blog/2013/01/17/ceph-and-memory-profiling/,,,0,0,True
+https://sebastien-han.fr/blog/2013/01/24/openstack-nova-play-with-availability-zones/,post,OpenStack Nova and availability zones | Sébastien Han,53,"
+Availability zone in OpenStack. The main purpose of this article is to play a bit with availability zones.",107,1,251,0,https://sebastien-han.fr/blog/2013/01/24/openstack-nova-play-with-availability-zones/,,,0,0,True
+https://sebastien-han.fr/blog/2013/01/28/ceph-geo-replication-sort-of/,post,Ceph geo-replication (sort of) | Sébastien Han,46,"
+It’s fair to say that the geo-replication is one of the most requested feature by the community. This article is draft, a PoC about Ceph geo-replication.
+Disclaimer: yes this setup is tricky and I don’t guarantee that this will work for you.",242,4,2306,0,https://sebastien-han.fr/blog/2013/01/28/ceph-geo-replication-sort-of/,,,4,4,True
+https://sebastien-han.fr/blog/2013/02/11/mount-a-specific-pool-with-cephfs/,post,Mount a specific pool with CephFS | Sébastien Han,49,"
+The title of the article is a bit wrong, but it’s certainly the easiest to understand :-).",91,1,258,0,https://sebastien-han.fr/blog/2013/02/11/mount-a-specific-pool-with-cephfs/,,,0,0,True
+https://sebastien-han.fr/blog/2013/02/15/purge-mysql-binary-logs/,post,Purge some MySQL binary logs | Sébastien Han,44,"The default value of the variable expire_logs_days is 10 days, most of the time this is way too long. This mini how-to shows how to change this value. Fortunately expire_logs_days is a dynamic variable so we can edit it while MySQl runs, we don’t need to restart the server.",274,1,495,0,https://sebastien-han.fr/blog/2013/02/15/purge-mysql-binary-logs/,,,0,0,True
+https://sebastien-han.fr/blog/2013/02/18/openstack-override-dhcp-information-send-by-dnsmasq-to-the-vm/,post,OpenStack: override DHCP information sent by DNSMASQ to a VM | Sébastien Han,76,"
+One of the most annoying thing is when the resolv.conf of your VM keeps changing because of the information sent by the DNSMASQ process. In this article, I assume that your setup has some conventions such as:
+
+One network per customer, with fixed_ips range with something like 10.100.$ID.0/24
+One ID (number) per tenant
+",321,1,246,0,https://sebastien-han.fr/blog/2013/02/18/openstack-override-dhcp-information-send-by-dnsmasq-to-the-vm/,,,0,0,True
+https://sebastien-han.fr/blog/2013/02/21/mysql-and-general-log/,post,MySQL and general logs | Sébastien Han,38,Update the general_log variable while MySQL runs.,49,1,153,0,https://sebastien-han.fr/blog/2013/02/21/mysql-and-general-log/,,,0,0,True
+https://sebastien-han.fr/blog/2013/03/12/ceph-change-pg-number-on-the-fly/,post,Ceph: change PG number on the fly | Sébastien Han,49,"
+A Placement Group (PG) aggregates a series of objects into a group, and maps the group to a series of OSDs. A common mistake while creating a pool is to use the rados command which by default creates a pool of 8 PGs. Sometime you don’t properly know how to set this value thus you use the ceph command but put an extremely high value for it. Both case are bad and could lead to some unfortunate situations. In this article, I will explore some methods to work around this major problem.",487,1,263,0,https://sebastien-han.fr/blog/2013/03/12/ceph-change-pg-number-on-the-fly/,,,0,0,True
+https://sebastien-han.fr/blog/2013/03/18/grizzly-availability-zones/,post,Grizzly availability zones | Sébastien Han,42,Short short update.,19,1,497,0,https://sebastien-han.fr/blog/2013/03/18/grizzly-availability-zones/,,,0,0,True
+https://sebastien-han.fr/blog/2013/03/25/ceph-puppet-modules/,post,Ceph Puppet Modules | Sébastien Han,35,"Quite recently François Charlier and I worked together on the Puppet  modules for Ceph on behalf of our employer eNovance. In fact, François started to work on them last summer, back then he achieved the Monitor manifests. So basically, we worked on the OSD manifest. Modules are in pretty good shape thus we thought it was important to communicate to the community. That’s enough talk, let’s dive into these modules and explain what do they do. See below what’s available:
+
+Testing environment is Vagrant ready.
+Bobtail Debian latest stable version will be installed
+The module only supports CephX, at least for now
+Generic deployment for 3 monitors based on a template file examples/common.sh which respectively includes mon.sh, osd.sh, mds.sh.
+Generic deployment for N OSDs. OSD disks need to be set from the examples/site.pp file (line 71). Puppet will format specified disks in XFS (only filesystem implemented) using these options: -f -d agcount=<cpu-core-number> -l size=1024m -n size=64k and finally mounted with: rw,noatime,inode64. Then it will mount all of them and append the appropriate lines in the fstab file of each storage node. Finally the OSDs will be added into Ceph.
+
+
+
+All the necessary materials (sources and how-to) are publicly available (and for free) under AGPL license on eNovance’s Github. Those manifests do the job quite nicely, although we still need to work on MDS (90% done, just need a validation), RGW (0% done) and a more flexible implementation (authentication and filesystem support). Obviously comments, constructive critics and feedback are more then welcome. Thus don’t hesitate to drop an email to either François (f.charlier@enovance.com) or I (sebastien@enovance.com) if you have further questions.
+",1744,1,277,0,https://sebastien-han.fr/blog/2013/03/25/ceph-puppet-modules/,https://sebastien-han.fr/blog/2013/03/25/ceph-puppet-modules/ceph.com https://sebastien-han.fr/blog/2013/03/25/ceph-puppet-modules/enovance.com https://sebastien-han.fr/blog/2013/03/25/ceph-puppet-modules/www.vagrantup.com,,0,0,True
+https://sebastien-han.fr/blog/2013/04/09/openstack-quickly-fix-mirrored-queues-errors/,post,Openstack: quickly fix mirrored queues errors | Sébastien Han,61,"
+Just started with Grizzly and already been through some minor issues :).",73,1,181,0,https://sebastien-han.fr/blog/2013/04/09/openstack-quickly-fix-mirrored-queues-errors/,,,0,0,True
+https://sebastien-han.fr/blog/2013/04/11/see-you-at-the-openstack-summit/,post,See you at the OpenStack summit | Sébastien Han,47,"
+Next week is the OpenStack Summit conference. eNovance’s team will be present at the event. The convention is going to be awesome, I saw plenty of amazing sessions and I really look forward to attending those talks. Speaking about session, Emilien Macchi and I will give a talk about High Availability in OpenStack. You can check the talk page here. Hope to see you there!",373,1,66,0,https://sebastien-han.fr/blog/2013/04/11/see-you-at-the-openstack-summit/,,,0,0,True
+https://sebastien-han.fr/blog/2013/04/17/some-ceph-experiments/,post,Some Ceph experiments | Sébastien Han,37,"
+Sometimes it’s just funny to experiment the theory, just to notice “oh well it works as expected”. This is why today I’d like to share some experiments with 2 really specific flags: noout and nodown. Behaviors describe in the article are well known because of the design of Ceph, so don’t yell at me: ‘Tell us something we don’t know!’, simply see this article a set of exercises that demonstrate some Ceph internal functions :-).",431,3,1232,0,https://sebastien-han.fr/blog/2013/04/17/some-ceph-experiments/,,,2,0,True
+https://sebastien-han.fr/blog/2013/04/18/openstack-summit-portland-high-availability-from-devops-side/,post,OpenStack Summit Portland: High Availability from DevOps Side | Sébastien Han,77,"Date: 18/04/2013.
+Video:
+
+
+
+
+Slides:
+    High Availability from the DevOps side - OpenStack Summit Portland  from eNovance",128,1,16,0,https://sebastien-han.fr/blog/2013/04/18/openstack-summit-portland-high-availability-from-devops-side/,,,0,0,True
+https://sebastien-han.fr/blog/2013/04/22/play-with-ceph-vagrant-box/,post,Play with Ceph - Vagrant Box | Sébastien Han,44,"
+Materials to start playing with Ceph. This Vagrant box contains a all-in-one Ceph installation.",96,4,638,0,https://sebastien-han.fr/blog/2013/04/22/play-with-ceph-vagrant-box/,,,2,0,True
+https://sebastien-han.fr/blog/2013/04/25/ceph-and-cinder-multi-backend/,post,Ceph and Cinder multi-backend | Sébastien Han,45,"
+Grizzly brought the multi-backend functionality to cinder and tons of new drivers. The main purpose of this article is to demonstrate how we can take advantage of the tiering capability of Ceph.",195,3,462,1,https://sebastien-han.fr/blog/2013/04/25/ceph-and-cinder-multi-backend/,,,2,0,True
+https://sebastien-han.fr/blog/2013/05/07/use-existing-rbd-image-and-put-it-into-glance/,post,Use existing RBD image and put it into Glance | Sébastien Han,61,"
+The title of the article is not that explicit, actually I had trouble to find a proper one. Thus let me clarify a bit. Here is the context I was wondering if Glance was capable of converting images within its store. The quick answer is no, but I think such feature is worth to be implemented. Glance could be able to convert a QCOW2 image to a RAW format. Usually if you already have an image within let’s say a Ceph cluster (RBD), you have to download the image (since you probably don’t have the source image file anymore), then manually convert it with qemu-img (QCOW2 –> RAW) and eventually import it into Glance. Enough talk about this, I’ll address this in a future article. For now let’s stick to the first matter. Imagine that you have a KVM cluster backed by a Ceph Cluster and your CTO wants you to migrate the whole environment to OpenStack because it’s trendy (joking, OpenStack just rocks!). You’re not going to backup all your images and then build a new cluster or something like that, you might want OpenStack (Glance) to be aware of your Ceph cluster. Generally speaking you just have to connect Glance to one of your image pool. After this, the only thing to do is to create (it’s more registering the images ID and metadata than creating a new image) into Glance. No worries here’s the explanation. Longest introduction ever.",1345,1,552,0,https://sebastien-han.fr/blog/2013/05/07/use-existing-rbd-image-and-put-it-into-glance/,,,1,0,True
+https://sebastien-han.fr/blog/2013/05/13/deploy-a-ceph-mds-server/,post,Deploy a Ceph MDS server | Sébastien Han,40,"
+How-to quickly deploy a MDS server.",36,1,265,0,https://sebastien-han.fr/blog/2013/05/13/deploy-a-ceph-mds-server/,,,0,0,True
+https://sebastien-han.fr/blog/2013/05/23/nova-archive-deleted-rows/,post,Nova: archive deleted rows | Sébastien Han,42,"
+Archiving deleted rows made easy by Grizzly.",45,1,229,0,https://sebastien-han.fr/blog/2013/05/23/nova-archive-deleted-rows/,,,0,0,True
+https://sebastien-han.fr/blog/2013/05/27/grizzly-nova-whats-new-in-the-api-cli/,post,Grizzly Nova: what's new in the API CLI? | Sébastien Han,56,"
+Quick Nova API CLI updates.",28,6,511,0,https://sebastien-han.fr/blog/2013/05/27/grizzly-nova-whats-new-in-the-api-cli/,,,5,0,True
+https://sebastien-han.fr/blog/2013/06/03/ceph-integration-in-openstack-grizzly-update-and-roadmap-for-havana/,post,Ceph integration in OpenStack: Grizzly update and roadmap for Havana | Sébastien Han,84,"
+What a perfect picture, a Cephalopod smoking a cigar! Updates!
+The OpenStack developer summit was great and obviously one of the most exciting session was the one about the Ceph integration with OpenStack.
+I had the great pleasure to attend this session (led by Josh Durgin from Inktank).
+The session was too short, but we had enough time to discuss upcoming features and establish a proper roadmap.
+With the help of this article, I’d like to share some of the discussions that we had and blueprints that we wrote.
+",516,4,732,0,https://sebastien-han.fr/blog/2013/06/03/ceph-integration-in-openstack-grizzly-update-and-roadmap-for-havana/,http://www.sebastien-han.fr/blog/2013/05/07/use-existing-rbd-images-and-put-it-into-glance/,,5,0,True
+https://sebastien-han.fr/blog/2013/06/17/some-horizon-enhancements/,post,Some horizon enhancements | Sébastien Han,41,"The road to Havana is long, no milestone in the corner yet, but already some enhancements have been brought to the Horizon interface. Let’s take a quick look at the new fancy stuff!",181,4,177,0,https://sebastien-han.fr/blog/2013/06/17/some-horizon-enhancements/,,,0,0,True
+https://sebastien-han.fr/blog/2013/06/24/what-i-think-about-cephfs-in-openstack/,post,What I think about CephFS in OpenStack | Sébastien Han,54,"
+I recently had some really interesting questions that led to some nice discussions.
+Since I received the same question twice, I thought it might be good to share the matter with the community.
+The question was pretty simple and obvioulsy the context is about OpenStack:",270,1,1252,0,https://sebastien-han.fr/blog/2013/06/24/what-i-think-about-cephfs-in-openstack/,,,0,0,True
+https://sebastien-han.fr/blog/2013/07/02/openstack-perform-a-live-migration-using-a-specific-nic/,post,OpenStack: perform a live migration using a specific NIC | Sébastien Han,72,"
+Quick old tip (back from the cave) to trigger a live migration from a specific network card.",93,1,106,0,https://sebastien-han.fr/blog/2013/07/02/openstack-perform-a-live-migration-using-a-specific-nic/,,,0,0,True
+https://sebastien-han.fr/blog/2013/07/12/two-nice-websites-to-build-vagrant-template/,post,Two nice websites to build Vagrant template | Sébastien Han,59,"Quick article, two nice websites that can help you to build Vagrant templates.
+
+http://vmg.slynett.com/
+https://puphpet.com/
+",125,1,15,0,https://sebastien-han.fr/blog/2013/07/12/two-nice-websites-to-build-vagrant-template/,,,0,0,True
+https://sebastien-han.fr/blog/2013/07/19/openstack-instance-evacuation-goes-to-host/,post,OpenStack: instance evacuation goes to host | Sébastien Han,59,"
+With Grizzly came the instance evacuation but a quite recent addition to the code expended it to hosts.",104,1,155,0,https://sebastien-han.fr/blog/2013/07/19/openstack-instance-evacuation-goes-to-host/,,,0,0,True
+https://sebastien-han.fr/blog/2013/07/22/openstack-3rd-years-retrospective/,post,OpenStack 3rd years retrospective | Sébastien Han,49,,0,1,0,0,https://sebastien-han.fr/blog/2013/07/22/openstack-3rd-years-retrospective/,,,0,0,True
+https://sebastien-han.fr/blog/2013/07/26/ceph-update-cephx-keys/,post,Ceph: update Cephx Keys | Sébastien Han,39,"
+It’s not really clear from the command line",44,1,128,0,https://sebastien-han.fr/blog/2013/07/26/ceph-update-cephx-keys/,,,0,0,True
+https://sebastien-han.fr/blog/2013/08/05/configure-ubuntu-12-dot-04-to-use-sol/,post,Configure Ubuntu 12.04 to use SOL | Sébastien Han,49,"
+SOL: Serial Over Line is a wonderful feature that redirects your server’s console thanks to the goodness of IPMI.",114,1,389,0,https://sebastien-han.fr/blog/2013/08/05/configure-ubuntu-12-dot-04-to-use-sol/,,,2,0,True
+https://sebastien-han.fr/blog/2013/08/08/devstack-in-1-minute/,post,DevStack in 1 minute | Sébastien Han,36,"
+DevStack in 1 minute! Ready, steady, GO!",41,1,446,0,https://sebastien-han.fr/blog/2013/08/08/devstack-in-1-minute/,,,1,0,True
+https://sebastien-han.fr/blog/2013/08/12/openstack-unexplained-high-cpu-load-on-compute-nodes/,post,Openstack: unexplained high CPU load on compute nodes | Sébastien Han,69,"
+Recently I encountered a weird issue: the CPU load of my hosts was quite high with a load average of 20 and picks to 40.
+First, I had a look at the guest system since the high load was generated by guests.
+Unfortunately the VM was not doing anything, no IOPS and no CPU.",271,3,603,0,https://sebastien-han.fr/blog/2013/08/12/openstack-unexplained-high-cpu-load-on-compute-nodes/,,,0,0,True
+https://sebastien-han.fr/blog/2013/08/16/best-localrc-for-devstack/,post,Best localrc for DevStack | Sébastien Han,41,I simply collected all my localrc files and combined them into a single one. Feel free to grab the parts that interest you.,123,2,248,0,https://sebastien-han.fr/blog/2013/08/16/best-localrc-for-devstack/,,,0,0,True
+https://sebastien-han.fr/blog/2013/08/19/consistent-hosts-file-with-ansible/,post,Consistent hosts file with Ansible | Sébastien Han,50,"
+One of the things, that I hate the most about an infrastructure is to have an inconsistent platform.
+Obviously DNS runs but it could fail, and then it’s always good to rely on your /etc/hosts.
+However before this, it must be consistent.",237,1,96,0,https://sebastien-han.fr/blog/2013/08/19/consistent-hosts-file-with-ansible/,,,0,0,True
+https://sebastien-han.fr/blog/2013/08/22/configure-rbd-caching-on-nova/,post,Configure Ceph RBD caching on OpenStack Nova | Sébastien Han,60,"
+By default, OpenStack doesn’t use any caching. However, you might want to enable the RBD caching.",98,3,202,0,https://sebastien-han.fr/blog/2013/08/22/configure-rbd-caching-on-nova/,,,0,0,True
+https://sebastien-han.fr/blog/2013/08/30/want-to-save-money-in-the-cloud-coreos-image-is-there/,post,Want to save money in the Cloud? OpenStack CoreOS image is there | Sébastien Han,80,"
+Today the CoreOS team released its first OpenStack image. Let’s quickly see how we can take advantage of it.",109,1,473,0,https://sebastien-han.fr/blog/2013/08/30/want-to-save-money-in-the-cloud-coreos-image-is-there/,,,0,0,True
+https://sebastien-han.fr/blog/2013/09/03/first-glimpse-at-coreos/,post,First glimpse at CoreOS | Sébastien Han,39,"
+CoreOS is an emergent project that aims to address one of the most pressing questions in the server’s world.
+We at eNovance, therefore released eDeploy: a tool that performs bare metal deployment and manages upgrades with ease.
+Deploying and upgrading servers are currently two major concerns in the IT world since none (or at least very few people know how to do).
+I couldn’t resist trying CoreOS.",399,3,1942,0,https://sebastien-han.fr/blog/2013/09/03/first-glimpse-at-coreos/,,,7,6,True
+https://sebastien-han.fr/blog/2013/09/06/openstack-havana-flush-token-manually/,post,OpenStack Havana flush token manually | Sébastien Han,53,"It has always been a huge pain to manage token in MySQL espacially with PKI token since they are larger than UUID token.
+Almost a year ago I wrote an article to purge token via a script.
+So finally, we have an easy option to purge all expired token.",249,1,174,0,https://sebastien-han.fr/blog/2013/09/06/openstack-havana-flush-token-manually/,,,0,0,True
+https://sebastien-han.fr/blog/2013/09/06/openstack-heat-and-ceilometer-got-their-dashboard-panel/,post,OpenStack Heat and Ceilometer got their dashboard panel | Sébastien Han,71,"The Havana milestone release of the Horizon dashboard brought an absolutely wonderful panel for Heat, the orchestration service and Ceilometer, the metering service.
+Quick preview before the Havana’s official release.",217,4,182,0,https://sebastien-han.fr/blog/2013/09/06/openstack-heat-and-ceilometer-got-their-dashboard-panel/,,,2,0,True
+https://sebastien-han.fr/blog/2013/09/09/a-kind-approache-of-the-erase-code/,post,A gentle introduction to the erasure coding | Sébastien Han,59,"
+The erasure coding is currently a very hot topic for distributed storage systems.
+It has been part of the Ceph roadmap for almost a year and Swift guys recently brought the discussion to the table.
+Both of them have planned to implement the erase code functionality so I thought it might be interesting to give a high level overview about the erasure coding principles.
+Before we start, I’d like to point out that I don’t take any credit for this article.
+I just read the wonderful white paper “Erasure Coding vs. Replication: A Quantitative Comparison” written by Hakim Weatherspoon and John D. Kubiatowicz from Computer Science Division University of California, Berkeley.
+Many thanks to them.
+While ready the paper, I found their introduction to the erasure code easy to understand for a novice like me :).",810,3,450,0,https://sebastien-han.fr/blog/2013/09/09/a-kind-approache-of-the-erase-code/,,,0,0,True
+https://sebastien-han.fr/blog/2013/09/19/how-I-barely-got-my-first-ceph-mon-running-in-docker/,post,How I barely got my first Ceph monitor running in Docker | Sébastien Han,72,"
+Docker is definitely the new trend. Thus I quickly wanted to try to put a Ceph monitor inside a Docker container. Story of a tough journey…",140,2,1437,0,https://sebastien-han.fr/blog/2013/09/19/how-I-barely-got-my-first-ceph-mon-running-in-docker/,,,0,0,True
+https://sebastien-han.fr/blog/2013/10/01/see-you-at-the-cephday-in-london/,post,See you at the cephday in London | Sébastien Han,48,"
+
+A quick post to tell everybody that I’ll be giving a presentation at the Ceph day in London.
+Obviously, I’ll be representing the company I work for, eNovance.
+The event is next Wednesday, October 9, 2013.
+I am going to talk about Ceph, performance and benchmarking.
+You can check the details and schedule of the event here.
+See you there!
+
+Update: slides available through my employer’s blog (eNovance).",405,1,71,0,https://sebastien-han.fr/blog/2013/10/01/see-you-at-the-cephday-in-london/,,,0,0,True
+https://sebastien-han.fr/blog/2013/10/03/quick-analysis-of-the-ceph-io-layer/,post,Quick analysis of the Ceph IO layer | Sébastien Han,51,"
+The goal of this little analysis was to determine the overhead generated by Ceph.
+One important point was also to estimate the deviance brought by Ceph between RAW IOs from disk and Ceph IOs.",192,1,440,0,https://sebastien-han.fr/blog/2013/10/03/quick-analysis-of-the-ceph-io-layer/,,,0,0,True
+https://sebastien-han.fr/blog/2013/10/10/coreos-a-good-operating-system-for-your-openstack-controllers/,post,"CoreOS, a good operating system for your OpenStack controllers | Sébastien Han",78,"
+During this article, I am going to explain why I believe that CoreOS is an excellent operation system for your OpenStack controllers.",134,3,542,0,https://sebastien-han.fr/blog/2013/10/10/coreos-a-good-operating-system-for-your-openstack-controllers/,,,2,0,True
+https://sebastien-han.fr/blog/2013/10/11/cephdays-london-performance-and-benchmarking/,post,CephDays London: Performance and benchmarking | Sébastien Han,61,"Date: 09/10/2013.
+No video.
+Slides:
+",36,1,5,0,https://sebastien-han.fr/blog/2013/10/11/cephdays-london-performance-and-benchmarking/,,,0,0,True
+https://sebastien-han.fr/blog/2013/10/31/build-a-paas-zone-within-your-openstack-cloud/,post,Build a PaaS zone within your OpenStack cloud | Sébastien Han,61,"
+OpenStack has seen a lot of PaaS oriented project coming for the last few months.
+Heat, the orchestration service was introduced during Grizzly, Havana just got the support of the Docker hypervisor and Trove the Database as a Service project is planned for Icehouse.
+More recently, Manila the Distributed Filesystem as a Service and Raksha the  Data Protection As Service appeared.
+So, want to bring OpenStack to the next level?",429,4,1283,0,https://sebastien-han.fr/blog/2013/10/31/build-a-paas-zone-within-your-openstack-cloud/,,,5,0,True
+https://sebastien-han.fr/blog/2013/11/06/openstack-summit-hong-kong-it-not-just-an-unicorn/,post,OpenStack Summit Hong Kong: It Not Just An Unicorn | Sébastien Han,66,"Date: 06/11/2013.
+Video:
+
+
+
+
+Download the presentation here.",65,1,8,0,https://sebastien-han.fr/blog/2013/11/06/openstack-summit-hong-kong-it-not-just-an-unicorn/,,,0,0,True
+https://sebastien-han.fr/blog/2013/11/06/openstack-survey-2013/,post,OpenStack survey 2013 | Sébastien Han,37,"
+
+
+Ceph 17% ! :D
+",17,1,4,0,https://sebastien-han.fr/blog/2013/11/06/openstack-survey-2013/,,,0,0,True
+https://sebastien-han.fr/blog/2013/11/08/openstack-summit-hong-kong-ceph-the-de-facto-storage-backend-for-openstack/,post,OpenStack Summit Hong Kong: Ceph The De Facto Storage Backend for OpenStack | Sébastien Han,91,"Date: 08/11/2013.
+Video:
+
+
+
+
+Slides:
+    Openstack Summit HK - Ceph defacto - eNovance  from eNovance",107,1,14,0,https://sebastien-han.fr/blog/2013/11/08/openstack-summit-hong-kong-ceph-the-de-facto-storage-backend-for-openstack/,,,0,0,True
+https://sebastien-han.fr/blog/2013/11/19/ceph-rbd-objects-placement/,post,Ceph RBD objects placement | Sébastien Han,42,"Quick script to evaluate the placement of the objects contained in a RBD image.
+#!/bin/bash
+
+# USAGE
+# ./rbd-loc <pool> <image>
+
+if [ -z ${1} ] || [ -z ${2} ];
+then
+    echo ""USAGE: ./rbd-loc <pool> <image>""
+    exit 1
+fi
+
+rbd_prefix=$(rbd -p ${1} info ${2} | grep block_name_prefix | awk '{print $2}')
+for i in $(rados -p ${1} ls | grep ${rbd_prefix})
+do
+    ceph osd map ${1} ${i}
+done
+",388,1,92,0,https://sebastien-han.fr/blog/2013/11/19/ceph-rbd-objects-placement/,,,0,0,True
+https://sebastien-han.fr/blog/2013/11/22/map-slash-unmap-rbd-device-on-boot-slash-shutdown/,post,Map/unmap RBD device on boot/shutdown | Sébastien Han,53,"
+Quick how-to on mapping/unmapping a RBD device during startup and shutdown.",76,1,379,0,https://sebastien-han.fr/blog/2013/11/22/map-slash-unmap-rbd-device-on-boot-slash-shutdown/,,,0,0,True
+https://sebastien-han.fr/blog/2013/11/25/ceph-find-whos-mapping-a-rbd-device/,post,Ceph: find who's mapping a RBD device | Sébastien Han,53,"
+Curious? Wanna know who has a RBD device mapped?",49,1,119,0,https://sebastien-han.fr/blog/2013/11/25/ceph-find-whos-mapping-a-rbd-device/,,,0,0,True
+https://sebastien-han.fr/blog/2013/11/26/back-from-icehouse-openstack-summit-ceph-slash-openstack-integration/,post,Back from Icehouse OpenStack summit: Ceph/OpenStack integration | Sébastien Han,79,"
+The summit was exciting and full of good things and announcements.
+We had great Cinder sessions and an amazing Ceph/OpenStack integration session.
+I’ve led the Ceph/OpenStack integration session with Josh Durgin (Inktank).
+We had a good participation from the audience.
+I would like to specially thank Sage Weil, Haomai Wang, Edward Hope-Morley for their good inputs.
+The main purpose of this session was to gather ideas to improve the Ceph integration into Openstack.
+Eventually, we built a draft of the Icehouse’s roadmap.
+For those of you who were not attending the session and are curious to learn more about what’s going to happen in the next few months this article is for you!",684,5,1773,0,https://sebastien-han.fr/blog/2013/11/26/back-from-icehouse-openstack-summit-ceph-slash-openstack-integration/,,,3,0,True
+https://sebastien-han.fr/blog/2013/11/28/quick-update-ceph-from-argonaut-to-cuttlefish/,post,Quick update Ceph: from Argonaut to Cuttlefish | Sébastien Han,62,"
+Memory leaks disappeared and CPU load dramatically reduced. Yay!",65,1,78,0,https://sebastien-han.fr/blog/2013/11/28/quick-update-ceph-from-argonaut-to-cuttlefish/,,,0,0,True
+https://sebastien-han.fr/blog/2013/12/02/ceph-performance-interesting-things-going-on/,post,Ceph performance: interesting things going on | Sébastien Han,61,"
+The Ceph developer summit is already behind us and wow! so many good things are around the corner!
+During this online event, we discussed the future of the Firefly release (planned for February 2014).
+During the last OpenStack summit in Hong Kong, I had the opportunity to discuss with Sage a new feature that might go into Firefly.
+This was obviously discussed during the CDS too.
+His plan is to add a multi-backend functionality for the filestore.
+And trust me this will definitely bring Ceph to another level.",513,3,1490,0,https://sebastien-han.fr/blog/2013/12/02/ceph-performance-interesting-things-going-on/,,,5,3,True
+https://sebastien-han.fr/blog/2013/12/05/openstack-in-action-4-ceph-the-de-facto-storage-backend-for-openstack/,post,OpenStack in action 4: Ceph The De Facto Storage Backend for OpenStack | Sébastien Han,86,"Date: 05/12/2013.
+Video:
+
+
+
+
+Slides:
+    OpenStack in Action 4! Sebastien Han - Ceph: de facto storage backend for OpenStack  from eNovance",145,1,20,0,https://sebastien-han.fr/blog/2013/12/05/openstack-in-action-4-ceph-the-de-facto-storage-backend-for-openstack/,,,0,0,True
+https://sebastien-han.fr/blog/2013/12/09/ceph-rados-benchmarks-replica-impacts/,post,Ceph RADOS benchmarks replica impacts | Sébastien Han,53,"
+Some figures from a RADOS bench.",33,1,75,0,https://sebastien-han.fr/blog/2013/12/09/ceph-rados-benchmarks-replica-impacts/,,,0,0,True
+https://sebastien-han.fr/blog/2013/12/12/rbd-image-bigger-than-your-ceph-cluster/,post,RBD image bigger than your Ceph cluster | Sébastien Han,55,"
+Some experiment with gigantic overprovisioned RBD images.",58,1,233,0,https://sebastien-han.fr/blog/2013/12/12/rbd-image-bigger-than-your-ceph-cluster/,,,0,0,True
+https://sebastien-han.fr/blog/2013/12/16/virtualbox-mac-os-x-10-dot-9-boot-from-an-usb-drive/,post,VirtualBox Mac OS X 10.9: boot from an USB drive | Sébastien Han,64,"
+Quick How-to.",14,1,206,0,https://sebastien-han.fr/blog/2013/12/16/virtualbox-mac-os-x-10-dot-9-boot-from-an-usb-drive/,,,0,0,True
+https://sebastien-han.fr/blog/2013/12/19/real-size-of-a-ceph-rbd-image/,post,Real size of a Ceph RBD image | Sébastien Han,45,"
+RBD images are thin-provisionned thus you don’t always know the real size of the image.
+Moreover, Ceph doesn’t provide any simple facility to check the real size of an image.
+This blog post took his inspiration from the Ceph mailing list.",239,1,170,0,https://sebastien-han.fr/blog/2013/12/19/real-size-of-a-ceph-rbd-image/,,,0,0,True
+https://sebastien-han.fr/blog/2013/12/23/openstack-ceph-rbd-and-qos/,post,"OpenStack, Ceph RBD and QoS | Sébastien Han",43,"
+The Havana cycle introduced a QoS feature on both Cinder and Nova.
+Quick tour of this excellent implementation.",112,2,530,0,https://sebastien-han.fr/blog/2013/12/23/openstack-ceph-rbd-and-qos/,,,0,0,True
+https://sebastien-han.fr/blog/2014/01/05/2013-retrospective/,post,2013 retrospective | Sébastien Han,34,"It has been an existing year and for this I would like to highlight some of the things that happened.
+I don’t usually write too much about myself, I actually never did anything like this here.
+I prefer to keep personal things away from my blog.
+However, I don’t exclusively want to consider my website as a pure technical blog.
+So I thought this new year’s post might be a good start.",384,5,683,0,https://sebastien-han.fr/blog/2014/01/05/2013-retrospective/,http://www.sebastien-han.fr/blog/ceph-reminder/,,2,0,True
+https://sebastien-han.fr/blog/2014/01/08/ceph-admin-api-init/,post,Ceph admin API init script | Sébastien Han,42,"
+Ceph admin API init script.",28,1,371,0,https://sebastien-han.fr/blog/2014/01/08/ceph-admin-api-init/,,,0,0,True
+https://sebastien-han.fr/blog/2014/01/10/docker-at-spotify/,post,Docker at Spotify | Sébastien Han,33,"Nice talk from Rohan Singh about the internal usage of Docker at Spotify.
+
+
+",81,1,14,0,https://sebastien-han.fr/blog/2014/01/10/docker-at-spotify/,,,0,0,True
+https://sebastien-han.fr/blog/2014/01/13/ceph-managing-crush-with-the-cli/,post,Ceph: managing CRUSH with the CLI | Sébastien Han,49,"
+Getting more familiar with the Ceph CLI with CRUSH.",52,1,410,0,https://sebastien-han.fr/blog/2014/01/13/ceph-managing-crush-with-the-cli/,,,0,0,True
+https://sebastien-han.fr/blog/2014/01/17/check-if-kvm-has-the-support-of-ceph/,post,Check if KVM has the support of Ceph | Sébastien Han,52,"
+As you may know Ceph is not part of Debian Wheezy, thus QEMU-KVM was not compiled with the Ceph support (--enable-rbd with both librbd and librados).
+This article is just a quick tip to detect if your QEMU-KVM has the support of Ceph.",235,1,146,0,https://sebastien-han.fr/blog/2014/01/17/check-if-kvm-has-the-support-of-ceph/,,,0,0,True
+https://sebastien-han.fr/blog/2014/01/20/ceph-snapshot-a-rbd-instance-with-qemu-utils/,post,Ceph: snapshot a RBD instance with QEMU-UTILS | Sébastien Han,61,"
+Quick tip to perform a full snapshot of an RBD image. (only MtG players can recognize this picture!)",101,1,111,0,https://sebastien-han.fr/blog/2014/01/20/ceph-snapshot-a-rbd-instance-with-qemu-utils/,,,0,0,True
+https://sebastien-han.fr/blog/2014/01/27/access-a-container-without-ssh/,post,Access a Docker container without ssh | Sébastien Han,53,"
+Quick tip to access a container without SSH.",45,1,283,0,https://sebastien-han.fr/blog/2014/01/27/access-a-container-without-ssh/,,,0,0,True
+https://sebastien-han.fr/blog/2014/02/02/fosdem-2014-ceph-the-de-facto-storage-backend-for-openstack/,post,FOSDEM 2014: Ceph The De Facto Storage Backend for OpenStack | Sébastien Han,76,"Date: 02/02/2014.
+Video:
+
+Slides:
+    Ceph de facto storage backend for OpenStack   from eNovance",98,1,13,0,https://sebastien-han.fr/blog/2014/02/02/fosdem-2014-ceph-the-de-facto-storage-backend-for-openstack/,,,0,0,True
+https://sebastien-han.fr/blog/2014/02/03/crash-course-next-generation-servers-with-containers/,post,Crash course: next generation servers with containers | Sébastien Han,69,"
+For more than a year, containers have become more and more popular especially thanks to rise of Docker.
+Unfortunately the concept itself is not always clear for everyone.
+It is important to understand the difference between LXC and Docker.
+In this article, I will expose the different technologies available.",309,4,762,0,https://sebastien-han.fr/blog/2014/02/03/crash-course-next-generation-servers-with-containers/,,,2,0,True
+https://sebastien-han.fr/blog/2014/02/10/ceph-io-patterns-the-good/,post,Ceph IO patterns: the good | Sébastien Han,42,"
+Ceph IO patterns analysis part 1: The Good.",44,2,512,0,https://sebastien-han.fr/blog/2014/02/10/ceph-io-patterns-the-good/,,,3,0,True
+https://sebastien-han.fr/blog/2014/02/17/ceph-io-patterns-the-bad/,post,Ceph IO patterns: the bad | Sébastien Han,41,"
+Ceph IO patterns analysis part 2: The Bad.",43,2,1183,0,https://sebastien-han.fr/blog/2014/02/17/ceph-io-patterns-the-bad/,,,4,3,True
+https://sebastien-han.fr/blog/2014/02/24/ceph-io-patterns-the-ugly/,post,Ceph IO patterns: the ugly | Sébastien Han,42,"
+Ceph IO patterns analysis final part: The Ugly.",48,2,576,0,https://sebastien-han.fr/blog/2014/02/24/ceph-io-patterns-the-ugly/,,,4,0,True
+https://sebastien-han.fr/blog/2014/02/24/see-you-at-the-cephdays-in-frankfurt/,post,See you at the Cephdays in Frankfurt | Sébastien Han,52,"
+
+A quick post to tell everybody that I’ll be giving a presentation at the Ceph day in Frankfurt.
+Obviously, I’ll be representing the company I work for, eNovance.
+The event is next Thursday, February 27, 2014.
+I am going to talk about Ceph, performance and benchmarking.
+You can check the details and schedule of the event here.
+See you there!
+",345,1,62,0,https://sebastien-han.fr/blog/2014/02/24/see-you-at-the-cephdays-in-frankfurt/,,,0,0,True
+https://sebastien-han.fr/blog/2014/02/27/cephdays-frankfurt-ceph-performance/,post,CephDays Frankfurt: Ceph performance | Sébastien Han,52,"Date: 27/02/2014
+Video:
+
+
+
+
+Slides:
+    Ceph Performance and Optimization - Ceph Day Frankfurt   from Ceph Community",123,1,15,0,https://sebastien-han.fr/blog/2014/02/27/cephdays-frankfurt-ceph-performance/,,,0,0,True
+https://sebastien-han.fr/blog/2014/03/03/Announcing-ceph-ansible-playbooks/,post,Announcing Ansible playbooks for Ceph! | Sébastien Han,54,"
+Ceph: cow based deployment with Ansible :-).",45,3,692,0,https://sebastien-han.fr/blog/2014/03/03/Announcing-ceph-ansible-playbooks/,,,0,0,True
+https://sebastien-han.fr/blog/2014/03/17/ansible-ceph-playbook-updates/,post,Ansible Ceph playbook updates | Sébastien Han,45,"
+It has been two weeks now since we released the Ansible playbook for Ceph.
+This article is a little update concerning new features and roadmap.",144,1,221,0,https://sebastien-han.fr/blog/2014/03/17/ansible-ceph-playbook-updates/,,,0,0,True
+https://sebastien-han.fr/blog/2014/03/31/dont-burn-down-your-openstack-cloud/,post,Don't burn down your OpenStack cloud | Sébastien Han,52,"
+Managing an OpenStack public cloud can be tough and building it properly is even harder.
+You can not predict the workload of your platform, customers do what they want (yes they pay for this!).
+So yes, cloud performance are often unpredictable!
+Recent studies showed that while running a long-standing benchmark on several cloud platforms, they experienced a performance drop-down of 40% (crazy isn’t it?).
+However, there are some simple facilities in OpenStack that allow you to have a better control of the resources that you offer to your customers/users.
+This is what I am going to briefly explore in this article.",619,1,191,0,https://sebastien-han.fr/blog/2014/03/31/dont-burn-down-your-openstack-cloud/,,,0,0,True
+https://sebastien-han.fr/blog/2014/04/03/ceph-memstore-backend/,post,Ceph: real men use the memstore backend | Sébastien Han,55,"
+A simple in-memory backend that stores objects in RAM is available since version 0.76 and will land with Firefly.
+Quick look at this new feature.",146,1,120,0,https://sebastien-han.fr/blog/2014/04/03/ceph-memstore-backend/,,,0,0,True
+https://sebastien-han.fr/blog/2014/04/09/ceph-maintenance-with-ansible/,post,Ceph maintenance with Ansible | Sébastien Han,45,"
+Following up this article.
+This playbook was made to automate Ceph servers maintenance.
+The typical use case is an hardware change.
+By running this playbook you will set the noout flag on your cluster, which means that OSD can’t be marked as out of the CRUSH map, but they will be marked as down.
+Thus the OSD will not receive any data.
+Basically we tell the cluster to do not move any data since the operation will not last for too long.",439,1,391,0,https://sebastien-han.fr/blog/2014/04/09/ceph-maintenance-with-ansible/,,,0,0,True
+https://sebastien-han.fr/blog/2014/04/14/ceph-monitoring-with-the-ceph-admin-api/,post,Ceph: monitoring with the Ceph Admin API | Sébastien Han,56,"
+For quite some time, Ceph has an admin API.
+This article demonstrates and gives some hints to monitor Ceph.",108,1,181,0,https://sebastien-han.fr/blog/2014/04/14/ceph-monitoring-with-the-ceph-admin-api/,,,0,0,True
+https://sebastien-han.fr/blog/2014/05/01/vagrant-up-install-ceph-in-one-command/,post,Vagrant up: install Ceph in one command | Sébastien Han,55,"
+A simple script to bootstrap a Ceph cluster and start playing with it.
+The script heavily relies on:
+
+Vagrant
+Ceph Ansible
+
+The final machine will contain:
+
+1 Monitor
+3 OSDs
+1 MDS
+1 RADOS Gateway
+
+",198,2,159,0,https://sebastien-han.fr/blog/2014/05/01/vagrant-up-install-ceph-in-one-command/,,,0,0,True
+https://sebastien-han.fr/blog/2014/05/15/openstack-summit-atlanta-openstack-and-ceph-the-winning-pair/,post,OpenStack Summit Atlanta: OpenStack and Ceph: the Winning Pair | Sébastien Han,78,"Date: 15/05/2014
+Video:
+
+
+
+
+Slides:
+Download the slides here.",66,1,9,0,https://sebastien-han.fr/blog/2014/05/15/openstack-summit-atlanta-openstack-and-ceph-the-winning-pair/,,,0,0,True
+https://sebastien-han.fr/blog/2014/05/29/back-from-the-juno-summit-ceph-integration-into-openstack/,post,Back from the Juno summit Ceph integration into OpenStack | Sébastien Han,73,"
+Six months have passed since Hong Kong and it is always really exciting to see all the folks from the community gathered all-together in a (bit chilly) convention center.
+As far I saw from the submitted and accepted talks, Ceph continues its road to the top.
+There is still a huge growing interest about Ceph.
+On Tuesday May 13th, Josh and I led a (3 hours long) session to discuss the next steps of the integration of Ceph into OpenStack.
+To be honest, back when we were in Hong Kong, I believe that we were too optimistic about our roadmap.
+So this time we decided to be a little more realistic and took a more step-by-step approach rather than “let’s add everything we can”.
+However, this does not mean that the Icehouse cycle was limited in terms of features, not at all! Indeed the Icehouse cycle has seen some tremendous improvements.
+I don’t know if you remember my last year article right after the Icehouse summit, there was a feature that I wanted so much: RADOS as a backend for Swift.
+And yes, we made it, so if you want more details you’d better continue the reading :).",1084,5,1385,0,https://sebastien-han.fr/blog/2014/05/29/back-from-the-juno-summit-ceph-integration-into-openstack/,,,3,0,True
+https://sebastien-han.fr/blog/2014/06/02/start-considering-ceph-as-a-backend-for-openstack-cinder-replace-lvm/,post,Start considering Ceph as a backend for OpenStack Cinder (to replace LVM) | Sébastien Han,89,"
+Just back from the Juno summit, I attended most of the storage sessions and was extremely shocked how Ceph was avoided by storage vendors.
+However LVM, the reference storage backend for Cinder was always mentioned.
+Maybe, is it a sign that Ceph is taking over?
+Talking about LVM, the last OpenStack survey showed that it was the more used backend.",348,3,758,0,https://sebastien-han.fr/blog/2014/06/02/start-considering-ceph-as-a-backend-for-openstack-cinder-replace-lvm/,,,0,0,True
+https://sebastien-han.fr/blog/2014/06/10/ceph-cache-pool-tiering-scalable-cache/,post,Ceph cache pool tiering: a scalable and distributed cache | Sébastien Han,73,"
+Moving further on the Software Defined Storage principles, Ceph, with its latest stable version introduced a new mechanism called cache pool tiering.
+It brings a really interesting concept that will help us to provide scalable distributed caching.",248,3,590,0,https://sebastien-han.fr/blog/2014/06/10/ceph-cache-pool-tiering-scalable-cache/,,,0,0,True
+https://sebastien-han.fr/blog/2014/07/02/unstable-test-the-dynamic-tree-partitionning-of-the-ceph-mds/,post,UNSTABLE: test the dynamic tree partitionning with multiple Ceph MDS | Sébastien Han,84,"
+Quick tip to enable the dynamic subtree tree partitionning with multiple Ceph MDS servers.",91,1,229,0,https://sebastien-han.fr/blog/2014/07/02/unstable-test-the-dynamic-tree-partitionning-of-the-ceph-mds/,,,0,0,True
+https://sebastien-han.fr/blog/2014/07/07/start-with-the-rbd-support-for-tgt/,post,Start with the RBD support for TGT | Sébastien Han,50,"
+A couple a months ago, Dan Mick posted a nice article that introduced the RBD support for iSCSI / TGT.
+In this article, I will have a look at it.",146,3,449,0,https://sebastien-han.fr/blog/2014/07/07/start-with-the-rbd-support-for-tgt/,,,0,0,True
+https://sebastien-han.fr/blog/2014/08/06/ansible-greatest-tricks/,post,Ansible greatest trick: iterate over a set of host | Sébastien Han,66,"
+While running a playbook on a host you can request some information about other nodes.",87,1,167,0,https://sebastien-han.fr/blog/2014/08/06/ansible-greatest-tricks/,,,0,0,True
+https://sebastien-han.fr/blog/2014/08/18/a-must-have-cron-job-on-your-openstack-cloud/,post,A must-have cron job on your OpenStack Cloud | Sébastien Han,60,"
+Running OpenStack on production can be difficult, so every optimizations are good to take :).",94,1,146,0,https://sebastien-han.fr/blog/2014/08/18/a-must-have-cron-job-on-your-openstack-cloud/,,,0,0,True
+https://sebastien-han.fr/blog/2014/08/25/ceph-mix-sata-and-ssd-within-the-same-box/,post,Ceph: mix SATA and SSD within the same box | Sébastien Han,58,"
+The use case is simple, I want to use both SSD disks and SATA disks within the same machine and ultimately create pools pointing to SSD or SATA disks.
+In order to achieve our goal, we need to modify the CRUSH map.
+My example has 2 SATA disks and 2 SSD disks on each host and I have 3 hosts in total.",300,6,1295,0,https://sebastien-han.fr/blog/2014/08/25/ceph-mix-sata-and-ssd-within-the-same-box/,,,0,0,True
+https://sebastien-han.fr/blog/2014/09/01/openstack-use-ephemeral-and-persistent-root-storage-for-different-hypervisors/,post,OpenStack: use ephemeral and persistent root storage for different hypervisors | Sébastien Han,94,"
+Computes with Ceph image backend and computes with local image backend.
+At some point, you might want to build hypervisor and use their local storage for virtual machine root disks.
+Using local storage will help you maximasing your IOs and will reduce IO latentcies to the minimum (compare to network block storage).
+However you will lose handy features like the live-migration (block migration is still an option but slower).
+Data on the hypervisors will not have a good availability level too.
+If the compute node crashes the user will not be able to access his virtual machines for a certain amount of time.
+On another hand, you want to build hypervisors that where virtual machine root disks will live into Ceph.
+Then you will be able to seemlessly move virtual machine with the live-migration.
+Virtual machine disks will be highly available so if a compute node crashes you can quickly evacuate the virtual machine disk to another compute node.
+Ultimately, your goal is to dissociate them, fortunately for you OpenStack provides a mechanism based on host agregate that will help you achieve your objective.
+Thanks agregate filters you will be able to expose these hypervisors.",1182,3,527,0,https://sebastien-han.fr/blog/2014/09/01/openstack-use-ephemeral-and-persistent-root-storage-for-different-hypervisors/,,,3,0,True
+https://sebastien-han.fr/blog/2014/09/05/openstack-at-the-cephdays-paris/,post,OpenStack at the CephDays Paris | Sébastien Han,47,"
+Save the date (September 18, 2014) and join us at the new edition of the Ceph Days in Paris.
+I will be talking about the new amazing stuff that happened during this (non-finished yet) Juno cycle.
+Actually I’ve never seen so many patch sets in one cycle :D.
+Things are doing well for Ceph in OpenStack!
+Deploying Ceph with Ansible will be part of the talk as well.
+The full schedule is available, don’t forget to register to the event.
+
+Hope to see you there!
+",460,1,86,0,https://sebastien-han.fr/blog/2014/09/05/openstack-at-the-cephdays-paris/,,,0,0,True
+https://sebastien-han.fr/blog/2014/09/08/analyse-ceph-object-directory-mapping-on-disk/,post,Analyse Ceph object directory mapping on disk | Sébastien Han,61,"
+Useful to understand benchmark result and Ceph’s second write penalty (this phenomena is explained here in the section I.1).",125,5,1524,0,https://sebastien-han.fr/blog/2014/09/08/analyse-ceph-object-directory-mapping-on-disk/,,,0,0,True
+https://sebastien-han.fr/blog/2014/09/28/ceph-rbd-import-and-export-get-parallelized-in-giant/,post,Ceph: RBD import and export get parallelized in Giant | Sébastien Han,69,"Features for the seventh Ceph release (Giant) have been frozen 3 weeks ago.
+Thus Giant is just around the corners and bugs are currently being fixed.
+This article is a quick preview on a new feature.",199,1,99,0,https://sebastien-han.fr/blog/2014/09/28/ceph-rbd-import-and-export-get-parallelized-in-giant/,,,0,0,True
+https://sebastien-han.fr/blog/2014/09/28/cephdays-paris-ceph-in-openstack-and-deploy-ceph/,post,CephDays Paris: Ceph in OpenStack and deploy Ceph! | Sébastien Han,66,"My slides from the CephDays in Paris.
+Main topics were:
+
+Status of Ceph in OpenStack (Juno cycle)
+Deploy Ceph with Ansible
+
+
+Video:
+
+
+
+
+
+Slide:
+",149,1,23,0,https://sebastien-han.fr/blog/2014/09/28/cephdays-paris-ceph-in-openstack-and-deploy-ceph/,,,0,0,True
+https://sebastien-han.fr/blog/2014/10/06/ceph-and-enhanceio/,post,Ceph and Enhanceio | Sébastien Han,34,"
+Almost two years ago, I was writing the results of the experiments with Flashcache.
+Today this blog post is a featured post, this howto was written by Andrei Mikhailovsky.
+Thanks for his contribution to this blog :-).",218,1,1422,0,https://sebastien-han.fr/blog/2014/10/06/ceph-and-enhanceio/,,,0,0,True
+https://sebastien-han.fr/blog/2014/10/10/ceph-how-to-test-if-your-ssd-is-suitable-as-a-journal-device/,post,Ceph: how to test if your SSD is suitable as a journal device? | Sébastien Han,78,"
+A simple benchmark job to determine if your SSD is suitable to act as a journal device for your OSDs.",102,5,1027,0,https://sebastien-han.fr/blog/2014/10/10/ceph-how-to-test-if-your-ssd-is-suitable-as-a-journal-device/,,,1,0,True
+https://sebastien-han.fr/blog/2014/10/14/see-you-at-the-cephday-london/,post,See you at the CephDay London 2! | Sébastien Han,48,"
+This second edition of the CephDay London looks really promising.
+You should definitely look at the agenda! Talks go from OpenStack to deep performance studies and crossing CephFS news!
+Check this out on the Eventbrite page.
+
+I hope to see you there! I don’t have any talks, at least for once I’ll be watching :-).
+",316,1,56,0,https://sebastien-han.fr/blog/2014/10/14/see-you-at-the-cephday-london/,,,0,0,True
+https://sebastien-han.fr/blog/2014/10/26/interested-in-ceph-join-us-at-the-openstack-summit-in-paris/,post,Interested in Ceph? Join us at the OpenStack summit in Paris! | Sébastien Han,77,"
+
+The next OpenStack summit is just around the corner and as usual Josh Durgin and I will lead the Ceph and OpenStack design session.
+This session is scheduled for November 3 from 11:40 to 13:10, find the description link here.
+The etherpad is already available here so don’t hesitate to add your name to the list along with your main subject of interest.
+See you in Paris!
+",374,1,68,0,https://sebastien-han.fr/blog/2014/10/26/interested-in-ceph-join-us-at-the-openstack-summit-in-paris/,,,0,0,True
+https://sebastien-han.fr/blog/2014/10/27/ceph-mon-store-taking-up-a-lot-of-space/,post,Ceph: monitor store taking up a lot of space | Sébastien Han,60,"
+During some strange circonstances, the levelDB monitor store can start taking up a substancial amount of space.
+Let quickly see how we can workaround that.",156,1,144,0,https://sebastien-han.fr/blog/2014/10/27/ceph-mon-store-taking-up-a-lot-of-space/,,,0,0,True
+https://sebastien-han.fr/blog/2014/10/30/openstack-glance-allow-user-to-create-public-images/,post,OpenStack Glance: allow user to create public images | Sébastien Han,68,"
+Since Juno, it is not possible anymore for an user to create public images nor make one of his images/snapshots public.
+Even though this new Glance policy is a good initiative, let’s see how we can get the old behavior back.",225,1,68,0,https://sebastien-han.fr/blog/2014/10/30/openstack-glance-allow-user-to-create-public-images/,,,0,0,True
+https://sebastien-han.fr/blog/2014/11/03/openstack-glance-disable-cache-management-while-using-ceph-rbd/,post,OpenStack Glance: disable cache management while using Ceph RBD | Sébastien Han,79,"
+The OpenStack documentation often recommends to enable the Glance cache while using the default store file, with the Ceph RBD backend things are slightly different.",165,1,307,0,https://sebastien-han.fr/blog/2014/11/03/openstack-glance-disable-cache-management-while-using-ceph-rbd/,,,0,0,True
+https://sebastien-han.fr/blog/2014/11/11/openstack-glance-import-images-and-convert-them-directly-in-ceph/,post,OpenStack Glance: import images and convert them directly in Ceph | Sébastien Han,81,"
+Ceph, to work in optimal circumstances requires the usage of RAW images.
+However, it is painful to upload RAW images in Glance because it takes a while.
+Let see how we can make our life easier.",194,1,490,0,https://sebastien-han.fr/blog/2014/11/11/openstack-glance-import-images-and-convert-them-directly-in-ceph/,,,0,0,True
+https://sebastien-han.fr/blog/2014/11/27/ceph-recover-osds-after-ssd-journal-failure/,post,Ceph: recover OSDs after SSD journal failure | Sébastien Han,60,"
+A common recommendation is to store OSD journal on a SSD drive which implies loosing your OSD if this journal fails.
+This article assumes that your OSDs have been originally deployed with ceph-disk.
+You will also realise that it’s really simple to bring your OSDs back to life after replacing your faulty SSD with a new one.",325,1,223,0,https://sebastien-han.fr/blog/2014/11/27/ceph-recover-osds-after-ssd-journal-failure/,,,0,0,True
+https://sebastien-han.fr/blog/2014/12/09/openstack-import-existing-ceph-volumes-in-cinder/,post,OpenStack: import existing Ceph volumes in Cinder | Sébastien Han,65,"
+This method can be useful while migrating from one OpenStack to another.",73,1,155,0,https://sebastien-han.fr/blog/2014/12/09/openstack-import-existing-ceph-volumes-in-cinder/,,,0,0,True
+https://sebastien-han.fr/blog/2014/12/11/devstack-and-remote-ceph-cluster/,post,DevStack and remote Ceph cluster | Sébastien Han,48,"
+Introducing the ability to connect DevStack to a remote Ceph cluster.
+So DevStack won’t bootstrap any Ceph cluster, it will simply connect to a remote one.",156,1,216,0,https://sebastien-han.fr/blog/2014/12/11/devstack-and-remote-ceph-cluster/,,,0,0,True
+https://sebastien-han.fr/blog/2014/12/15/ceph-cache-tier-statistics/,post,Ceph: Cache Tier Statistics | Sébastien Han,43,"
+Quick tip on how to retrieve cache statistics from the a cache pool.",69,1,60,0,https://sebastien-han.fr/blog/2014/12/15/ceph-cache-tier-statistics/,,,0,0,True
+https://sebastien-han.fr/blog/2014/12/17/ceph-collect-kernel-rbd-logs/,post,Ceph: collect Kernel RBD logs | Sébastien Han,45,"
+Quick tip to collect Kernel RBD logs.",38,1,128,0,https://sebastien-han.fr/blog/2014/12/17/ceph-collect-kernel-rbd-logs/,,,0,0,True
+https://sebastien-han.fr/blog/2015/01/06/openstack-configure-vm-migrate-nova-ssh/,post,OpenStack configure VM migrate nova SSH | Sébastien Han,55,Just a reminder for me :D.,26,1,97,0,https://sebastien-han.fr/blog/2015/01/06/openstack-configure-vm-migrate-nova-ssh/,,,0,0,True
+https://sebastien-han.fr/blog/2015/01/12/2014-retrospective/,post,2014 retrospective | Sébastien Han,34,"
+I am a little bit late for this retrospective but holiday season was full of good things and I was really disconnected.
+I spent 2 amazing weeks in South Africa with my girlfriend, see post picture :).
+2014 was really exciting, many things happened and just like last year it’s time to summarise the content of 2014.",316,1,673,0,https://sebastien-han.fr/blog/2015/01/12/2014-retrospective/,http://www.sebastien-han.fr/blog/categories/docker/ http://www.sebastien-han.fr/blog/categories/ansible/,,4,0,True
+https://sebastien-han.fr/blog/2015/01/14/fix-nova-scheduler-issue-with-rbd-and-uuid-not-found/,post,Fix nova-scheduler issue with RBD and UUID not found | Sébastien Han,68,"
+While playing with Ceph on DevStack I noticed that after several rebuild I ended up with the following error from nova-scheduler:
+Secret not found: rbd no secret matches uuid '3092b632-4e9f-40ca-9430-bbf60cefae36'
+
+Actually this error is reported by libvirt itself which somehow keeps the secret in-memory (I believe) even when a new virsh secret is applied.
+The only solution I have found so far to this issue is to restart libvirt:
+$ sudo service libvirt-bin restart
+",470,1,74,0,https://sebastien-han.fr/blog/2015/01/14/fix-nova-scheduler-issue-with-rbd-and-uuid-not-found/,,,0,0,True
+https://sebastien-han.fr/blog/2015/01/16/ceph-reset-perf-counter/,post,Ceph reset perf counter | Sébastien Han,39,"
+OSD performance counters tend to stack up and sometimes the value shown is not really representative of the current environment.
+Thus it is quite useful to reset the counters to get the last values.
+This feature was added in the Ceph 0.90, so you must wait for the Hammer release.
+This action can be triggered via the admin socket:
+$ sudo ceph daemon osd.0 perf reset
+",369,1,66,0,https://sebastien-han.fr/blog/2015/01/16/ceph-reset-perf-counter/,,,0,0,True
+https://sebastien-han.fr/blog/2015/01/19/openstack-disable-a-compute-during-its-first-bootstrap/,post,OpenStack: disable a compute node during its first bootstrap | Sébastien Han,76,"For operationnal reasons, you might not want to automatically make your compute node available.
+With the following flag, during its first bootstrap the compute node will register itself to the service list.
+However it will be disabled, so virtual machines can not be scheduled on it:
+enable_new_services=False
+",310,1,47,0,https://sebastien-han.fr/blog/2015/01/19/openstack-disable-a-compute-during-its-first-bootstrap/,,,0,0,True
+https://sebastien-han.fr/blog/2015/01/23/openstack-cinder-with-ceph-under-the-hood/,post,OpenStack Cinder with Ceph under the hood | Sébastien Han,57,"
+What’s happening under the hood while playing with Cinder and Ceph?
+Answer table :-).",86,1,151,0,https://sebastien-han.fr/blog/2015/01/23/openstack-cinder-with-ceph-under-the-hood/,,,0,0,True
+https://sebastien-han.fr/blog/2015/01/26/ceph-and-krbd-discard/,post,Ceph and KRBD discard | Sébastien Han,37,"
+Space reclamation mechanism for the Kernel RBD module.
+Having this kind of support is really crucial for operators and ease your capacity planing.
+RBD images are sparse, thus size after creation is equal to 0 MB.
+The main issue with sparse images is that images grow to eventually reach their entire size.
+The thing is Ceph doesn’t know anything that this happening on top of that block especially if you have a filesystem.
+You can easily write the entire filesystem and then delete everything, Ceph will still believe that the block is fully used and will keep that metric.
+However thanks to the discard support on the block device, the filesystem can send discard flush commands to the block.
+In the end, the storage will free up blocks.",740,1,650,0,https://sebastien-han.fr/blog/2015/01/26/ceph-and-krbd-discard/,,,0,0,True
+https://sebastien-han.fr/blog/2015/01/29/ceph-recover-a-rbd-image-from-a-dead-cluster/,post,Ceph recover a RBD image from a dead cluster | Sébastien Han,60,"
+Many years ago I came across a script made by Shawn Moore and Rodney Rymer from Catawba university.
+The purpose of this tool is to reconstruct a RBD image.
+Imagine your cluster dead, all the monitors got wiped off and you don’t have backup (I know what can possibly happen?).
+However all your objects remain intact.
+I’ve always wanted to blog about this tool, simply to advocate it and make sure that people can use it.
+Hopefully it will be a good publicity for this tool :-).",477,1,506,1,https://sebastien-han.fr/blog/2015/01/29/ceph-recover-a-rbd-image-from-a-dead-cluster/,,,2,0,True
+https://sebastien-han.fr/blog/2015/02/02/openstack-and-ceph-rbd-discard/,post,OpenStack and Ceph: RBD discard | Sébastien Han,47,"
+Only Magic Card player might recognize that post picture :) (if you’re interested)
+
+I have been waiting for this for quite a while now.
+Discard, also called trim (with SSD), is a space reclamation mechanism that allows you to reclaim unused blocks on a disk.
+RBD images are sparse by default, this means that the space they occupy increase the more you write data (opposite of preallocation).
+So while writing on your filesystem you might end up to the end of your device.
+On the Ceph side, no one knows what is happening on the filesystem, so we actually end up with fully allocated blocks…
+In the end the cluster believes that the RBD images are fully allocated.
+From an operator perspective, having the ability to reclaim back the space unused by your running instances is really handy.",790,4,696,0,https://sebastien-han.fr/blog/2015/02/02/openstack-and-ceph-rbd-discard/,,,0,0,True
+https://sebastien-han.fr/blog/2015/02/09/openstack-perform-consistent-snapshots-with-qemu-guest-agent/,post,OpenStack: perform consistent snapshots with Qemu Guest Agent | Sébastien Han,77,"
+A while back, I wrote an article about taking consistent snapshots of your virtual machines in your OpenStack environment.
+However this method was really intrusive since it required to be inside the virtual machine and to manually summon a filesystem freeze.
+In this article, I will use a different approach to achieve the same goal without the need to be inside the virtual machine.
+The only requirement is to have a virtual machine running the qemu-guest-agent.",464,5,642,0,https://sebastien-han.fr/blog/2015/02/09/openstack-perform-consistent-snapshots-with-qemu-guest-agent/,,,0,0,True
+https://sebastien-han.fr/blog/2015/02/17/openstack-and-backup/,post,OpenStack and Backup | Sébastien Han,36,"
+Doing backups in the Cloud is not an easy task.
+In this article I will try to answer some frequently asked questions.",118,5,1359,0,https://sebastien-han.fr/blog/2015/02/17/openstack-and-backup/,,,10,0,True
+https://sebastien-han.fr/blog/2015/02/17/openstack-summit-talks/,post,OpenStack summit Vancouver talks: Ceph and OpenStack upgrades | Sébastien Han,77,"
+Self promotion ahead :)
+For the next OpenStack summit I have submitted two talks.",82,1,164,0,https://sebastien-han.fr/blog/2015/02/17/openstack-summit-talks/,,,0,0,True
+https://sebastien-han.fr/blog/2015/02/24/quick-and-efficient-ceph-devstacking/,post,Quick and efficient Ceph DevStacking | Sébastien Han,52,"
+Recently I built a little repository on github/ceph where I put two files to help you building your DevStack Ceph.
+$ git clone https://git.openstack.org/openstack-dev/devstack
+$ git clone https://github.com/ceph/ceph-devstack.git
+$ cp ceph-devstack/local* devstack
+$ cd devstack
+$ ./stack.sh
+
+
+Happy DevStacking!
+",314,1,39,0,https://sebastien-han.fr/blog/2015/02/24/quick-and-efficient-ceph-devstacking/,,,0,0,True
+https://sebastien-han.fr/blog/2015/02/27/analyse-openstack-guest-writes-and-reads-running-on-ceph/,post,Analyse OpenStack guest writes and reads running on Ceph | Sébastien Han,72,"
+Analyse IO pattern of all your guest machines.",47,1,227,0,https://sebastien-han.fr/blog/2015/02/27/analyse-openstack-guest-writes-and-reads-running-on-ceph/,,,0,0,True
+https://sebastien-han.fr/blog/2015/03/09/openstack-guest-and-watchdog/,post,OpenStack guest and watchdog | Sébastien Han,44,"
+Libvirt has the ability to configure a watchdog device for QEMU guests.
+When the guest operating system hangs or crashes the watchdog device is used to automatically trigger some actions.
+The watchdog support was added in OpenStack Icehouse.",242,2,100,0,https://sebastien-han.fr/blog/2015/03/09/openstack-guest-and-watchdog/,,,0,0,True
+https://sebastien-han.fr/blog/2015/03/16/openstack-glance-nfs-and-compute-local-direct-fetch/,post,OpenStack Glance NFS and Compute local direct fetch | Sébastien Han,67,"
+This feature has been around for quite a while now, if I remember correctly it was introduced in the Grizzly release.
+However, I never really got the chance to play around with it.
+Let’s assume that you use NFS to store Glance images, we know that the default booting mechanism implies to fetch the instance image from Glance to the Nova compute.
+This is basically streaming the image which involves network throughput and makes the boot process longer.
+OpenStack Nova can be configured to directly access Glance images from a local filesystem path.
+This is ideal for our NFS scenario.",586,1,199,0,https://sebastien-han.fr/blog/2015/03/16/openstack-glance-nfs-and-compute-local-direct-fetch/,,,0,0,True
+https://sebastien-han.fr/blog/2015/03/23/openstack-reserve-memory-on-your-hypervisors/,post,OpenStack: reserve memory on your hypervisors | Sébastien Han,61,"
+One major use case for operators is to be able to reserve a certain amount of memory in the hypervisor.
+This is extremely useful when you have to recover from failures.
+Imagine that you run all your virtual machines on shared storage (Ceph RBD or Sheepdog or NFS).
+The major benefit from running your instances on shared storage is that it will ease live-migration and evacuation.
+However, if a compute node dies you want to make sure that you have enough capacity on the other compute nodes to relaunch your instances.
+Given that the nova host-evacuate call goes through the scheduler again you should get an even distribution.
+But how to make sure that you have enough memory on the other hypervisors?
+Unfortunately there is no real memory restriction mechanism.
+In this article I will explain how we can mimic such behavior.",828,3,410,0,https://sebastien-han.fr/blog/2015/03/23/openstack-reserve-memory-on-your-hypervisors/,,,0,0,True
+https://sebastien-han.fr/blog/2015/03/29/openstack-summit-vancouver-thanks-for-your-votes/,post,OpenStack Summit Vancouver: thanks for your votes | Sébastien Han,65,"
+Bonjour, bonjour !
+Quick post to let you know that my talk submission has been accepted, so I’d like to thank you all for voting.
+As a reminder, our talk (Josh Durgin and I) is scheduled Tuesday, May 19 between 11:15am - 11:55am.
+Also note that the summit has other Ceph talks!
+
+Keeping OpenStack storage trendy with Ceph and containers
+Ceph at CERN: A Year in the Life of a Petabyte-Scale Block Storage Service
+Swift vs Ceph from an architectural standpoint
+A Year with Cinder and Ceph at TWC
+Building Your First Ceph Cluster for OpenStack— Fighting for Performance, Solving Tradeoffs
+Storage security in a critical enterprise OpenStack environment
+
+
+
+See you in Vancouver!
+",676,1,113,0,https://sebastien-han.fr/blog/2015/03/29/openstack-summit-vancouver-thanks-for-your-votes/,,,0,0,True
+https://sebastien-han.fr/blog/2015/03/30/ceph-rolling-upgrades-with-ansible/,post,Ceph rolling upgrades with Ansible | Sébastien Han,50,"
+Recently I improved a playbook that I wrote a couple of months ago regarding Ceph rolling upgrades.
+This playbook is part of the Ceph Ansible repository and available as rolling_update.yml
+Let’s have a look at it.",214,7,813,0,https://sebastien-han.fr/blog/2015/03/30/ceph-rolling-upgrades-with-ansible/,,,0,0,True
+https://sebastien-han.fr/blog/2015/04/13/ceph-analyse-journal-write-pattern/,post,Ceph: analyse journal write pattern | Sébastien Han,51,"
+Simple trick to analyse the write patterns applied to your Ceph journal.",73,1,62,0,https://sebastien-han.fr/blog/2015/04/13/ceph-analyse-journal-write-pattern/,,,0,0,True
+https://sebastien-han.fr/blog/2015/04/14/feel-the-awk-power/,post,Feel the awk power | Sébastien Han,34,"Some of my favorite AWK expressions:
+OSD_LISTEN_PORTS:$(netstat -tlpn | awk -F "":"" '/ceph-osd/ { sub ("" .*"", """", $2); print $2 }' | uniq)
+NETWORK=$(ip -4 -o a | awk '/eth0/ {print $4}')
+IP=$(ip -4 -o a | awk '/eth0/ { sub (""./.."", """", $4); print $4 }')
+
+
+Because grep foo | awk '{print $1}' is not elegant!
+",307,1,69,0,https://sebastien-han.fr/blog/2015/04/14/feel-the-awk-power/,,,0,0,True
+https://sebastien-han.fr/blog/2015/04/16/stretching-ceph-networks/,post,Stretching Ceph networks | Sébastien Han,40,"This is a quick note about Ceph networks, so do not expect anything lengthy here :).
+Usually Ceph networks are presented as cluster public and cluster private.
+However it is never mentioned that you can use a separate network for the monitors.
+This might sound obvious for some people but it is completely possible.
+The only requirement of course is to have this monitor network accessible from all the Ceph nodes.",414,1,104,0,https://sebastien-han.fr/blog/2015/04/16/stretching-ceph-networks/,,,0,0,True
+https://sebastien-han.fr/blog/2015/04/27/ceph-manually-repair-object/,post,Ceph: manually repair object | Sébastien Han,44,"
+Debugging scrubbing errors can be tricky and you don’t necessary know how to proceed.",86,1,487,0,https://sebastien-han.fr/blog/2015/04/27/ceph-manually-repair-object/,,,4,0,True
+https://sebastien-han.fr/blog/2015/05/04/ceph-using-monitor-key-slash-value-store/,post,Ceph using Monitor key/value store | Sébastien Han,50,"
+Ceph monitors make use of leveldb to store cluster maps, users and keys.
+Since the store is present, Ceph developers thought about exposing this through the monitors interface.
+So monitors have a built-in capability that allows you to store blobs of data in a key/value fashion.
+This feature has been around for quite some time now (something like 2 years), but haven’t got any particular attention since then.
+I even noticed that I never blogged about it :).",460,1,225,0,https://sebastien-han.fr/blog/2015/05/04/ceph-using-monitor-key-slash-value-store/,,,0,0,True
+https://sebastien-han.fr/blog/2015/05/06/openstack-glance-deactivate-an-image/,post,OpenStack Glance: deactivate an image | Sébastien Han,53,"
+Kilo has been released last week.
+This blog post is the first of a series that will demonstrate some nifty new features.
+Managing cloud images life cycle is a real pain for public cloud providers.
+Since users have the ability to import their own images they can potentially introduce vulnerabilities with them.
+Thus the cloud operators should be able to deactivate (temporary) an image to inspect it.
+Later operators can reactivate it or just remove it if they believe the image is a threat for the cloud environment.
+Another use case, as well is for cloud image updates, while performing the update of an image the operator might want to hide it from all the users.
+Then when the update is complete he can reactivate the image so the users can boot virtual machines from it.",776,1,407,0,https://sebastien-han.fr/blog/2015/05/06/openstack-glance-deactivate-an-image/,,,0,0,True
+https://sebastien-han.fr/blog/2015/05/11/openstack-glance-a-first-glimpse-at-image-conversion/,post,OpenStack Glance: a first glimpse at image conversion | Sébastien Han,69,"
+Following my best Kilo’s additions selection, today I will be introducing the Glance image conversion.
+This feature was discussed at the last OpenStack summit in Paris, you can access the etherpad discussion.
+Before you get all excited, let me tell you first that the patch introduced during this Kilo cycle is the first of a series.
+So do not get disappointed if it does not fit your needs yet (and it probably won’t…).
+Now if you are still inclined reading the article let’s jump in!",486,1,1201,0,https://sebastien-han.fr/blog/2015/05/11/openstack-glance-a-first-glimpse-at-image-conversion/,,,5,0,True
+https://sebastien-han.fr/blog/2015/05/13/openstack-glance-use-multiple-location-for-an-image/,post,OpenStack Glance: use multiple location for an image | Sébastien Han,68,"
+This feature is pretty old (introduced in the Havana cycle if I remember correctly), I just never got the chance to play with it.
+However I believe this feature could benefit to many users.
+Let’s see how we can get the best of it.",231,1,585,0,https://sebastien-han.fr/blog/2015/05/13/openstack-glance-use-multiple-location-for-an-image/,,,0,0,True
+https://sebastien-han.fr/blog/2015/05/19/openstack-summit-vancouver-ceph-and-openstack-current-integration-and-roadmap/,post,OpenStack Summit Vancouver: Ceph and OpenStack current integration and roadmap | Sébastien Han,94,"Date: 19/05/2015
+Video:
+
+
+
+
+Slides:
+Download the slides here.",66,1,9,0,https://sebastien-han.fr/blog/2015/05/19/openstack-summit-vancouver-ceph-and-openstack-current-integration-and-roadmap/,,,0,0,True
+https://sebastien-han.fr/blog/2015/06/01/ceph-osd-daemon-config-diff/,post,Ceph OSD daemon config diff | Sébastien Han,43,"
+Quick tip.
+Simply check the diff between the applied configuration in your ceph.conf and the default values on an OSD.",119,1,261,0,https://sebastien-han.fr/blog/2015/06/01/ceph-osd-daemon-config-diff/,,,0,0,True
+https://sebastien-han.fr/blog/2015/06/03/ceph-activate-rbd-readhead/,post,Ceph: activate RBD readahead | Sébastien Han,44,"
+RBD readahead was introduced with Giant.",41,1,429,0,https://sebastien-han.fr/blog/2015/06/03/ceph-activate-rbd-readhead/,,,2,0,True
+https://sebastien-han.fr/blog/2015/06/08/openstack-cinder-readonly-device/,post,OpenStack cinder: readonly device | Sébastien Han,49,"
+It is possible to attach readonly volume to a virtual machine.",63,1,274,0,https://sebastien-han.fr/blog/2015/06/08/openstack-cinder-readonly-device/,,,0,0,True
+https://sebastien-han.fr/blog/2015/06/16/ceph-is-complaining-too-many-pgs/,post,Ceph is complaining: too many PGs | Sébastien Han,49,"
+Quick tip.",11,1,49,0,https://sebastien-han.fr/blog/2015/06/16/ceph-is-complaining-too-many-pgs/,,,0,0,True
+https://sebastien-han.fr/blog/2015/06/18/deploy-ceph-monitors-on-kubernetes/,post,Deploy Ceph monitors on Kubernetes | Sébastien Han,50,"
+As part of my work on ceph-docker, I have been playing a bit with Kubernetes.
+As a first exercise, I thought it would be interesting to run my Ceph monitors with Kubernetes.
+Let’s see how we can achieve that.",209,1,422,0,https://sebastien-han.fr/blog/2015/06/18/deploy-ceph-monitors-on-kubernetes/,,,0,0,True
+https://sebastien-han.fr/blog/2015/06/23/bootstrap-your-ceph-cluster-in-docker/,post,Bootstrap your Ceph cluster in Docker | Sébastien Han,53,"
+Almost two years have passed since my first attempt to run Ceph inside Docker.
+Time has elapsed and I haven’t really got the time to resume this work until recently.
+For the last couple of months, I have been devoting a third part of my time to contributing on deploying Ceph in Docker.
+Before we start, I would like to highlight that nothing of this work would have been possible without the help of Seán C. McCord.
+Indeed the current ceph-docker repository is based on Seán’s initial work.
+Let’s see how you can get this running!",532,6,1648,0,https://sebastien-han.fr/blog/2015/06/23/bootstrap-your-ceph-cluster-in-docker/,,,7,0,True
+https://sebastien-han.fr/blog/2015/06/26/map-a-rbd-device-inside-a-docker-container/,post,Map a RBD device inside a Docker container | Sébastien Han,58,"
+People have been having trouble to map a RBD device in a container.
+Quick tip on how to map a Rados Block Device into a container.",131,1,204,0,https://sebastien-han.fr/blog/2015/06/26/map-a-rbd-device-inside-a-docker-container/,,,0,0,True
+https://sebastien-han.fr/blog/2015/06/29/bring-persistent-storage-for-your-containers-with-krbd-on-kubernetes/,post,Bring persistent storage for your containers with KRBD on Kubernetes | Sébastien Han,84,"
+Use RBD device to provide persistent storage to your containers.
+This work was initiated by a colleague of mine Huamin Chen.
+I would like to take the opportunity to thank him for the troubleshooting session we had.
+Having the ability to use persistent volume for your containers is critical, containers can be ephemeral since they are immutable.
+If they did on a machine they can be bootstrapped on another host without any problem.
+The only problem here is we need to ensure that somehow the data that come with this container will follow it no matter where it goes.
+This is exactly what we want to achieve with this implementation.",634,4,696,0,https://sebastien-han.fr/blog/2015/06/29/bring-persistent-storage-for-your-containers-with-krbd-on-kubernetes/,,,0,0,True
+https://sebastien-han.fr/blog/2015/07/01/build-kubernetes-from-source/,post,Build Kubernetes from source | Sébastien Han,44,"
+It is crucial to know how to build Kubernetes from source if you want to implement new features.",97,1,120,0,https://sebastien-han.fr/blog/2015/07/01/build-kubernetes-from-source/,,,0,0,True
+https://sebastien-han.fr/blog/2015/07/06/ceph-enable-the-object-map-feature/,post,Ceph enable the object map feature | Sébastien Han,50,"
+The Hammer release brought the support of a new feature for RBD images called object map.
+The object map tracks which blocks of the image are actually allocated and where.
+This is especially useful for operations on clones like resize, import, export, flattening and size calculation since the client does not need to calculate where each object is located.
+The client will just look up on that table.",402,1,358,0,https://sebastien-han.fr/blog/2015/07/06/ceph-enable-the-object-map-feature/,,,0,0,True
+https://sebastien-han.fr/blog/2015/07/08/see-what-the-ceph-client-sees/,post,See what the Ceph client sees | Sébastien Han,45,"
+The title is probably weird and misleading but I could not find better than this :).
+The idea here is to dive a little bit into what the kernel client sees for each client that has a RBD device mapped.
+In this article, we are focusing on the Kernel RBD feature.",262,1,360,0,https://sebastien-han.fr/blog/2015/07/08/see-what-the-ceph-client-sees/,,,0,0,True
+https://sebastien-han.fr/blog/2015/07/20/deploy-ceph-on-bare-metal-with-ansible/,post,Deploy Ceph on bare metal with Ansible | Sébastien Han,54,"
+
+",7,1,0,0,https://sebastien-han.fr/blog/2015/07/20/deploy-ceph-on-bare-metal-with-ansible/,,,0,0,True
+https://sebastien-han.fr/blog/2015/07/24/openstack-summit-tokyo-time-to-vote/,post,OpenStack Summit Tokyo: time to vote | Sébastien Han,52,"
+Yet again and for the second time this year, it is time to vote for summit presentations :).
+Self promotion ahead :).
+As always, Josh and I will present the newest addition of Liberty for Ceph in OpenStack.
+I don’t want to spoil to much but what I can tell you is this cycle is doing well and most of the wanted features would likely land in Liberty.
+So if you want to see all the amazing things that happened during this cycle:
+
+Ceph and OpenStack: current integration and roadmap
+
+This presentation will be a follow up on Dude where’s my volume? talk from Vancouver.
+
+State of Multi-Site Storage in OpenStack
+
+
+
+Thanks in advance for your votes and support :).
+",664,1,120,0,https://sebastien-han.fr/blog/2015/07/24/openstack-summit-tokyo-time-to-vote/,,,0,0,True
+https://sebastien-han.fr/blog/2015/07/31/deploy-ceph-on-docker-with-ansible/,post,Deploy Ceph on Docker with Ansible | Sébastien Han,50,"
+
+",7,1,0,0,https://sebastien-han.fr/blog/2015/07/31/deploy-ceph-on-docker-with-ansible/,,,0,0,True
+https://sebastien-han.fr/blog/2015/08/06/ceph-get-the-best-of-your-ssd-with-primary-affinity/,post,Ceph: get the best of your SSD with primary affinity | Sébastien Han,68,"
+Using SSD drives in some part of your cluster might useful.
+Specially under read oriented workloads.
+Ceph has a mechanism called primary affinity, which allows you to put a higher affinity on your OSDs so they will likely be primary on some PGs.
+The idea is to have reads served by the SSDs so clients can get faster reads.",324,1,312,0,https://sebastien-han.fr/blog/2015/08/06/ceph-get-the-best-of-your-ssd-with-primary-affinity/,,,0,0,True
+https://sebastien-han.fr/blog/2015/08/17/getting-started-with-the-docker-rbd-volume-plugin/,post,Getting started with the Docker RBD volume plugin | Sébastien Han,65,"
+Docker 1.8 was just released a week ago and with it came the support for volume plugin.
+Several volume plugins are available but today I will be introducing the Ceph RBD ones (yes there are currently 3 different drivers).",222,5,731,0,https://sebastien-han.fr/blog/2015/08/17/getting-started-with-the-docker-rbd-volume-plugin/,,,0,0,True
+https://sebastien-han.fr/blog/2015/08/24/ceph-cluster-on-docker-for-testing/,post,Ceph cluster on Docker for testing | Sébastien Han,50,"
+I haven’t advertised this one really much (even if I’ve been using it in some articles).
+Since people are still wondering how to quickly get a full Ceph cluster up and running for testing, I believe it deserves its own article so it will get more visibility.
+Re-introducing the Ceph demo container.
+This is going to be a really short article :).",346,1,371,0,https://sebastien-han.fr/blog/2015/08/24/ceph-cluster-on-docker-for-testing/,,,0,0,True
+https://sebastien-han.fr/blog/2015/08/31/cephfs-determine-a-file-location/,post,CephFS: determine a file location | Sébastien Han,49,"
+Quick tip to determine the location of a file stored on CephFS.",64,1,72,0,https://sebastien-han.fr/blog/2015/08/31/cephfs-determine-a-file-location/,,,0,0,True
+https://sebastien-han.fr/blog/2015/09/02/ceph-validate-that-the-rbd-cache-is-active/,post,Ceph: validate that the RBD cache is active | Sébastien Han,59,"
+Quick and simple test to validate if the RBD cache is enabled on your client.",78,2,264,0,https://sebastien-han.fr/blog/2015/09/02/ceph-validate-that-the-rbd-cache-is-active/,,,0,0,True
+https://sebastien-han.fr/blog/2015/09/04/ceph-at-the-openstack-summit-tokyo-2015/,post,Ceph at the OpenStack Summit Tokyo 2015 | Sébastien Han,55,"
+With this article, I would like to take the opportunity to thank you all for voting for our presentation.
+It is always with a great pleasure that we will give you the last updates of Ceph developments happening in OpenStack.
+Ceph talks coverage at the next OpenStack summit:
+
+The state of Ceph, Manila, and containers in OpenStack
+Ceph and OpenStack: current integration and roadmap
+The Comparison of Ceph and Commercial Server SAN
+Comparison of Swift and Ceph as Object Storage Systems
+",488,1,81,0,https://sebastien-han.fr/blog/2015/09/04/ceph-at-the-openstack-summit-tokyo-2015/,,,0,0,True
+https://sebastien-han.fr/blog/2015/09/07/the-ceph-and-tcmalloc-performance-story/,post,The Ceph and TCMalloc performance story | Sébastien Han,55,"
+This article simply relays some recent discovery made around Ceph performance.
+The finding behind this story is one of the biggest improvement in Ceph performance that has been seen in years.
+So I will just highlight and summarize the study in case you do not want to read it entirely.",286,3,474,0,https://sebastien-han.fr/blog/2015/09/07/the-ceph-and-tcmalloc-performance-story/,,,0,0,True
+https://sebastien-han.fr/blog/2015/09/09/ceph-release-ram-used-by-tcmalloc/,post,Ceph: release RAM used by TCMalloc | Sébastien Han,50,"
+Quick tip to release the memory that tcmalloc has allocated but which is not being used by the Ceph daemon itself.",115,1,94,0,https://sebastien-han.fr/blog/2015/09/09/ceph-release-ram-used-by-tcmalloc/,,,0,0,True
+https://sebastien-han.fr/blog/2015/09/15/openstack-nova-configure-multiple-ceph-backend-on-one-hypervisor/,post,OpenStack Nova: configure multiple Ceph backends on one hypervisor | Sébastien Han,82,"
+Configure a Nova hypervisor with more than one backend to store the instance’s root ephemeral disks.",101,5,1225,0,https://sebastien-han.fr/blog/2015/09/15/openstack-nova-configure-multiple-ceph-backend-on-one-hypervisor/,,,3,0,True
+https://sebastien-han.fr/blog/2015/10/05/openstack-nova-snapshots-on-ceph-rbd/,post,OpenStack Nova snapshots on Ceph RBD | Sébastien Han,52,"
+I have been waiting for this feature for more than a year and it is almost there!
+This likely brings us one step toward diskless compute nodes.
+This “under the hood” article will explain the mechanisms in place to perform fast and efficient Nova instance snapshots directly in Ceph.",283,3,566,0,https://sebastien-han.fr/blog/2015/10/05/openstack-nova-snapshots-on-ceph-rbd/,,,0,0,True
+https://sebastien-han.fr/blog/2015/10/15/ceph-containers-and-openstack-presentation/,post,"Ceph, Containers and OpenStack presentation | Sébastien Han",59,"Today I gave a presentation (in french) at the OpenStack Meetup 17 in Paris, France.
+Slides are in english so you can have a look. :)
+",134,1,26,0,https://sebastien-han.fr/blog/2015/10/15/ceph-containers-and-openstack-presentation/,,,0,0,True
+https://sebastien-han.fr/blog/2015/11/16/openstack-summit-tokyo-ceph-and-openstack-current-integration-and-roadmap/,post,OpenStack Summit Tokyo: Ceph and OpenStack Current Integration and Roadmap | Sébastien Han,90,"Date: 29/10/2015
+Video:
+
+
+
+
+
+
+
+
+
+
+
+
+
+      Tokyo%20summit-%20OpenStack%20and%20Ceph.pdf
+
+
+
+      Download
+
+
+
+
+
+
+      PDF preview not available in this browser.
+      Download PDF
+
+
+",255,1,19,0,https://sebastien-han.fr/blog/2015/11/16/openstack-summit-tokyo-ceph-and-openstack-current-integration-and-roadmap/,,,0,0,True
+https://sebastien-han.fr/blog/2015/11/18/five-useful-new-features-from-ceph-infernalis/,post,Five useful new features from Ceph Infernalis | Sébastien Han,61,"
+Infernalis has just been released a couple of weeks ago and I have to admit that I am really impressed of the work that has been done.
+So I am going to present you 5 really handy things that came out with this new release.",223,1,428,0,https://sebastien-han.fr/blog/2015/11/18/five-useful-new-features-from-ceph-infernalis/,,,5,0,True
+https://sebastien-han.fr/blog/2015/11/27/ceph-find-an-osd-location-and-restart-it/,post,Ceph: find an OSD location and restart it | Sébastien Han,57,"
+When you manage a large cluster, you do not always know where your OSD are located.
+Sometimes you have issues with PG such as unclean or with OSDs such as slow requests.
+While looking at your ceph health detail you only see where the PGs are acting or on which OSD you have slow requests.
+Given that you might have tons of OSDs located on a lot of node, it is not straightforward to find and restart them.",406,1,161,1,https://sebastien-han.fr/blog/2015/11/27/ceph-find-an-osd-location-and-restart-it/,,,0,0,True
+https://sebastien-han.fr/blog/2015/11/30/ceph-is-moving-outside-devstack-core-to-a-plugin/,post,Ceph is moving outside DevStack core to a plugin | Sébastien Han,64,"
+Ceph just moved outside of DevStack in order to comply with the new DevStack’s plugin policy.
+The code can be found on github.
+We now have the chance to be on OpenStack Gerrit as well and thus brings all the good things from the OpenStack infra (a CI).
+To use it simply create a localrc file with the following:
+enable_plugin ceph https://github.com/openstack/devstack-plugin-ceph
+
+
+A more complete localrc file can be found on Github.
+",437,1,74,1,https://sebastien-han.fr/blog/2015/11/30/ceph-is-moving-outside-devstack-core-to-a-plugin/,,,0,0,True
+https://sebastien-han.fr/blog/2015/12/11/ceph-properly-remove-an-osd/,post,Ceph: properly remove an OSD | Sébastien Han,44,"
+Sometimes removing OSD, if not done properly can result in double rebalancing.
+The best practice to remove an OSD involves changing the crush weight to 0.0 as first step.",171,1,86,0,https://sebastien-han.fr/blog/2015/12/11/ceph-properly-remove-an-osd/,,,0,0,True
+https://sebastien-han.fr/blog/2015/12/14/ceph-crush-two-copies-in-one-rack/,post,Ceph CRUSH two copies in one rack | Sébastien Han,49,"
+Quick CRUSH example on how to store 3 replicas, two in rack number 1 and the third one in rack number 2.",105,1,59,0,https://sebastien-han.fr/blog/2015/12/14/ceph-crush-two-copies-in-one-rack/,,,0,0,True
+https://sebastien-han.fr/blog/2015/12/21/ceph-crush-rule-1-copy-ssd-and-1-copy-sata/,post,Ceph CRUSH rule: 1 copy SSD and 1 copy SATA | Sébastien Han,59,"
+Following last week article, here is another CRUSH example.
+This time we want to store our first replica on SSD drives and the second copy on SATA drives.",155,1,91,0,https://sebastien-han.fr/blog/2015/12/21/ceph-crush-rule-1-copy-ssd-and-1-copy-sata/,,,0,0,True
+https://sebastien-han.fr/blog/2015/12/28/ceph-modification-time-of-rbd-images/,post,Ceph: Modification Time of RBD Images | Sébastien Han,53,"
+Get the modification time of a RBD image.",42,1,346,0,https://sebastien-han.fr/blog/2015/12/28/ceph-modification-time-of-rbd-images/,,,0,0,True
+https://sebastien-han.fr/blog/2016/01/06/use-ansible-to-configure-containers/,post,Use Ansible to configure containers | Sébastien Han,51,"
+Typically, when we build a container image we have 2 main files:
+
+Dockerfile is the essence of the container, it is what the container is made of, it generally contains packages installation steps and files
+entrypoint.sh is where we configure the container, during the bootstrap sequence this script will get executed.
+Usually the entrypoint.sh file contains bash instructions.
+
+So the idea is, instead of relying on bash scripting when writing container’s entrypoint we could call an Ansible to configure it.",510,1,354,0,https://sebastien-han.fr/blog/2016/01/06/use-ansible-to-configure-containers/,,,0,0,True
+https://sebastien-han.fr/blog/2016/02/08/easily-deploy-containerized-ceph-daemons-with-vagrant/,post,Easily deploy containerized Ceph daemons with Vagrant | Sébastien Han,69,"
+This weekend I just pushed a new feature in ceph-ansible, which adds the ability to deploy containerized Ceph daemons.",119,1,184,0,https://sebastien-han.fr/blog/2016/02/08/easily-deploy-containerized-ceph-daemons-with-vagrant/,,,0,0,True
+https://sebastien-han.fr/blog/2016/02/10/openstack-summit-austin-time-to-vote/,post,OpenStack Summit Austin: Time To Vote | Sébastien Han,53,"
+The summit is almost there and it is time to vote for the presentation you want to see :).",91,1,88,0,https://sebastien-han.fr/blog/2016/02/10/openstack-summit-austin-time-to-vote/,,,0,0,True
+https://sebastien-han.fr/blog/2016/02/11/github-get-the-contributor-list-of-a-repository/,post,Github get the contributor list of a repository | Sébastien Han,63,"Quick tip to retrieve the contributor list of a given repository.
+Example bellow with ceph-ansible:
+$ curl -s https://api.github.com/repos/ceph/ceph-ansible/stats/contributors | grep login | awk -F "":"" '{print $2}' | sed 's/""/,@/;s/,$//;s/""$//' | tr -d '\n'
+ ,@bmanojlovic ,@hunter ,@guits ,@lorin ,@marmot21 ,@mcsage ,@byronmccollum ,@maethor ,@mhubig ,@laboshinl ,@fcharlier ,@bstillwell ,@lyandrew ,@jjoos ,@BjoernT ,@psy-q ,@bsanders ,@pb-it ,@eikef ,@lpabon ,@ti-mo ,@alfredodeza ,@aisrael ,@andymcc ,@Abhishekvrshny ,@gpocentek ,@Logan2211 ,@git-harry ,@darkcrux ,@nexecook ,@rootfs ,@crcceph ,@mattt416 ,@bengland2 ,@bjne ,@HanXHX ,@andrewschoen ,@matthewrees ,@xals ,@jcftang ,@flisky ,@guestisp ,@msambol ,@leseb
+
+Now you can easily ping them.
+",753,1,86,0,https://sebastien-han.fr/blog/2016/02/11/github-get-the-contributor-list-of-a-repository/,,,0,0,True
+https://sebastien-han.fr/blog/2016/02/29/mobile-world-congress-containerizing-ceph/,post,Mobile World Congress: Containerizing Ceph | Sébastien Han,58,"
+Last week I was attending the Mobile World Congress with Red Hat and I had the chance to demo my work on containerizing Ceph.
+You will find my presentation in the article :).",175,1,43,0,https://sebastien-han.fr/blog/2016/02/29/mobile-world-congress-containerizing-ceph/,,,0,0,True
+https://sebastien-han.fr/blog/2016/03/02/ceph-ansible-first-release/,post,Ceph Ansible first release | Sébastien Han,42,"
+Ceph Ansible started as a personnal project, the reason was simple I wanted to have an in-depth look at Ansible.
+Thus I immediatly thought, why not try to deploy Ceph with Ansible.
+Moreover, I have never been a huge of Puppet and ceph-deploy was a couple of months old, so to me Ansible was the right answer.",309,1,270,0,https://sebastien-han.fr/blog/2016/03/02/ceph-ansible-first-release/,,,0,0,True
+https://sebastien-han.fr/blog/2016/03/04/see-you-at-the-open-compute-summit/,post,See you at the Open Compute summit | Sébastien Han,50,"
+
+Next week I will be heading to San Jose to attend the OCP (Open Compute) Summit.
+I will be presenting and demoing my work on containerizing Ceph on OCP hardware :D.
+This event is really exciting as most (to not say all) of the biggest Open Compute representatives (Facebook, Quanta etc) will be there.
+So if you come by the Red Hat booth, don’t forget to say hi ;)
+",367,1,70,0,https://sebastien-han.fr/blog/2016/03/04/see-you-at-the-open-compute-summit/,,,0,0,True
+https://sebastien-han.fr/blog/2016/03/07/migrate-ceph-cluster-from-one-distro-to-another/,post,Migrate Ceph cluster from one distro to another | Sébastien Han,63,"
+One of the recent use case I had was to migrate an Ubuntu based Ceph cluster to RHEL.
+We had strict requirements and did not want to have any data being migrated.
+It is yet another beauty from Ceph and particularly OSDs, where they basically have the ability to run on any machines.
+Let’s say you have an OSD, you can pull out the disk and plug in on another machine seamlessly.
+The approach taken here was a bit different, but relies on this capability.",455,1,337,0,https://sebastien-han.fr/blog/2016/03/07/migrate-ceph-cluster-from-one-distro-to-another/,,,0,0,True
+https://sebastien-han.fr/blog/2016/03/14/use-ceph-ansible-to-build-and-deploy-ceph-from-master-branch/,post,Use Ceph Ansible to build and deploy Ceph from master branch | Sébastien Han,76,It is really easy with ceph-ansible to deploy a Ceph cluster from its bleeding edge version (github master branch).,115,1,94,0,https://sebastien-han.fr/blog/2016/03/14/use-ceph-ansible-to-build-and-deploy-ceph-from-master-branch/,,,0,0,True
+https://sebastien-han.fr/blog/2016/03/21/ceph-a-new-store-is-coming/,post,"Ceph Jewel Preview: a new store is coming, BlueStore | Sébastien Han",68,"
+A new way to efficiently store objects using BlueStore.",56,1,1083,0,https://sebastien-han.fr/blog/2016/03/21/ceph-a-new-store-is-coming/,,,3,2,True
+https://sebastien-han.fr/blog/2016/03/25/your-first-bluestore-osd-with-ceph-ansible/,post,Your first Ceph OSD backed by BlueStore with ceph-ansible | Sébastien Han,73,"Jewel is just around the corner and the first release candidate just came out yesterday (tagged: v10.1.0).
+If you are not familiar with BlueStore yet, checkout my recent article: Ceph Jewel Preview: A New Store Is Coming, BlueStore.",232,1,211,0,https://sebastien-han.fr/blog/2016/03/25/your-first-bluestore-osd-with-ceph-ansible/,,,0,0,True
+https://sebastien-han.fr/blog/2016/03/28/ceph-jewel-preview-ceph-rbd-mirroring/,post,Ceph Jewel Preview: Ceph RBD mirroring | Sébastien Han,54,"
+The RBD mirroring feature will be available for the next stable Ceph release: Jewel.",85,1,1238,0,https://sebastien-han.fr/blog/2016/03/28/ceph-jewel-preview-ceph-rbd-mirroring/,,,4,2,True
+https://sebastien-han.fr/blog/2016/04/04/ceph-jewel-preview-map-rbd-devices-on-nbd/,post,Ceph Jewel Preview: map RBD devices on NBD | Sébastien Han,58,"
+Another feature preview for Jewel.
+NBD driver for RBD that allows librbd to present a kernel-level block device",112,1,136,0,https://sebastien-han.fr/blog/2016/04/04/ceph-jewel-preview-map-rbd-devices-on-nbd/,,,0,0,True
+https://sebastien-han.fr/blog/2016/04/21/sebastien-han-version-3/,post,sebastien-han.fr version 3 | Sébastien Han,42,"
+Yes I know I have been a bit quiet recently, the reason? I was working on a new version of the website.
+More than four years after my migration from Wordpress to Octopress I decided to move away from Octopress.
+Today the site has a new design with a brand new landing page and not so new but very similar design for the blog.
+In this article, I will quickly explain some of the reasons.",387,1,539,0,https://sebastien-han.fr/blog/2016/04/21/sebastien-han-version-3/,,,0,0,True
+https://sebastien-han.fr/blog/2016/04/27/OpenStack-Summit-Austin-protecting-the-galaxy-Multi-Region-Disaster-Recovery-with-OpenStack-and-Ceph/,post,OpenStack Summit Austin: protecting the galaxy Multi-Region Disaster Recovery with OpenStack and Ceph | Sébastien Han,117,Date: 27/04/2016,16,1,5,0,https://sebastien-han.fr/blog/2016/04/27/OpenStack-Summit-Austin-protecting-the-galaxy-Multi-Region-Disaster-Recovery-with-OpenStack-and-Ceph/,,,0,0,True
+https://sebastien-han.fr/blog/2016/05/02/Take-over-an-existing-Ceph-cluster-with-Ceph-Ansible/,post,Take over an existing Ceph cluster with Ceph Ansible | Sébastien Han,68,"
+Ceph Ansible has tons of awesome capabilities, one of them is the possibility to plug on ane existing cluster that was not deployed with it.
+In this article, I will go through the take over procedure.",201,1,147,0,https://sebastien-han.fr/blog/2016/05/02/Take-over-an-existing-Ceph-cluster-with-Ceph-Ansible/,,,0,0,True
+https://sebastien-han.fr/blog/2016/05/04/Ceph-Jewel-configure-BlueStore-with-multiple-devices/,post,Ceph Jewel: configure BlueStore with multiple devices | Sébastien Han,69,"
+As presented in my preview of BlueStore, this new store has the ability tp be configured with multiple devices.
+Since the ceph-disk utility does not support configuring multiple devices, OSD must be configured manually.
+Let’s see how we can configure this.",257,1,286,0,https://sebastien-han.fr/blog/2016/05/04/Ceph-Jewel-configure-BlueStore-with-multiple-devices/,,,1,2,True
+https://sebastien-han.fr/blog/2016/05/09/Bootstrap-two-Ceph-and-configure-RBD-mirror-using-Ceph-Ansible/,post,Bootstrap two Ceph and configure RBD mirror using Ceph Ansible | Sébastien Han,78,"
+Since Jewel is out everyone wants to try the new RBD-mirroring feature.",72,1,705,0,https://sebastien-han.fr/blog/2016/05/09/Bootstrap-two-Ceph-and-configure-RBD-mirror-using-Ceph-Ansible/,,,0,0,True
+https://sebastien-han.fr/blog/2016/05/11/OpenStack-Cinder-discard-support-for-Ceph-in-Mitaka/,post,OpenStack Cinder: discard support for Ceph in Mitaka | Sébastien Han,68,"
+OpenStack Mitaka brought the support of a new feature.
+This feature is a follow-up of the Nova discard implementation.
+Now it is possible to configure Cinder per backend.",171,1,192,0,https://sebastien-han.fr/blog/2016/05/11/OpenStack-Cinder-discard-support-for-Ceph-in-Mitaka/,,,0,0,True
+https://sebastien-han.fr/blog/2016/05/16/The-OpenStack-Ceph-Galaxy/,post,The OpenStack Ceph Galaxy | Sébastien Han,41,"
+Picture of our galaxy :).
+This picture describes the state of the integration of Ceph into OpenStack.",102,1,17,0,https://sebastien-han.fr/blog/2016/05/16/The-OpenStack-Ceph-Galaxy/,,,0,0,True
+https://sebastien-han.fr/blog/2016/05/18/Using-Ubuntu-Planning-on-using-Ceph-Jewel-Here-what-you-should-consider/,post,Using Ubuntu? Planning on using Ceph Jewel? Here what you should consider | Sébastien Han,89,"
+The new Ubuntu LTS 16.04, code name: Xenial Xerus was just released a couple of weeks ago.
+Interestingly the new Ceph LTS, code name Jewel also just got released!
+Being a really lover of Ansible, I just got what I would call an interesting idea.",246,1,403,0,https://sebastien-han.fr/blog/2016/05/18/Using-Ubuntu-Planning-on-using-Ceph-Jewel-Here-what-you-should-consider/,,,0,0,True
+https://sebastien-han.fr/blog/2016/05/23/Make-Rados-Gateway-civetweb-bind-on-a-specific-IP/,post,Make Rados Gateway (civetweb) bind on a specific IP | Sébastien Han,67,Quick tip on how to configure Rados Gateway to listen on a specific IP address when configured to use Civetweb.,111,1,36,0,https://sebastien-han.fr/blog/2016/05/23/Make-Rados-Gateway-civetweb-bind-on-a-specific-IP/,,,0,0,True
+https://sebastien-han.fr/blog/2016/05/25/Configure-Rados-Gateway-Civetweb-with-SSL/,post,Configure Rados Gateway Civetweb with SSL | Sébastien Han,57,Quick tip on how to configure SSL with Civetweb on Rados Gateway.,65,1,24,0,https://sebastien-han.fr/blog/2016/05/25/Configure-Rados-Gateway-Civetweb-with-SSL/,,,0,0,True
+https://sebastien-han.fr/blog/2016/06/06/Busy-working-on-ceph-docker/,post,Busy working on ceph-docker :) | Sébastien Han,46,"
+I have been having a hard time keeping up with all things happening at the office and the blog.
+One of the main reason is that I actively resumed my work on ceph-docker, in this article I will explain some of the things I have been working on.",244,1,976,0,https://sebastien-han.fr/blog/2016/06/06/Busy-working-on-ceph-docker/,,,3,0,True
+https://sebastien-han.fr/blog/2016/06/22/See-you-at-the-Red-Hat-summit/,post,See you at the Red Hat summit | Sébastien Han,45,"
+Busy busy month, I did not have much time to blog, but no worries things should resume in July.
+Next week I will be heading to San Francisco to attend the Red Hat Summit.
+I will be giving two talks:
+
+Peanut butter and jelly: Mapping the deep integration between OpenStack and Ceph, with the help of two colleagues I will present the state of the integration of Ceph into OpenStack with some architectural examples.
+A Container Stack for OpenStack, in this presentation (with 2 colleagues) I will be presenting the state of the OpenStack containerization along with Ceph in containers.
+
+
+I hope to see you there.
+",613,1,107,0,https://sebastien-han.fr/blog/2016/06/22/See-you-at-the-Red-Hat-summit/,,,0,0,True
+https://sebastien-han.fr/blog/2016/06/30/Red-Hat-Summit-2016-A-Container-Stack-for-OpenStack/,post,Red Hat Summit 2016: A Container Stack for OpenStack | Sébastien Han,68,Date: 30/06/2016,16,1,13,0,https://sebastien-han.fr/blog/2016/06/30/Red-Hat-Summit-2016-A-Container-Stack-for-OpenStack/,https://sebastien-han.fr/down/A_Container_Stack_for_OpenStack.pdf https://sebastien-han.fr/down/A_Container_Stack_for_OpenStack.pdf,,0,0,True
+https://sebastien-han.fr/blog/2016/06/30/Red-Hat-Summit-2016-Peanut-butter-and-jelly-Mapping-the-deep-integration-between-OpenStack-and-Ceph/,post,Red Hat Summit 2016: Peanut butter and jelly: Mapping the deep integration between OpenStack and Ceph | Sébastien Han,117,Date: 30/06/2016,16,1,15,0,https://sebastien-han.fr/blog/2016/06/30/Red-Hat-Summit-2016-Peanut-butter-and-jelly-Mapping-the-deep-integration-between-OpenStack-and-Ceph/,https://sebastien-han.fr/down/Peanut_butter_and_jelly-Red_Hat_Summit_2016.pdf https://sebastien-han.fr/down/Peanut_butter_and_jelly-Red_Hat_Summit_2016.pdf,,0,0,True
+https://sebastien-han.fr/blog/2016/07/05/OpenStack-Storage-for-Dummies-book/,post,OpenStack Storage for Dummies book | Sébastien Han,50,"
+With the help of two colleagues, I’ve been busy writing this little book about storage in OpenStack.
+The book is quite general but gives some good perspectives on storage challenges you will face in OpenStack.
+It explains why traditional storage solutions will not work and how Ceph addresses these issues.
+Ultimately describing why Ceph is the best solution for your OpenStack cloud.",385,1,93,0,https://sebastien-han.fr/blog/2016/07/05/OpenStack-Storage-for-Dummies-book/,,,0,0,True
+https://sebastien-han.fr/blog/2016/07/11/Quick-dive-into-hyperconverged-architecture-with-OpenStack-and-Ceph/,post,Quick dive into hyperconverged architecture with OpenStack and Ceph | Sébastien Han,83,"
+For those of you who are not familiar with the concept yet, I’m going to give a quick introduction on Hyperconverged infrastructure.",133,1,613,0,https://sebastien-han.fr/blog/2016/07/11/Quick-dive-into-hyperconverged-architecture-with-OpenStack-and-Ceph/,,,3,0,True
+https://sebastien-han.fr/blog/2016/07/18/My-tmux-config/,post,My tmux config | Sébastien Han,30,"
+I use tmux on a daily basis and I’ve had many requests regarding the configuration I’m using.
+So here it is",108,1,23,0,https://sebastien-han.fr/blog/2016/07/18/My-tmux-config/,,,0,0,True
+https://sebastien-han.fr/blog/2016/07/21/RBD-mirror-daemon-available-in-containers/,post,Ceph RBD mirror daemon available in containers | Sébastien Han,62,"
+I recently pushed into ceph-docker the support for thr RBD mirror.
+This daemon is responsable for asynchronously replicating RBD images from one cluster to another.
+The main purpose of the daemon is to address disaster recovery use cases.",239,1,157,0,https://sebastien-han.fr/blog/2016/07/21/RBD-mirror-daemon-available-in-containers/,,,0,0,True
+https://sebastien-han.fr/blog/2016/07/25/Ceph-Zap-device-container/,post,Ceph zap device container | Sébastien Han,41,"
+Some use cases might require to zap a device (destroy partition tables) prior to run your Ceph OSD container with a dedicated disk.
+While running development environment this is particularly interesting as this allows us to quickly bootstrap and tear down sandboxes.",267,1,98,0,https://sebastien-han.fr/blog/2016/07/25/Ceph-Zap-device-container/,,,0,0,True
+https://sebastien-han.fr/blog/2016/07/28/Introducing-ceph-lazy/,post,Introducing ceph-lazy | Sébastien Han,37,"
+This article is co-authored with Gregory Charot (author of the tool).
+Have you ever found yourself doing long series of pipes to get a particular value that is not directly provided by a Ceph CLI command or just trying to remove surrounding text to get a particular value?
+This situation often results in quick & dirty sed/awk pipelines ending (best case scenario) as alias or forgotten in your shell history until next time you need it.
+Here comes ceph-lazy, a shell toolkit that combines some of these queries that require multiple processing or text manipulation.",567,1,545,0,https://sebastien-han.fr/blog/2016/07/28/Introducing-ceph-lazy/,,,0,0,True
+https://sebastien-han.fr/blog/2016/08/01/OpenStack-Summit-Barcelona-time-to-vote/,post,OpenStack Summit Barcelona: time to vote | Sébastien Han,56,"
+The next summit will happen in October this year, and it’s already time to vote for your favorite talks!",105,1,94,0,https://sebastien-han.fr/blog/2016/08/01/OpenStack-Summit-Barcelona-time-to-vote/,,,0,0,True
+https://sebastien-han.fr/blog/2016/08/09/Ceph-ansible-now-supports-dmcrypt/,post,Ceph ansible now supports dmcrypt | Sébastien Han,49,"
+I recently worked on a new feature that ceph-ansible was laking of: support for dmcrypt.
+This dmcrypt scenario basically allows you to deploy encrypted OSD data directories.
+The encrypted key is stored on the monitor’s key/value store.
+Until recently ceph-ansible wasn’t capable of deploying such configuration.
+Let’s see how this can be configured.",350,1,133,0,https://sebastien-han.fr/blog/2016/08/09/Ceph-ansible-now-supports-dmcrypt/,,,0,0,True
+https://sebastien-han.fr/blog/2016/08/16/Ceph-ansible-can-now-shrink-your-cluster/,post,Ceph ansible can now shrink your cluster | Sébastien Han,56,"
+Ceph ansible is quickly catching up with ceph-deploy in terms of features.
+Last week, I was discussing the dm-crypt support.
+The ability to shrink a Ceph cluster, removing one or N monitors/OSDs wasn’t possible until very recently.
+Let’s have a look at this new feature.",271,1,516,0,https://sebastien-han.fr/blog/2016/08/16/Ceph-ansible-can-now-shrink-your-cluster/,,,2,0,True
+https://sebastien-han.fr/blog/2016/09/09/See-you-at-the-Red-Hat-Forum-Seoul/,post,See you at the Red Hat Forum Seoul | Sébastien Han,50,"Red Hat is having a forum on October 11, 2016 in Seoul, South Korea.
+I’ll be presenting the tight integration of Ceph into OpenStack along with my colleague Sean Cohen.
+See you there!",183,1,33,0,https://sebastien-han.fr/blog/2016/09/09/See-you-at-the-Red-Hat-Forum-Seoul/,,,0,0,True
+https://sebastien-han.fr/blog/2016/09/19/Devstack-ceph-updates/,post,Devstack Ceph updates | Sébastien Han,37,"
+For the last three months we got some really nifty new features on the Ceph Devstack plugin.",93,1,159,0,https://sebastien-han.fr/blog/2016/09/19/Devstack-ceph-updates/,,,0,0,True
+https://sebastien-han.fr/blog/2016/09/26/Ceph-migrate-from-non-containerized-to-containers-daemons/,post,Ceph migrate from non-containerized to containerized daemons | Sébastien Han,76,"
+Long time no see!
+I know, though times at the office, this won’t probably stop until Christmas break, so I’ll do my best to keep up the pace.
+In this article, I will explain how to take over an existing Ceph bare metal deployment and use containers.
+Spoiler: Ansible baby, Ansible!",282,1,298,0,https://sebastien-han.fr/blog/2016/09/26/Ceph-migrate-from-non-containerized-to-containers-daemons/,,,0,0,True
+https://sebastien-han.fr/blog/2016/10/21/Devstack-Ceph-supports-containerized-Ceph/,post,Devstack Ceph supports containerized Ceph | Sébastien Han,57,"
+Yes people, I’m still alive :).
+As you might noticed, I’ve been having a hard time to keep up the pace with blogging.
+It’s mainly due to me traveling a lot these days and preparing conferences.
+It’s a really busy end of the year for me :).
+Fortunately, I’m still finding the time to work on some new features to projects I like.
+As you might know, I’ve been busy working on ceph-ansible and ceph-docker, trying conciliate both and making sure they work well together.
+In ceph-docker, we have an interesting container image, that I already presented here.
+I was recently thinking we could use it to simplify the Ceph bootstrapping process in DevStack.
+The patch I recently merge doesn’t get ride of the “old” way to bootstrap, the path is just a new addition, a new deployment method.
+In practice, this doesn’t change anything for me, but at some point it allows us to validate that a containerized Ceph doesn’t have any problem and bring the same functionality as a non-containerized Ceph.
+Without further ado, let’s jump into this!",1033,1,303,0,https://sebastien-han.fr/blog/2016/10/21/Devstack-Ceph-supports-containerized-Ceph/,,,0,0,True
+https://sebastien-han.fr/blog/2016/10/30/OpenStack-Summit-Barcelona-Yo-dawg-I-herd-you-like-Containers-so-we-put-OpenStack-and-Ceph-in-Containers/,post,"OpenStack Summit Barcelona: Yo dawg I herd you like Containers, so we put OpenStack and Ceph in Containers | Sébastien Han",122,Date: 27/11/16,14,1,14,0,https://sebastien-han.fr/blog/2016/10/30/OpenStack-Summit-Barcelona-Yo-dawg-I-herd-you-like-Containers-so-we-put-OpenStack-and-Ceph-in-Containers/,,,0,0,True
+https://sebastien-han.fr/blog/2016/11/02/Configure-OpenStack-Glance-for-RBD-mirroring/,post,Configure OpenStack Glance for RBD mirroring | Sébastien Han,60,"
+Since Ceph Jewel, we have the RBD mirroring functionality and people have been starting using it for multi-site and disaster recovery use cases.
+The tool is not perfect but is rock solid, expect many enhancements in the future release such as support for multiple peer and daemons.
+From a pure OpenStack perspective, to enable this feature we don’t really want to add any code into Glance Store.
+The reason is simple, glance’s store code looks up for specific Ceph features into the Ceph configuration file itself.
+So there is no point of adding a new configuration flag into Glance that says something like enable_image_journaling.
+The operator will only have to configure Ceph, that’s it.",691,1,156,0,https://sebastien-han.fr/blog/2016/11/02/Configure-OpenStack-Glance-for-RBD-mirroring/,,,0,0,True
+https://sebastien-han.fr/blog/2016/11/07/Run-multiple-Rados-Gateways-on-the-same-host-with-Ceph-Ansible/,post,Run multiple Rados Gateways on the same host with Ceph Ansible | Sébastien Han,78,"
+Quick how-to with Ceph Ansible to run multiple Ceph Rados Gateways on the same machine.",88,1,102,0,https://sebastien-han.fr/blog/2016/11/07/Run-multiple-Rados-Gateways-on-the-same-host-with-Ceph-Ansible/,,,0,0,True
+https://sebastien-han.fr/blog/2016/12/05/Ceph-ansible-is-building-its-community/,post,Ceph ansible is building its community | Sébastien Han,54,"
+This blog just relays what the initial announcement of the ceph-ansible mailing list.",86,1,129,0,https://sebastien-han.fr/blog/2016/12/05/Ceph-ansible-is-building-its-community/,,,0,0,True
+https://sebastien-han.fr/blog/2016/12/19/Busy-busy-days/,post,Busy busy days! | Sébastien Han,31,"
+Oh wait is it the end of the year already?
+Dear readers, no sebastien-han.fr is not dead (it actually got a bit more color since yesterday) and yes I know… I haven’t posted anything for more than a month
+I’ve been having a hard time keeping up with the pace I’ve committed too, sorry about that :-/.
+This post is probably the last one of this year, so it’s time for a little retrospective.",390,1,458,0,https://sebastien-han.fr/blog/2016/12/19/Busy-busy-days/,,,3,0,True
+https://sebastien-han.fr/blog/2016/12/23/Ceph-Rados-Gateway-and-NFS/,post,Ceph Rados Gateway and NFS | Sébastien Han,42,"
+I guess you got lucky, or maybe I felt so bad not posting anything for more than a month but here it is the last blog post of the year :).
+With the latest release of Ceph, Jewel, a new Rados Gateway feature came out.
+This feature hasn’t really been advertised yet so I thought I will do a blog post.
+This is an initial implementation that will be improved in the first releases of Ceph obviously.
+As this requires a couple of components, it is quite difficult at the moment to get it easily working.
+So even if we support it in ceph-ansible, this is not that stable yet.
+For example on Ubuntu, we need it to ship Ceph v10.2.5 on Xenial so that nfs-ganesha 2.4 can build a working Rados Gateway FSAL.",700,1,477,0,https://sebastien-han.fr/blog/2016/12/23/Ceph-Rados-Gateway-and-NFS/,,,4,0,True
+https://sebastien-han.fr/blog/2017/01/02/Ceph-future-of-storage-incoming-features-blog-series/,post,"Ceph, the future of storage, incoming features blog series | Sébastien Han",74,"
+Happy New year! Bonne Année ! Best wishes to my readers :).
+C’est le turfu and Ceph is moving fast, really fast and you won’t believe how many awesome features are currently in the pipe.
+So to start the year off the wheels, I’m planning on publishing a set of articles to tease you a little bit.
+But don’t get to excited, this is on-going work that will mature next year only.
+Starting this week on Friday and all the following ones and for an undetermined period of time.
+See you this Friday for the first blog post!",518,1,98,0,https://sebastien-han.fr/blog/2017/01/02/Ceph-future-of-storage-incoming-features-blog-series/,,,0,0,True
+https://sebastien-han.fr/blog/2017/01/05/Ceph-RBD-and-iSCSI/,post,Ceph RBD and iSCSI | Sébastien Han,34,"
+Just like promised last Monday, this article is the first of a series of informative blog posts about incoming Ceph features.
+Today, I’m cheating a little bit because I will decrypt one particular feature that went a bit unnoticed with Jewel.
+So we are discussing something that is already available but will have follow-ups with new Ceph releases.
+The feature doesn’t really have a name but it’s along the line of having an iSCSI support with the RBD protocol.
+With that, we can connect Ceph storage to hypervisors and/or operating systems that don’t have a native Ceph support but understand iSCSI.
+Technically speaking this targets non-Linux users who can not use librbd with QEMU or krbd directly.",702,1,884,0,https://sebastien-han.fr/blog/2017/01/05/Ceph-RBD-and-iSCSI/,,,5,3,True
+https://sebastien-han.fr/blog/2017/01/13/Blog-post-on-InformationWeek/,post,Blog post on InformationWeek | Sébastien Han,44,"Recently, I wrote an article that was published on InformationWeek.
+The article helps you understand the benefits of Storage Defined Software along with containers.
+In case you’re interested in reading it, click here.",217,1,34,0,https://sebastien-han.fr/blog/2017/01/13/Blog-post-on-InformationWeek/,,,0,0,True
+https://sebastien-han.fr/blog/2017/02/16/Ceph-and-RBD-mirroring-upcoming-enhancements/,post,"Ceph and RBD mirroring, upcoming enhancements | Sébastien Han",61,"
+I’ve been getting a lot of questions about the RBD mirroring daemon so I thought I will do a blog post similar to a FAQ.
+Most of the features described in this article will likely be released for Ceph Luminous.
+Luminous should land this spring, so be patient :).",263,1,921,0,https://sebastien-han.fr/blog/2017/02/16/Ceph-and-RBD-mirroring-upcoming-enhancements/,,,7,0,True
+https://sebastien-han.fr/blog/2017/02/20/No-more-priviledged-containers-for-Ceph-OSDs/,post,No more privileged containers for Ceph OSDs | Sébastien Han,59,"
+I’m really sorry for being so quiet lately, I know I promised to release articles more regularly and I clearly failed…
+Many things are going on and where motivation is key to write articles, I’ve been having a hard time to find the right motivation to write :/
+However, I am not giving up and I finally found the time to write a little bit on the things we improved in ceph-docker, our Ceph in container project.",413,1,1518,0,https://sebastien-han.fr/blog/2017/02/20/No-more-priviledged-containers-for-Ceph-OSDs/,,,4,4,True
+https://sebastien-han.fr/blog/2017/02/27/Containerize-Ceph-blueprint-store-ceph-options-in-monitor-kv-store/,post,Containerize Ceph: store config options in monitor KV store | Sébastien Han,75,"
+During the last CDM (Ceph Developer Monthly), I presented a blueprint that will help Ceph playing nicely when it’s being containerized.",136,1,1319,0,https://sebastien-han.fr/blog/2017/02/27/Containerize-Ceph-blueprint-store-ceph-options-in-monitor-kv-store/,,,3,2,True
+https://sebastien-han.fr/blog/2017/03/27/Debug-Ceph-Docker-containers/,post,Debug Ceph Docker containers | Sébastien Han,44,"
+For the last couple of weeks, Erwan Velu and I have been busy refactoring the entire ceph-docker code base.
+Through these cosmetic changes, we implemented new mechanisms to finely grained debug containers at run time.
+This article was co-written with Erwan Velu and will explain what we worked on.",298,3,876,0,https://sebastien-han.fr/blog/2017/03/27/Debug-Ceph-Docker-containers/,,,3,0,True
+https://sebastien-han.fr/blog/2017/04/10/Ceph-manager-support-in-ceph-ansible-and-ceph-docker/,post,Ceph manager support in ceph-ansible and ceph-docker | Sébastien Han,68,"
+Thanks to this recent pull request, you can now bootstrap the Ceph Manager daemon.
+This new daemon was added during the Kraken development cycle, its main goal is to act as a hook for existing system to get monitoring information from the Ceph cluster.
+It normally runs alongside monitor daemons but can be deployed to any particular node.
+Using your preferred method, you can deploy it in a non-containerized or containerized fashion with ceph-ansible.
+Also, we just released a new tag for ceph-ansible, 2.2.0, we will go through heavy testing during the next couple of weeks.
+This will result in a new stable version branched on stable-2.2.
+I will a new blog post for stable-2.2 once it’s out to highlight some of the best features and functionality we added.",762,1,130,0,https://sebastien-han.fr/blog/2017/04/10/Ceph-manager-support-in-ceph-ansible-and-ceph-docker/,,,0,0,True
+https://sebastien-han.fr/blog/2017/04/13/Testing-Luminous-pre-release-with-ceph-docker/,post,Test Ceph Luminous pre-release with ceph-docker | Sébastien Han,63,"
+*/!\ DISCLAIMER /!*
+*/!\ DO NOT GET TOO EXCITED, AT THE TIME OF THE WRITTING LUMINOUS IS NOT OFFICIALLY RELEASE IN STABLE YET /!*
+*/!\ USE AT YOUR OWN RISK, DO NOT PUT PRODUCTION DATA ON THIS /!*
+Luminous is just around the corner but we have been having packages available for a couple of weeks already.
+That’s why I recently thought: “how come don’t we have any Ceph container image for Luminous then?”.
+And I know a lot of you are eager to test the latest developments of Bluestore (the new method to store objects, directly on a raw device).
+Now it’s done, you can fetch the ceph/daemon image using one of these two tags:
+
+tag-build-master-luminous-centos-7
+tag-build-master-luminous-ubuntu-16.04
+
+And you will get a running Ceph cluster on Luminous.",755,1,136,0,https://sebastien-han.fr/blog/2017/04/13/Testing-Luminous-pre-release-with-ceph-docker/,,,0,0,True
+https://sebastien-han.fr/blog/2017/04/17/Disabling-scenarios-in-ceph-docker/,post,Disabling scenarios in ceph-docker | Sébastien Han,50,"
+I recently completed a full resync from Kraken to Jewel in ceph-docker in which I introduced a new feature to disable scenarios.
+Running an application on bleeding edge technology can be tough and challenging for individuals and also for companies.
+Even me, as a developer and for bleeding edge testers I’m tempted to release unstable features (understand not recommended for production).
+So sometimes it’s handy to have the ability to restrict the use of a software by disabling some of its functionality.
+This is exactly what I did for ceph-docker, in this article I’ll explain how that works.",596,1,569,0,https://sebastien-han.fr/blog/2017/04/17/Disabling-scenarios-in-ceph-docker/,,,0,0,True
+https://sebastien-han.fr/blog/2017/05/08/OpenStack-Summit-Boston-Deterministic-Storage-Performance/,post,OpenStack Summit Boston: Deterministic Storage Performance | Sébastien Han,74,"Deterministic Storage Performance - ‘The AWS Way’ for capacity based QoS with OpenStack and Ceph
+Date: 08/05/17",111,1,29,0,https://sebastien-han.fr/blog/2017/05/08/OpenStack-Summit-Boston-Deterministic-Storage-Performance/,,,0,0,True
+https://sebastien-han.fr/blog/2017/06/14/Ceph-Docker-better-support-for-Bluestore/,post,Ceph Docker better support for Bluestore | Sébastien Han,56,"
+I have been extensively working on ceph-docker for the last few months and it’s getting better.
+With the upcoming arrival of Ceph Luminous (next LTS), Bluestore will be the default backend to store objects.
+Thus, I had to spend some time working on improving the support for Bluestore.",286,1,220,0,https://sebastien-han.fr/blog/2017/06/14/Ceph-Docker-better-support-for-Bluestore/,,,0,0,True
+https://sebastien-han.fr/blog/2017/06/19/OpenStack-Cinder-configure-replication-api-with-ceph/,post,OpenStack Cinder configure replication API with Ceph | Sébastien Han,68,"
+I just figured out that there hasn’t been much coverage on that functionality, even though we presented it last year at the OpenStack Summit.",142,1,485,0,https://sebastien-han.fr/blog/2017/06/19/OpenStack-Cinder-configure-replication-api-with-ceph/,,,2,0,True
+https://sebastien-han.fr/blog/2017/06/27/New-Ceph-container-demo-is-super-dope/,post,The new Ceph container demo is super dope! | Sébastien Han,58,"
+I have been recently working on refactoring our Ceph container images.
+We used to have two separate images for daemon and demo.
+Recently, for Luminous, I decided to merge the demo container into daemon.
+It makes everything easier, code is in a single place, we only have a single image to test with the CI and users have a single image to play with.",350,1,330,0,https://sebastien-han.fr/blog/2017/06/27/New-Ceph-container-demo-is-super-dope/,,,0,0,True
+https://sebastien-han.fr/blog/2017/11/07/OpenStack-Summit-Syndey-DELIVERING-OPENSTACK-AND-CEPH-IN-CONTAINERS/,post,OpenStack Summit Syndey: Delivering OpenStack and Ceph in containers | Sébastien Han,84,"DELIVERING OPENSTACK AND CEPH IN CONTAINERS
+Date: 07/11/17",58,1,20,0,https://sebastien-han.fr/blog/2017/11/07/OpenStack-Summit-Syndey-DELIVERING-OPENSTACK-AND-CEPH-IN-CONTAINERS/,,,0,0,True
+https://sebastien-han.fr/blog/2017/11/27/Introducing-Ceph-Ansible-profile-library/,post,Introducing Ceph Ansible profile library | Sébastien Han,56,"
+A couple of releases ago, in order to minimize changes within the ceph.conf.j2 Jinja template, we introduced a new module that we took from the OpenStack Ansible guy.
+This module is called config_template and allows us to declare Ceph configuration options as variables in your group_vars files.
+This is extremely useful for us
+Based on that work and as part of the big ceph-ansible 3.0 release we added a profile directory that guides users on how to properly inject new configuration options.
+All of that is based on use cases. For instance, we currently have profile examples for configuring Ceph Rados Gateway with OpenStack Keystone.
+Here is the current list of profiles:
+
+rgw-keystone-v2
+rgw-keystone-v3
+rgw-radosgw-static-website
+rgw-usage-log
+
+More are coming and we expect to get more during the lifetime of the project.
+One particular profile that we might create is a performance oriented one when running Bluestore on  NVMe drives.",944,1,157,0,https://sebastien-han.fr/blog/2017/11/27/Introducing-Ceph-Ansible-profile-library/,,,0,0,True
+https://sebastien-han.fr/blog/2017/11/28/Introducing-ceph-nano/,post,Introducing ceph-nano | Sébastien Han,37,"
+I’ve recently started a small project that aims to help developers working with the S3 API.
+The program is called cn for Ceph Nano, is available on github let me give you a tour of what it does.
+I initially presented the program during my talk at the last OpenStack summit in Sydney.
+Originally, I wrote a quick prototype in Bash, then moved to Go.",349,1,695,0,https://sebastien-han.fr/blog/2017/11/28/Introducing-ceph-nano/,,,4,0,True
+https://sebastien-han.fr/blog/2017/12/15/Learning-Ceph-Second-Edition/,post,Learning Ceph - Second Edition | Sébastien Han,46,"
+Learning Ceph - Second Edition was published in October 2017.
+This is special post to highlight a new book I’ve been helping with.
+Good colleagues of mine wrote that book and I encourage anyone willing to learn Ceph to get a copy of it.
+The book is available on Amazon.",270,1,281,0,https://sebastien-han.fr/blog/2017/12/15/Learning-Ceph-Second-Edition/,,,0,0,True
+https://sebastien-han.fr/blog/2018/03/15/Ansible-module-to-create-CRUSH-hierarchy/,post,Ansible module to create CRUSH hierarchy | Sébastien Han,56,"
+First post of the year after a long time with no article, three months…
+I know it has been a while, I wish I had more time to do more blogging.
+I have tons of draft articles that never made it through, I  need to make up for lost time.
+So for this first post, let me introduce an Ansible I wrote for ceph-ansible: ceph_crush.",326,1,445,0,https://sebastien-han.fr/blog/2018/03/15/Ansible-module-to-create-CRUSH-hierarchy/,,,2,0,True
+https://sebastien-han.fr/blog/2018/03/19/Huge-changes-in-ceph-container/,post,Huge changes in ceph-container | Sébastien Han,46,"
+A massive refactor done a week ago on ceph-container.
+And yes, I’m saying ceph-container, not ceph-docker anymore.
+We don’t have anything against Docker, we believe it’s excellent and we use it extensively.
+However, having the ceph-docker name does not reflect the content of the repository.
+Docker is only the Dockerfile, the rest is either entrypoints or examples.
+In the end, we believe ceph-container is a better match for the repository name.",448,1,1211,0,https://sebastien-han.fr/blog/2018/03/19/Huge-changes-in-ceph-container/,,,6,0,True
+https://sebastien-han.fr/blog/2018/03/20/See-you-at-the-first-Cephalocon/,post,See you at the first Cephalocon | Sébastien Han,47,"
+Tomorrow, the first conference fully dedicated to Ceph will start in Beijing, China.
+I’m attending and super excited.
+I will see you there!",140,1,23,0,https://sebastien-han.fr/blog/2018/03/20/See-you-at-the-first-Cephalocon/,,,0,0,True
+https://sebastien-han.fr/blog/2018/03/26/Handling-app-signals-in-containers/,post,Handling app signals in containers | Sébastien Han,50,"
+A year ago, I was describing how we were debugging our ceph containers; today I’m back with yet another great thing we wrote :).
+Sometimes, when a process receives a signal and if that process runs within a container, you might want to do something before or after its termination.
+That’s what we are going to discuss.",319,1,369,0,https://sebastien-han.fr/blog/2018/03/26/Handling-app-signals-in-containers/,,,1,0,True
+https://sebastien-han.fr/blog/2018/04/02/Ansible-module-to-manage-CephX-Keys/,post,Ansible module to manage CephX Keys | Sébastien Han,51,"
+Following our recent initiative on writing more Ceph modules for Ceph Ansible, I’d like to introduce one that I recently wrote: ceph_key.",138,1,424,0,https://sebastien-han.fr/blog/2018/04/02/Ansible-module-to-manage-CephX-Keys/,,,0,0,True
+https://sebastien-han.fr/blog/2018/04/30/Ceph-Nano-big-updates/,post,Ceph Nano big updates | Sébastien Han,37,"
+With its two latest versions (v1.3.0 and v1.4.0) Ceph Nano brought some nifty new functionalities that I’d like to highlight in the article.",141,1,385,0,https://sebastien-han.fr/blog/2018/04/30/Ceph-Nano-big-updates/,,,2,0,True
+https://sebastien-han.fr/blog/2018/05/06/See-you-at-the-RedHat-summit/,post,See you at the Red Hat summit | Sébastien Han,45,"I will be attending the Red Hat summit as I’m co-presenting a lab.
+This goal of the lab is to deploy an OpenStack Hyperconverged environment (HCI) with Ceph.
+
+
+See you in San Francisco!
+",186,1,33,0,https://sebastien-han.fr/blog/2018/05/06/See-you-at-the-RedHat-summit/,,,0,0,True
+https://sebastien-han.fr/blog/2018/05/17/See-you-at-the-OpenStack-Summit/,post,See you at the OpenStack Summit | Sébastien Han,47,"
+Next week is the OpenStack Summit conference.
+I will attend and will be giving a talk How to Survive an OpenStack Cloud Meltdown with Ceph.
+See you there!",155,1,29,0,https://sebastien-han.fr/blog/2018/05/17/See-you-at-the-OpenStack-Summit/,,,0,0,True
+https://sebastien-han.fr/blog/2018/05/22/OpenStack-Summit-Vancouver-How-to-Survive-an-OpenStack-Cloud-Meltdown-with-Ceph/,post,OpenStack Summit Vancouver: How to Survive an OpenStack Cloud Meltdown with Ceph | Sébastien Han,96,Date: 22/05/18,14,1,14,0,https://sebastien-han.fr/blog/2018/05/22/OpenStack-Summit-Vancouver-How-to-Survive-an-OpenStack-Cloud-Meltdown-with-Ceph/,,,0,0,True
+https://sebastien-han.fr/blog/2018/11/05/Ceph-meetup-Paris/,post,Ceph meetup Paris | Sébastien Han,33,My latest presentation of cn (ceph nano) that I gave at the French Ceph Meetup in Paris.,88,1,28,0,https://sebastien-han.fr/blog/2018/11/05/Ceph-meetup-Paris/,,,0,0,True
+https://sebastien-han.fr/blog/2018/11/13/OpenStack-Summit-Berlin-Distributed-Hyperconvergence-Pushing-Openstack-and-Ceph-to-the-Edge/,post,OpenStack Summit Berlin: Distributed Hyperconvergence Pushing Openstack and Ceph to the Edge | Sébastien Han,108,Date: 13/11/18,14,1,14,0,https://sebastien-han.fr/blog/2018/11/13/OpenStack-Summit-Berlin-Distributed-Hyperconvergence-Pushing-Openstack-and-Ceph-to-the-Edge/,,,0,0,True
+https://sebastien-han.fr/blog/2019/02/24/Ceph-nano-is-getting-better-and-better/,post,Ceph nano is getting better and better | Sébastien Han,54,"
+Long time no blog, I know, I know…
+Soon, I will do another blog entry to “explain” a little why I am not blogging as much I used too but if you’re still around and reading this then thank you!
+For the past few months, cn has grown in functionality so let’s explore what’s new and what’s coming.",295,4,660,0,https://sebastien-han.fr/blog/2019/02/24/Ceph-nano-is-getting-better-and-better/,,,0,0,True
+https://sebastien-han.fr/blog/2019/03/12/OpenStack-and-Ceph-for-Distributed-Hyperconverged-Edge-Deployments/,post,OpenStack and Ceph for Distributed Hyperconverged Edge Deployments | Sébastien Han,82,"I’m simply relaying an article I reviewed and helped writting.
+It is reflecting my talk from the last OpenStack Summit in Berlin.
+You can read it here
+Thanks to the author for capturing the essence of the talk.",210,1,38,0,https://sebastien-han.fr/blog/2019/03/12/OpenStack-and-Ceph-for-Distributed-Hyperconverged-Edge-Deployments/,,,0,0,True
+https://sebastien-han.fr/blog/2019/04/30/OpenStack-Summit-Denver-Rook-101/,post,Open Infrastructure Summit Denver: Rook 101 | Sébastien Han,59,Date: 30/04/19,14,1,14,0,https://sebastien-han.fr/blog/2019/04/30/OpenStack-Summit-Denver-Rook-101/,,,0,0,True
+https://sebastien-han.fr/blog/2019/05/09/hey-whats-up/,post,Hey! What's up?! | Sébastien Han,32,"
+It has been a long time since I’ve been giving updates or even blogging.
+Let’s take some time here (while being on the plane) to update you on what I’m doing these days.",170,1,448,0,https://sebastien-han.fr/blog/2019/05/09/hey-whats-up/,https://sebastien-han.fr/blog/2019/05/09/hey-whats-up/link https://sebastien-han.fr/blog/2019/05/09/hey-whats-up/link,,3,0,True
+https://sebastien-han.fr/blog/2019/05/17/Rook-just-landed-on-operatorhub-io/,post,Rook just landed on operatorhub.io | Sébastien Han,50,"
+I’m excited to announce that just right for Cephalocon and KubeCon Europe, Rook has landed on operatorhub.io.
+It has been quite a challenge to have it merged, but in the end my pull request got merged :).
+If you want to know what this means for upstream you should look at this article.",287,1,55,0,https://sebastien-han.fr/blog/2019/05/17/Rook-just-landed-on-operatorhub-io/,,,0,0,True
+https://sebastien-han.fr/blog/2019/05/25/KubeCon-Barcelona-Rook-Ceph-and-ARM-A-Caffeinated-Tutorial/,post,"KubeCon Barcelona: Rook, Ceph, and ARM: A Caffeinated Tutorial | Sébastien Han",78,Date: 22/05/19,14,1,14,0,https://sebastien-han.fr/blog/2019/05/25/KubeCon-Barcelona-Rook-Ceph-and-ARM-A-Caffeinated-Tutorial/,,,0,0,True
+https://sebastien-han.fr/blog/2019/11/25/KubeCon-San-Diego-Rook-Deep-Dive/,post,KubeCon San Diego: Rook Deep Dive | Sébastien Han,49,Date: 21/11/19,14,1,33,0,https://sebastien-han.fr/blog/2019/11/25/KubeCon-San-Diego-Rook-Deep-Dive/,,,0,0,True
+https://sebastien-han.fr/blog/2020/08/24/KubeCon-Amsterdam-Virtual-Rook-Ceph-Deep-Dive/,post,KubeCon Europe Virtual: Rook Ceph Deep Dive | Sébastien Han,59,Date: 20/08/20,14,1,26,0,https://sebastien-han.fr/blog/2020/08/24/KubeCon-Amsterdam-Virtual-Rook-Ceph-Deep-Dive/,,,0,0,True
+https://sebastien-han.fr/blog/2021/10/14/KubeCon-North-America-Virtual-Storage-and-Networking-Rook-on-Multus/,post,KubeCon North America Virtual: Storage and Networking: Rook on Multus | Sébastien Han,85,Date: 14/10/21,14,1,26,0,https://sebastien-han.fr/blog/2021/10/14/KubeCon-North-America-Virtual-Storage-and-Networking-Rook-on-Multus/,,,0,0,True
+https://sebastien-han.fr/blog/2021/11/18/Devops-D-Day-Rook-Ceph-a-storage-Orchestrator-for-Kubernetes/,post,Devops D-Day: Rook-Ceph a storage Orchestrator for Kubernetes | Sébastien Han,77,Date: 18/11/21,14,1,26,0,https://sebastien-han.fr/blog/2021/11/18/Devops-D-Day-Rook-Ceph-a-storage-Orchestrator-for-Kubernetes/,,,0,0,True
+https://sebastien-han.fr/blog/page/10/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/11/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/12/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/13/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/14/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/15/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/16/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/17/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/18/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/19/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/2/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/20/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/21/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/22/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/23/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/24/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/25/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/26/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/27/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/28/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/29/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/3/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/30/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/31/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/32/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/33/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/34/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/35/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/36/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/37/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/38/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,3,0,True
+https://sebastien-han.fr/blog/page/4/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/5/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/6/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/7/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/8/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/blog/page/9/,list/home,Blog | Sébastien Han,20,Senior Principal Software Engineer,34,0,0,0,https://sebastien-han.fr/blog/,,,10,0,True
+https://sebastien-han.fr/categories/,list/home,Categories | Sébastien Han,26,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/,,,0,0,False
+https://sebastien-han.fr/categories/ansible/,list/home,Ansible | Sébastien Han,23,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/ansible/,,,15,0,False
+https://sebastien-han.fr/categories/ceph/,list/home,Ceph | Sébastien Han,20,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/ceph/,,,139,0,False
+https://sebastien-han.fr/categories/cloud/,list/home,Cloud | Sébastien Han,21,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/cloud/,,,8,0,False
+https://sebastien-han.fr/categories/containers/,list/home,Containers | Sébastien Han,26,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/containers/,,,29,0,False
+https://sebastien-han.fr/categories/galera/,list/home,Galera | Sébastien Han,22,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/galera/,,,8,0,False
+https://sebastien-han.fr/categories/life/,list/home,Life | Sébastien Han,20,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/life/,,,8,0,False
+https://sebastien-han.fr/categories/magento/,list/home,Magento | Sébastien Han,23,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/magento/,,,4,0,False
+https://sebastien-han.fr/categories/openstack/,list/home,Openstack | Sébastien Han,25,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/openstack/,,,70,0,False
+https://sebastien-han.fr/categories/pacemaker/,list/home,Pacemaker | Sébastien Han,25,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/pacemaker/,,,16,0,False
+https://sebastien-han.fr/categories/presentation/,list/home,Presentation | Sébastien Han,28,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/presentation/,,,33,0,False
+https://sebastien-han.fr/categories/syslife/,list/home,Syslife | Sébastien Han,23,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/categories/syslife/,,,38,0,False
+https://sebastien-han.fr/tags/,list/home,Tags | Sébastien Han,20,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/,,,0,0,False
+https://sebastien-han.fr/tags/ansible/,list/home,Ansible | Sébastien Han,23,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/ansible/,,,17,0,True
+https://sebastien-han.fr/tags/ceph/,list/home,Ceph | Sébastien Han,20,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/ceph/,,,166,0,True
+https://sebastien-han.fr/tags/cloud/,list/home,Cloud | Sébastien Han,21,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/cloud/,,,8,0,True
+https://sebastien-han.fr/tags/container/,list/home,Container | Sébastien Han,25,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/container/,,,5,0,True
+https://sebastien-han.fr/tags/containers/,list/home,Containers | Sébastien Han,26,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/containers/,,,28,0,True
+https://sebastien-han.fr/tags/galera/,list/home,Galera | Sébastien Han,22,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/galera/,,,8,0,True
+https://sebastien-han.fr/tags/life/,list/home,Life | Sébastien Han,20,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/life/,,,8,0,True
+https://sebastien-han.fr/tags/magento/,list/home,Magento | Sébastien Han,23,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/magento/,,,4,0,True
+https://sebastien-han.fr/tags/openstack/,list/home,Openstack | Sébastien Han,25,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/openstack/,,,73,0,True
+https://sebastien-han.fr/tags/pacemaker/,list/home,Pacemaker | Sébastien Han,25,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/pacemaker/,,,15,0,True
+https://sebastien-han.fr/tags/presentation/,list/home,Presentation | Sébastien Han,28,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/presentation/,,,29,0,True
+https://sebastien-han.fr/tags/rook/,list/home,Rook | Sébastien Han,20,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/rook/,,,1,0,True
+https://sebastien-han.fr/tags/syslife/,list/home,Syslife | Sébastien Han,23,Senior Principal Software Engineer,34,1,0,0,https://sebastien-han.fr/tags/syslife/,,,37,0,True

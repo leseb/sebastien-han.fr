@@ -2,6 +2,7 @@
 title: Grizzly availability zones
 date: 2013-03-18 00:09:00
 slug: grizzly-availability-zones
+description: "List availability zones and check their status with the Nova command line client in OpenStack Grizzly."
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]

@@ -2,6 +2,8 @@
 title: "OpenStack Summit Tokyo: Ceph and OpenStack Current Integration and Roadmap"
 date: 2015-11-16 16:02:00
 slug: openstack-summit-tokyo-ceph-and-openstack-current-integration-and-roadmap
+description: "Compare the Ceph and OpenStack integration roadmap from the Tokyo summit with the plans presented earlier in 2015 in Vancouver."
+seoTitle: "Ceph and OpenStack roadmap at the Tokyo summit"
 draft: false
 categories: ["presentation"]
 tags: ["presentation"]

@@ -1,0 +1,6 @@
+{{- /* Older posts use H1 for sections. Keep their anchors and relative hierarchy. */ -}}
+{{- $level := .Level -}}
+{{- if or (eq $level 1) (where .Page.Fragments.Headings "Level" 1) -}}
+  {{- $level = math.Min 6 (add $level 1) | int -}}
+{{- end -}}
+<h{{ $level }} id="{{ .Anchor }}">{{ .Text }}</h{{ $level }}>

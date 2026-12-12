@@ -58,7 +58,7 @@ See the detail of each status below.
 - - -
 <br />
 
-![](/images/maas-0-node.png)
+![MAAS dashboard with no registered nodes](/images/maas-0-node.png)
 **0 nodes in this MAAS**
 
 You simply didn't provide anything yet.
@@ -71,27 +71,27 @@ You simply didn't provide anything yet.
 - - -
 <br />
 
-![](/images/maas-1-node-added-never-seen.png)
+![MAAS lists a new node that has yet to connect](/images/maas-1-node-added-never-seen.png)
 **Never seen - Declared**
 
 This state appears when a non-maas-register node request a boot from your MAAS pxe server. It's an interesting state because it allows you to install an operating system without commissioning to the MAAS server. You can also choose the `enlist` option which will acquire the server to MAAS.
 
 The only thing you have to do is to accept the node via the web gui. So click on `Accept & commission`
 
-![](/images/accept-commission.png)
+![Accepting a node for commissioning in MAAS](/images/accept-commission.png)
 
 <br />
 - - -
 <br />
 
-![](/images/maas-1-node-offline.png)
+![MAAS lists one offline node](/images/maas-1-node-offline.png)
 **Offline - Commissioning**
 
 The node has been added (his MAC address) in MAAS.
 It is waiting for booting. This will be the `first` boot sequence.
 You should see something like this at the end of the first quick step.
 
-![](/images/maas-commissionning-success.png)
+![MAAS reports successful commissioning](/images/maas-commissionning-success.png)
 
 After this one, you will need to relaunch the machine again in order to install the operating system. 
 
@@ -99,7 +99,7 @@ After this one, you will need to relaunch the machine again in order to install 
 - - -
 <br />
 
-![](/images/maas-1-node-queue.png)
+![One node queued for deployment in MAAS](/images/maas-1-node-queue.png)
 **Queued - Ready - One step left to heaven**
 
 You booted your MAASlave via PXE, this one got an address from your MAAS server and starting the negociation with it.
@@ -111,7 +111,7 @@ Go grab a coffee and observe the result ~15 minutes later!
 - - -
 <br />
 
-![](/images/maas-1-deployed-node.png)
+![MAAS dashboard with one deployed node](/images/maas-1-deployed-node.png)
 **Deployed - Allocated to maas**
 
 This is the final stage. 

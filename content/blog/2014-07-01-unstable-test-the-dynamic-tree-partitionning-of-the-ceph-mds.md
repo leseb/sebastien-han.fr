@@ -2,6 +2,7 @@
 title: "UNSTABLE: test the dynamic tree partitionning with multiple Ceph MDS"
 date: 2014-07-02 17:00:00
 slug: unstable-test-the-dynamic-tree-partitionning-of-the-ceph-mds
+seoTitle: "Experimental tree partitioning with multiple Ceph MDSs"
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]

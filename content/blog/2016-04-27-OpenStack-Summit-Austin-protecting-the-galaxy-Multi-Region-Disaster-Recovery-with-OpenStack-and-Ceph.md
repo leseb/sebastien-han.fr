@@ -2,6 +2,8 @@
 title: "OpenStack Summit Austin: protecting the galaxy Multi-Region Disaster Recovery  with OpenStack and Ceph "
 date: 2016-04-27 19:10:57
 slug: OpenStack-Summit-Austin-protecting-the-galaxy-Multi-Region-Disaster-Recovery-with-OpenStack-and-Ceph
+description: "Explore multi-region disaster recovery with Ceph and OpenStack in this presentation from the Austin summit."
+seoTitle: "Multi-region disaster recovery with OpenStack and Ceph"
 draft: false
 categories: ["presentation"]
 tags: ["presentation"]

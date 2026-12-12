@@ -2,6 +2,7 @@
 title: Interested in Ceph? Join us at the OpenStack summit in Paris!
 date: 2014-10-26 13:46:00
 slug: interested-in-ceph-join-us-at-the-openstack-summit-in-paris
+seoTitle: "Ceph sessions at the OpenStack summit in Paris"
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

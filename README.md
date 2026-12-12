@@ -26,9 +26,20 @@ Personal website and blog of Sébastien Han — Senior Principal Software Engine
 ## Development
 
 ```bash
-cd hugo
 hugo server
 ```
+
+Use `hugo server --buildDrafts` to preview unpublished posts. For a production check, run the following from the repository root with Hugo extended and Python 3.9 or later.
+
+```bash
+output=$(mktemp -d)
+hugo --minify --destination "$output"
+python3 scripts/check_site.py "$output"
+```
+
+The check validates internal links, crawl paths from the homepage, sitemap discovery, canonical URLs, headings, descriptions and structured data. It runs before deployment. External links require separate verification.
+
+Keep the full article title in `title`. Use the optional `seoTitle` field for a shorter browser title and `description` for the search snippet and archive excerpt. Set `lastmod` when the content changes substantially.
 
 ## Deployment
 

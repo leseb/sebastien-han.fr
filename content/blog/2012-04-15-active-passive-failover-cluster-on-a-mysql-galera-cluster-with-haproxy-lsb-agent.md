@@ -2,12 +2,13 @@
 title: Active/Passive failover cluster with Pacemaker on a MySQL-Galera cluster with HAProxy (LSB agent)
 date: 2012-04-15 15:50:00
 slug: active-passive-failover-cluster-on-a-mysql-galera-cluster-with-haproxy-lsb-agent
+seoTitle: "Galera failover with HAProxy and Pacemaker’s LSB agent"
 draft: false
 categories: ["galera"]
 tags: ["galera"]
 ---
 
-![](/images/pacemaker-haproxy.png)
+![HAProxy failover managed by Pacemaker](/images/pacemaker-haproxy.png)
 
 Here I'm going to setup high-availability features in our current infrastructure. I will add a new HAProxy node and will use pacemaker.
 
@@ -18,7 +19,7 @@ I. Introduction
 
 In this article, the high-availability for the load-balancers is very critical. I'm going to use the existing infrastructure and set up pacemaker between the 2 HAProxy nodes. Pacemaker is the resource manager and corosync is the heartbeat (communication layer).
 
-![](/images/pcmk-active-passive.png)
+![Pacemaker active and standby nodes](/images/pcmk-active-passive.png)
 
 Reminder: the active/passive cluster consists in using 2 servers or more, only one node has the resource started. When the current owner of the ressource goes down, a failover is operate and the resource will be running on an another node.
 
@@ -27,7 +28,7 @@ II. Installation
 
 Here is the topology:
 
-![](/images/ha-pacemaker.png)
+![High availability cluster managed by Pacemaker](/images/ha-pacemaker.png)
 
 Pacemaker installation:
 

@@ -2,6 +2,7 @@
 title: "KubeCon San Diego: Rook Deep Dive"
 date: 2019-11-25 08:18:26
 slug: KubeCon-San-Diego-Rook-Deep-Dive
+description: "Explore how Rook manages storage on Kubernetes in this KubeCon San Diego deep dive into the Ceph operator."
 draft: false
 categories: ["presentation"]
 tags: []

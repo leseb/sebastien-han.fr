@@ -2,6 +2,7 @@
 title: Want to save money in the Cloud? OpenStack CoreOS image is there
 date: 2013-08-30 00:15:00
 slug: want-to-save-money-in-the-cloud-coreos-image-is-there
+seoTitle: "Cut cloud costs with a CoreOS image for OpenStack"
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]

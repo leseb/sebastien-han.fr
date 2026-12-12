@@ -2,6 +2,8 @@
 title: "OpenStack Summit Hong Kong: Ceph The De Facto Storage Backend for OpenStack"
 date: 2013-11-08 23:14:00
 slug: openstack-summit-hong-kong-ceph-the-de-facto-storage-backend-for-openstack
+description: "Watch the Hong Kong summit session on using Ceph as the storage backend for OpenStack and see how the two projects fit together."
+seoTitle: "Ceph storage for OpenStack at the Hong Kong summit"
 draft: false
 categories: ["presentation"]
 tags: ["presentation"]

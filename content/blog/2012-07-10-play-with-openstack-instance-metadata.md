@@ -2,6 +2,7 @@
 title: Play with OpenStack instance metadata
 date: 2012-07-11 22:39:00
 slug: play-with-openstack-instance-metadata
+description: "Explore how Nova provides instance metadata in OpenStack and compare configuration options for the metadata service."
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

@@ -14,8 +14,8 @@
           <span>{{ .ReadingTime }} min read</span>
         </div>
       </header>
-      {{ if .Summary }}
-      <p class="blog-list-excerpt">{{ .Summary | plainify | truncate 200 }}</p>
+      {{ with or .Description .Summary }}
+      <p class="blog-list-excerpt">{{ . | plainify | truncate 200 }}</p>
       {{ end }}
     </article>
     {{ end }}

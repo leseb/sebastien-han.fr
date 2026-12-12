@@ -37,7 +37,7 @@ La virtualisation représente donc l’addition des meilleurs pratiques informat
 * Architecture multi-cœurs (plusieurs cœurs dans un processeur)
 * Architecture hyper-threadé (2 cœurs logiques par cœur physique du processeur)
 
-![](/images/archi-sans-avec.png)
+![Comparaison des architectures avec et sans virtualisation](/images/archi-sans-avec.png)
 
 I.2. Pourquoi virtualiser ?
 ---------------------------
@@ -87,7 +87,7 @@ Parmi ces hyperviseurs on trouve :
 * XEN
 * KVM (open source)
 
-![](/images/wmware_hypervisor.png)
+![Hyperviseur VMware installé directement sur le matériel](/images/wmware_hypervisor.png)
 
 *Source de l’illustration : VmWare.*
 
@@ -110,7 +110,7 @@ Parmi ces hyperviseurs on trouve :
 * Microsoft Virtual PC
 * QEMU (open source)
 
-![](/images/wmware_hosted.png)
+![VMware exécuté sur un système d’exploitation hôte](/images/wmware_hosted.png)
 
 *Source de l’illustration : VmWare.*
 

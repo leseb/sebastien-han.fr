@@ -18,7 +18,7 @@ When you setup a new environment, it's critical to setup the right and the same 
 
 Sometime an ugly but a relevant picture is better than a lot of explanations.
 
-![](/images/ntp-architecture.jpg)
+![Time synchronization hierarchy between NTP servers and clients](/images/ntp-architecture.jpg)
 
 ## What is the reference clock?
 

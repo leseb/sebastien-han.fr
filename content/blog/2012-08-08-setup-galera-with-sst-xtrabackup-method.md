@@ -2,6 +2,7 @@
 title: Setup Galera with SST XtraBackup method
 date: 2012-08-29 11:53:00
 slug: setup-galera-with-sst-xtrabackup-method
+description: "Explore how to configure Galera state snapshot transfers with XtraBackup and follow the steps for joining a MySQL node."
 draft: false
 categories: ["galera"]
 tags: ["galera"]

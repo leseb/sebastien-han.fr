@@ -2,6 +2,7 @@
 title: "FOSDEM 2014: Ceph The De Facto Storage Backend for OpenStack"
 date: 2014-02-02 23:25:00
 slug: fosdem-2014-ceph-the-de-facto-storage-backend-for-openstack
+description: "Watch the FOSDEM 2014 session on Ceph as a storage backend for OpenStack and revisit the architecture behind that integration."
 draft: false
 categories: ["presentation"]
 tags: ["presentation"]
@@ -11,7 +12,7 @@ Date: 02/02/2014.
 
 Video:
 
-<iframe height=320 width=640 src="http://video.fosdem.org/2014/H2215_Ferrer/Sunday/Ceph.webm" frameborder=0 allowfullscreen></iframe>
+<iframe height=320 width=640 src="https://video.fosdem.org/2014/H2215_Ferrer/Sunday/Ceph.webm" frameborder=0 allowfullscreen></iframe>
 
 Slides:
 

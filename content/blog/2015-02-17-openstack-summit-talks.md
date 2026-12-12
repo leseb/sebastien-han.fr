@@ -2,6 +2,7 @@
 title: "OpenStack summit Vancouver talks: Ceph and OpenStack upgrades"
 date: 2015-02-17 00:52:00
 slug: openstack-summit-talks
+seoTitle: "Vancouver talks on Ceph and OpenStack upgrades"
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

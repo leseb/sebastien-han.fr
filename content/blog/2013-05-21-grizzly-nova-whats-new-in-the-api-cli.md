@@ -2,6 +2,7 @@
 title: "Grizzly Nova: what's new in the API CLI?"
 date: 2013-05-27 21:58:00
 slug: grizzly-nova-whats-new-in-the-api-cli
+description: "Review changes to the Nova command line interface in OpenStack Grizzly, including commands for managing agents."
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]

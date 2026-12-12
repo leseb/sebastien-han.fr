@@ -65,3 +65,11 @@ paginate = 10
 [security]
   [security.funcs]
     getenv = ['^HUGO_', '^CI$', '^GITHUB_TOKEN$']
+
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+
+[[module.mounts]]
+  source = "static/img/avatar.png"
+  target = "assets/avatar.png"

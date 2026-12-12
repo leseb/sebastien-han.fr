@@ -7,7 +7,7 @@ categories: ["cloud"]
 tags: ["cloud"]
 ---
 
-![](/images/synology-ds-411j.png)
+![Boîtier de stockage Synology DS411j](/images/synology-ds-411j.png)
 
 À l’heure où la dématérialisation écrase tous les supports physiques sur son passage, que va-t-il advenir de nos vieux lecteurs salon ? De plus le volume de données chez les particuliers augmentent considérablement (photos, vidéos de vacance). Seulement une crainte surgit, celle de perdre toutes nos précieuses données ! Pourquoi ne pas apporter un peu de redondance dans le stockage de nos données en utilisant un NAS ! Ayant récemment fait l’acquisition d’un NAS, c’est l’occasion d’en parler un peu ici !
 
@@ -43,7 +43,7 @@ Retour rapide sur les technologies de stockage et de  RAID les plus connues disp
 I.3. Exemple d’un réseau
 ------------------------
 
-![](/images/reseau-syno.png)
+![Connexion du NAS Synology au réseau local](/images/reseau-syno.png)
 
 II. Présentation du matériel
 ============================
@@ -51,7 +51,7 @@ II. Présentation du matériel
 II.1. Synology DS-411J
 ----------------------
 
-![](/images/synology-ds-411j.png)
+![Boîtier de stockage Synology DS411j](/images/synology-ds-411j.png)
 
 Caractéristiques  principales :
 
@@ -80,7 +80,7 @@ Au dos de mon NAS sont connectés sur les ports USB mon imprimante et mon ondule
 II.2. Les disques durs
 ----------------------
 
-![](/images/barracuda-green.png)
+![Disque dur Barracuda Green](/images/barracuda-green.png)
 
 Caractéristiques du Seagate Barracuda 2To :
 
@@ -92,7 +92,7 @@ Caractéristiques du Seagate Barracuda 2To :
 II.2. L'onduleur
 ----------------
 
-![](/images/onduleur.png)
+![Onduleur pour l’alimentation du NAS](/images/onduleur.png)
 
 L’achat d’un onduleur était essentiel selon moi afin de préserver le NAS de toutes coupures ou perturbations électriques.
 

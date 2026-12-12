@@ -2,6 +2,7 @@
 title: "KubeCon Europe Virtual: Rook Ceph Deep Dive"
 date: 2020-08-24 12:01:29
 slug: KubeCon-Amsterdam-Virtual-Rook-Ceph-Deep-Dive
+description: "Explore the Rook and Ceph architecture for Kubernetes storage in this virtual KubeCon Europe deep dive from 2020."
 draft: false
 categories: ["presentation"]
 tags: []

@@ -1,0 +1,7 @@
+{{- /* Each installment can go live independently. */ -}}
+{{- $label := .Get 1 -}}
+{{- with site.GetPage (printf "/blog/%s" (.Get 0)) -}}
+  <a href="{{ .RelPermalink }}">{{ $label }}</a>
+{{- else -}}
+  {{ $label }}
+{{- end -}}

@@ -42,20 +42,20 @@ Fonctionnalités principales de pacemaker :
 
 1. **Cluster Actif/Passif**
 
-![](/images/pcmk-active-passive2.png)
+![Basculement d’un service du nœud actif au nœud de secours](/images/pcmk-active-passive2.png)
 
 Dans cette configuration, il y a une véritable notion de maître / esclave entre les noeuds du cluster. Couplé à DRBD (système de RAID Over IP, prochaine article), celui-ci offre une topologie haute disponibilité très satisfaisante. En mode actif/passif, un noeud est désigné maître, il gère la ressource partagé, son contenu est monté, la réplication est effectuée au niveau des blocks sur l’autre noeud. Si le noeud maître tombe, le second noeud prend le relais de la ressource et monte le device. Les données sont toujours présentes et on peut continuer à écrire de façon transparente. Lorsque la machine anciennement maître du cluster sera de nouveau opérationnelle, elle sera désignée comme esclave. Voilà comment s’effectuent les bascules.
 
 
 2. **Cluster N+1**
 
-![](/images/350px-Pacemaker-n-plus-1.png)
+![Cluster Pacemaker avec un nœud de secours pour plusieurs nœuds actifs](/images/350px-Pacemaker-n-plus-1.png)
 
 Dans cette configuration, on combine plusieurs machines en mode actif/passif afin d’augmenter la disponibilité. Même principe que la première topologie mais à plus grande échelle.
 
 3. **Cluster Actif/Actif ou N To N**
 
-![](/images/pcmk-shared-failover.png)
+![Répartition des services lors du basculement Pacemaker](/images/pcmk-shared-failover.png)
 
 Dans cette configuration, la basculement est complètement transparent. En effet, sur un cluster actif/passif on utilise un système de fichiers ne pouvant être monté qu’une seule fois, c’est le cas de ext2,ext3,ext4. Hors ici on utilise un système de fichier distribué comme GFS ou OCFS2. On écrit donc sur un disque et la donnée est instantanément répliquée sur les autres noeuds. De plus, pacemaker peut gérer plusieurs services afin d’alléger la charge de travail de chaque noeud.
 

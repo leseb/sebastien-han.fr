@@ -2,6 +2,7 @@
 title: Authentification SSH forte par deux facteurs avec Google Authenticator
 date: 2011-10-22 17:05:00
 slug: authentification-ssh-forte-par-deux-facteurs-avec-google-authenticator
+seoTitle: "SSH à deux facteurs avec Google Authenticator"
 draft: false
 categories: ["syslife"]
 tags: ["syslife"]

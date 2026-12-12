@@ -2,6 +2,7 @@
 title: "OpenStack: use ephemeral and persistent root storage for different hypervisors"
 date: 2014-09-01 14:41:00
 slug: openstack-use-ephemeral-and-persistent-root-storage-for-different-hypervisors
+seoTitle: "OpenStack root disk persistence by hypervisor"
 draft: false
 categories: ["openstack"]
 tags: ["openstack"]

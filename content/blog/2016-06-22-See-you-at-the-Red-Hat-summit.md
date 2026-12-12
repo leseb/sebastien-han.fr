@@ -1,5 +1,5 @@
 ---
-title: See you at the Red Hat summit
+title: See you at the Red Hat summit 2016
 date: 2016-06-22 15:08:45
 slug: See-you-at-the-Red-Hat-summit
 draft: false

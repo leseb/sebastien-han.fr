@@ -2,6 +2,7 @@
 title: Make the network of your VMs fly with the virtio driver
 date: 2012-07-19 00:58:00
 slug: make-the-network-of-your-vms-fly-with-virtio-driver
+description: "Explore the virtio network driver for virtual machines and see how the choice of virtual network interface affects throughput."
 draft: false
 categories: ["ceph"]
 tags: ["ceph"]
